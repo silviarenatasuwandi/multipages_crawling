@@ -1,0 +1,427 @@
+/* ==========================================================================
+   NexusRank Analytics Stylesheet (Tailwind CSS Theme Integration)
+   Tema: Deep Midnight, Electric Indigo & Cyber Cyan Accent
+   ========================================================================== */
+
+:root {
+    --sidebar-bg: #030712;       /* slate-950 */
+    --sidebar-hover: #111827;    /* slate-900 */
+    --sidebar-active: #4f46e5;   /* indigo-600 */
+    --sidebar-text: #94a3b8;     /* slate-400 */
+    --sidebar-text-active: #ffffff;
+    --sidebar-width: 260px;
+    --sidebar-collapsed-width: 72px;
+    --navbar-height: 64px;
+    --main-bg: #f8fafc;          /* slate-50 */
+    --card-bg: #ffffff;
+    --text-primary: #0f172a;     /* slate-900 */
+    --text-secondary: #64748b;   /* slate-500 */
+    --border-color: #e2e8f0;     /* slate-200 */
+    --primary-indigo: #4f46e5;   /* indigo-600 */
+    --primary-hover: #4338ca;
+    --accent-cyan: #06b6d4;      /* cyan-500 */
+    --accent-violet: #7c3aed;    /* violet-600 */
+    --success-green: #10b981;    /* emerald-500 */
+    --warning-yellow: #f59e0b;   /* amber-500 */
+    --danger-red: #ef4444;       /* rose-500 */
+}
+
+/* --------------------------------------------------------------------------
+   Layout & Sidebar Transition
+   -------------------------------------------------------------------------- */
+#sidebar {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (max-width: 1023px) {
+    #sidebar.active-mobile {
+        transform: translateX(0) !important;
+    }
+    #sidebarOverlay.active {
+        display: block !important;
+    }
+}
+
+#sidebar.collapsed {
+    width: var(--sidebar-collapsed-width) !important;
+    min-width: var(--sidebar-collapsed-width) !important;
+    max-width: var(--sidebar-collapsed-width) !important;
+}
+
+#sidebar.collapsed .brand-text,
+#sidebar.collapsed .brand-badge,
+#sidebar.collapsed .nav-text,
+#sidebar.collapsed .menu-category-header {
+    display: none !important;
+}
+
+#sidebar.collapsed .brand-title {
+    justify-content: center !important;
+    width: 100% !important;
+}
+
+#sidebar.collapsed .sidebar-nav-item {
+    justify-content: center !important;
+    padding: 0.75rem !important;
+}
+
+/* --------------------------------------------------------------------------
+   Tailwind-Compatible Card Components
+   -------------------------------------------------------------------------- */
+.card-custom {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem; /* rounded-2xl */
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04), 0 1px 2px -1px rgba(0, 0, 0, 0.04);
+    margin-bottom: 1.5rem;
+    overflow: hidden;
+    transition: box-shadow 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.card-custom:hover {
+    box-shadow: 0 8px 24px -4px rgba(0, 0, 0, 0.06), 0 2px 6px -2px rgba(0, 0, 0, 0.04);
+}
+
+.card-custom-header {
+    padding: 1.15rem 1.5rem;
+    border-bottom: 1px solid #f1f5f9;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card-custom-title {
+    font-size: 0.975rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    letter-spacing: -0.015em;
+}
+
+.card-custom-body {
+    padding: 1.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   Tailwind-Styled Stat Cards (KPI Modern Cards)
+   -------------------------------------------------------------------------- */
+.stat-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 1rem;
+    padding: 1.25rem 1.35rem;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.04);
+    height: 100%;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px -2px rgba(0, 0, 0, 0.07);
+    border-color: #cbd5e1;
+}
+
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+}
+
+.stat-card.stat-primary::before { background: linear-gradient(180deg, #4f46e5, #6366f1); }
+.stat-card.stat-success::before { background: linear-gradient(180deg, #10b981, #059669); }
+.stat-card.stat-warning::before { background: linear-gradient(180deg, #f59e0b, #d97706); }
+.stat-card.stat-danger::before { background: linear-gradient(180deg, #ef4444, #dc2626); }
+.stat-card.stat-accent::before { background: linear-gradient(180deg, #06b6d4, #0891b2); }
+.stat-card.stat-navy::before { background: linear-gradient(180deg, #0f172a, #334155); }
+
+.stat-card .stat-label {
+    font-size: 0.725rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #64748b;
+    margin-bottom: 0.35rem;
+}
+
+.stat-card .stat-value {
+    font-size: 1.85rem;
+    font-weight: 900;
+    color: #0f172a;
+    line-height: 1.1;
+    margin-bottom: 0.25rem;
+    letter-spacing: -0.025em;
+}
+
+.stat-card .stat-desc {
+    font-size: 0.785rem;
+    color: #64748b;
+    margin: 0;
+    font-weight: 500;
+}
+
+.stat-icon {
+    position: absolute;
+    right: 1.25rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 2.5rem;
+    opacity: 0.1;
+    pointer-events: none;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.stat-card:hover .stat-icon {
+    opacity: 0.18;
+    transform: translateY(-50%) scale(1.05);
+}
+
+/* --------------------------------------------------------------------------
+   Tailwind Modern Tables
+   -------------------------------------------------------------------------- */
+.table-custom {
+    width: 100%;
+    margin-bottom: 0;
+    color: #334155;
+    border-collapse: collapse;
+}
+
+.table-custom thead th {
+    background-color: #f8fafc;
+    color: #64748b;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    padding: 0.85rem 1.15rem;
+    border-bottom: 1px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.table-custom tbody td {
+    padding: 0.95rem 1.15rem;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.85rem;
+    vertical-align: middle;
+}
+
+.table-custom tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+/* --------------------------------------------------------------------------
+   Tailwind Buttons
+   -------------------------------------------------------------------------- */
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.875rem;
+    border-radius: 0.625rem;
+    padding: 0.55rem 1.1rem;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    text-decoration: none;
+    line-height: 1.25rem;
+}
+
+.btn-primary, .btn-primary-custom {
+    background: linear-gradient(135deg, #4f46e5 0%, #6366f1 100%);
+    color: #ffffff;
+    border: 1px solid transparent;
+    box-shadow: 0 2px 6px -1px rgba(79, 70, 229, 0.35);
+}
+
+.btn-primary:hover, .btn-primary-custom:hover {
+    background: linear-gradient(135deg, #4338ca 0%, #4f46e5 100%);
+    color: #ffffff;
+    box-shadow: 0 4px 12px -2px rgba(79, 70, 229, 0.45);
+    transform: translateY(-1px);
+}
+
+.btn-outline-primary {
+    background: transparent;
+    color: #4f46e5;
+    border: 1px solid #c7d2fe;
+}
+
+.btn-outline-primary:hover {
+    background: #eef2ff;
+    color: #4338ca;
+    border-color: #a5b4fc;
+}
+
+.btn-outline-secondary {
+    background: #ffffff;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+}
+
+.btn-outline-secondary:hover {
+    background: #f8fafc;
+    color: #0f172a;
+    border-color: #94a3b8;
+}
+
+.btn-sm {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.775rem;
+    border-radius: 0.5rem;
+}
+
+/* --------------------------------------------------------------------------
+   Tailwind Form Controls
+   -------------------------------------------------------------------------- */
+.form-control, .form-select {
+    display: block;
+    width: 100%;
+    padding: 0.55rem 0.85rem;
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #1e293b;
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.625rem;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #6366f1;
+    outline: 0;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.18);
+}
+
+.form-label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #334155;
+    margin-bottom: 0.35rem;
+}
+
+.form-text {
+    font-size: 0.725rem;
+    color: #64748b;
+    margin-top: 0.3rem;
+}
+
+/* --------------------------------------------------------------------------
+   Badges
+   -------------------------------------------------------------------------- */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.65rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    line-height: 1;
+    border-radius: 9999px;
+}
+
+.badge-status {
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    font-size: 0.725rem;
+}
+
+.badge-status-completed {
+    background-color: #ecfdf5;
+    color: #059669;
+    border: 1px solid #a7f3d0;
+}
+
+.badge-status-running {
+    background-color: #eff6ff;
+    color: #4f46e5;
+    border: 1px solid #c7d2fe;
+}
+
+.badge-status-pending {
+    background-color: #fffbeb;
+    color: #d97706;
+    border: 1px solid #fde68a;
+}
+
+.badge-status-failed {
+    background-color: #fef2f2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
+
+/* --------------------------------------------------------------------------
+   Terminal Log Viewer
+   -------------------------------------------------------------------------- */
+.terminal-window {
+    background-color: #080d1a;
+    border: 1px solid #1e293b;
+    border-radius: 0.875rem;
+    overflow: hidden;
+    box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.25);
+}
+
+.terminal-header {
+    background-color: #0d1527;
+    padding: 0.7rem 1.15rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #1e293b;
+}
+
+.terminal-body {
+    padding: 1.15rem;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.825rem;
+    color: #94a3b8;
+    max-height: 400px;
+    overflow-y: auto;
+    line-height: 1.6;
+}
+
+/* --------------------------------------------------------------------------
+   Empty States
+   -------------------------------------------------------------------------- */
+.empty-state {
+    text-align: center;
+    padding: 3.5rem 1.5rem;
+}
+
+.empty-state-icon {
+    font-size: 3.5rem;
+    color: #cbd5e1;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+.empty-state-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: #1e293b;
+    margin-bottom: 0.5rem;
+}
+
+.empty-state-desc {
+    color: #64748b;
+    font-size: 0.875rem;
+    max-width: 480px;
+    margin: 0 auto 1.5rem;
+    line-height: 1.5;
+}
+
+/* --------------------------------------------------------------------------
+   Utility Fallbacks for Dynamic JS
+   -------------------------------------------------------------------------- */
+.d-none {
+    display: none !important;
+}

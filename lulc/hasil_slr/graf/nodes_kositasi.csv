@@ -1,0 +1,1007 @@
+﻿id,label,node_type,year,doi,cited_in_corpus,cluster,degree,weighted_degree,betweenness
+W2911964244,Random Forests,referensi,2001,10.1023/a:1010933404324,153,1,694,2915,0.336857
+W2261059368,Random forest in remote sensing: A review of applications and future directions,referensi,2016,10.1016/j.isprsjprs.2016.01.011,84,5,421,1604,0.079224
+W2793927960,Implementation of machine-learning classification in remote sensing: an applied review,referensi,2018,10.1080/01431161.2018.1433343,64,1,380,1353,0.065891
+W2725897987,Google Earth Engine: Planetary-scale geospatial analysis for everyone,referensi,2017,10.1016/j.rse.2017.06.031,77,6,354,1301,0.074108
+W3014372673,Land-Use Land-Cover Classification by Machine Learning Classifiers for Satellite Observations—A Review,referensi,2020,10.3390/rs12071135,72,2,366,1262,0.075892
+W2776146695,"Comparison of Random Forest, k-Nearest Neighbor, and Support Vector Machine Classifiers for Land Cover Classification Using Sentinel-2 Imagery",referensi,2017,10.3390/s18010018,51,1,270,899,0.036644
+W2044609898,Use of normalized difference built-up index in automatically mapping urban areas from TM imagery,referensi,2003,10.1080/01431160304987,45,4,212,759,0.015139
+W2969945043,Land cover and land use classification performance of machine learning algorithms in a boreal landscape using Sentinel-2 data,referensi,2019,10.1080/15481603.2019.1650447,44,1,243,749,0.026172
+W2132424470,An assessment of the effectiveness of a random forest classifier for land-cover classification,referensi,2011,10.1016/j.isprsjprs.2011.11.002,39,5,216,689,0.019706
+W3045585619,Land Cover Classification using Google Earth Engine and Random Forest Classifier—The Role of Image Composition,referensi,2020,10.3390/rs12152411,32,6,203,679,0.013119
+W2056435747,Sentinel-2: ESA's Optical High-Resolution Mission for GMES Operational Services,referensi,2012,10.1016/j.rse.2011.11.026,40,4,199,636,0.021482
+W2011500029,Good practices for estimating area and assessing accuracy of land change,referensi,2014,10.1016/j.rse.2014.02.015,39,3,182,586,0.020987
+W2101678239,Modification of normalised difference water index (NDWI) to enhance open water features in remotely sensed imagery,referensi,2006,10.1080/01431160600589179,40,4,177,582,0.017879
+W1662323679,Monitoring Vegetation Systems in the Great Plains with Erts,referensi,1973,,35,4,158,563,0.007188
+W4239510810,Support-Vector Networks,referensi,1995,10.1007/bf00994018,42,5,169,554,0.011541
+W1964217023,A soil-adjusted vegetation index (SAVI),referensi,1988,10.1016/0034-4257(88)90106-x,35,4,166,538,0.011207
+W3043213779,Sentinel-2 Data for Land Cover/Use Mapping: A Review,referensi,2020,10.3390/rs12142291,35,8,174,532,0.011773
+W3023058341,Google Earth Engine for geo-big data applications: A meta-analysis and systematic review,referensi,2020,10.1016/j.isprsjprs.2020.04.001,32,6,160,527,0.00781
+W3106378566,"Object-Oriented LULC Classification in Google Earth Engine Combining SNIC, GLCM, and Machine Learning Algorithms",referensi,2020,10.3390/rs12223776,27,6,163,524,0.006476
+W2063623478,Red and photographic infrared linear combinations for monitoring vegetation,referensi,1979,10.1016/0034-4257(79)90013-0,33,6,162,506,0.007925
+W2077509829,The use of the Normalized Difference Water Index (NDWI) in the delineation of open water features,referensi,1996,10.1080/01431169608948714,38,4,147,497,0.007815
+W2168809519,A survey of image classification methods and techniques for improving classification performance,referensi,2007,10.1080/01431160600746456,29,1,162,494,0.013101
+W2307094448,Optical remotely sensed time series data for land cover classification: A review,referensi,2016,10.1016/j.isprsjprs.2016.03.008,30,6,151,465,0.007777
+W2063907334,Support vector machines in remote sensing: A review,referensi,2010,10.1016/j.isprsjprs.2010.11.001,34,5,131,434,0.010007
+W4388908694,Comparison of Three Machine Learning Algorithms Using Google Earth Engine for Land Use Land Cover Classification,referensi,2023,10.1016/j.rama.2023.10.007,31,2,125,397,0.012418
+W1990653740,Random Forests for land cover classification,referensi,2005,10.1016/j.patrec.2005.08.011,28,5,130,393,0.005261
+W4200221593,"Analysis of Land Use and Land Cover Using Machine Learning Algorithms on Google Earth Engine for Munneru River Basin, India",referensi,2021,10.3390/su132413758,24,2,140,391,0.0093
+W1978617972,NDWI—A normalized difference water index for remote sensing of vegetation liquid water from space,referensi,1996,10.1016/s0034-4257(96)00067-3,31,4,124,387,0.006626
+W2940726923,Deep learning in remote sensing applications: A meta-analysis and review,referensi,2019,10.1016/j.isprsjprs.2019.04.015,26,3,135,380,0.009629
+W2114828048,Status of land cover classification accuracy assessment,referensi,2002,10.1016/s0034-4257(01)00295-4,24,5,131,374,0.006616
+W2113410727,Overview of the radiometric and biophysical performance of the MODIS vegetation indices,referensi,2002,10.1016/s0034-4257(02)00096-2,23,4,125,368,0.004952
+W2273708466,First Experience with Sentinel-2 Data for Crop and Tree Species Classifications in Central Europe,referensi,2016,10.3390/rs8030166,22,3,128,356,0.008143
+W2044465660,Textural Features for Image Classification,referensi,1973,10.1109/tsmc.1973.4309314,22,4,120,347,0.003179
+W4386002187,"Land use and land cover (LULC) performance modeling using machine learning algorithms: a case study of the city of Melbourne, Australia",referensi,2023,10.1038/s41598-023-40564-0,26,2,116,327,0.006388
+W2138973222,A review of assessing the accuracy of classifications of remotely sensed data,referensi,1991,10.1016/0034-4257(91)90048-b,28,5,109,322,0.002878
+W4281619551,"Dynamic World, Near real-time global 10 m land use land cover mapping",referensi,2022,10.1038/s41597-022-01307-4,29,3,107,322,0.007233
+W4224271852,"Land Use and Land Cover Mapping Using Sentinel-2, Landsat-8 Satellite Images, and Google Earth Engine: A Comparison of Two Composition Methods",referensi,2022,10.3390/rs14091977,25,8,116,314,0.005343
+W2531168480,Assessing the robustness of Random Forests to map land cover with high resolution satellite image time series over large areas,referensi,2016,10.1016/j.rse.2016.10.010,19,5,112,314,0.004013
+W4303980599,Comparison of Land Use Land Cover Classifiers Using Different Satellite Imagery and Machine Learning Techniques,referensi,2022,10.3390/rs14194978,21,2,114,303,0.005941
+W3163390459,Analysis of machine learning classifiers for LULC classification on Google Earth Engine,referensi,2019,,19,6,104,297,0.002026
+W2283002322,A meta-analysis of remote sensing research on supervised pixel-based land-cover image classification processes: General guidelines for practitioners and future research,referensi,2016,10.1016/j.rse.2016.02.028,20,3,97,282,0.001752
+W2046113982,Land-use/cover classification in a heterogeneous coastal landscape using RapidEye imagery: evaluating the performance of random forest and support vector machines classifiers,referensi,2014,10.1080/01431161.2014.903435,21,1,92,265,0.003033
+W2295598076,XGBoost: A Scalable Tree Boosting System,referensi,2016,10.1145/2939672.2939785,21,4,96,262,0.005251
+W3147179755,Performance Evaluation of Sentinel-2 and Landsat 8 OLI Data for Land Cover/Use Classification Using a Comparison between Machine Learning Algorithms,referensi,2021,10.3390/rs13071349,17,5,96,245,0.00363
+W4281933899,Urban Land Use and Land Cover Change Analysis Using Random Forest Classification of Landsat Time Series,referensi,2022,10.3390/rs14112654,22,5,88,237,0.002489
+W2920089766,"Integration of Sentinel-1 and Sentinel-2 for Classification and LULC Mapping in the Urban Area of Belém, Eastern Brazilian Amazon",referensi,2019,10.3390/s19051140,16,4,84,229,0.002387
+W3097822859,Automated Production of a Land Cover/Use Map of Europe Based on Sentinel-2 Imagery,referensi,2020,10.3390/rs12213523,13,3,82,225,0.003299
+W2065800647,Support vector machines for classification in remote sensing,referensi,2005,10.1080/01431160512331314083,16,5,74,222,0.00175
+W2900217217,Intra-annual reflectance composites from Sentinel-2 and Landsat for national-scale crop and land cover mapping,referensi,2018,10.1016/j.rse.2018.10.031,14,3,83,218,0.006039
+W2976120863,Combining Sentinel-1 and Sentinel-2 Satellite Image Time Series for land cover mapping via a multi-source deep learning architecture,referensi,2019,10.1016/j.isprsjprs.2019.09.016,18,3,89,216,0.008929
+W3088162569,Support Vector Machine Versus Random Forest for Remote Sensing Image Classification: A Meta-Analysis and Systematic Review,referensi,2020,10.1109/jstars.2020.3026724,17,4,85,216,0.005092
+W1984792953,Object based image analysis for remote sensing,referensi,2009,10.1016/j.isprsjprs.2009.06.004,20,3,72,214,0.001847
+W3184629543,"Google Earth Engine for large-scale land use and land cover mapping: an object-based classification approach using spectral, textural and topographical factors",referensi,2021,10.1080/15481603.2021.1947623,16,2,83,211,0.003217
+W1678356000,Greedy function approximation: A gradient boosting machine.,referensi,2001,10.1214/aos/1013203451,17,5,68,211,0.00158
+W2155632266,Random forest classifier for remote sensing classification,referensi,2005,10.1080/01431160412331269698,18,6,76,210,0.001565
+W4312084665,Application of machine learning approaches for land cover monitoring in northern Cameroon,referensi,2022,10.1016/j.ecoinf.2022.101955,16,2,83,206,0.004282
+W2956041202,A Comparative Assessment of Machine-Learning Techniques for Land Use and Land Cover Classification of the Brazilian Tropical Savanna Using ALOS-2/PALSAR-2 Polarimetric Images,referensi,2019,10.3390/rs11131600,15,6,75,204,0.001903
+W2000613913,Use of a green channel in remote sensing of global vegetation from EOS-MODIS,referensi,1996,10.1016/s0034-4257(96)00072-7,15,4,78,203,0.003193
+W3217264867,Machine learning data-driven approaches for land use/cover mapping and trend analysis using Google Earth Engine,referensi,2021,10.1080/09640568.2021.2001317,18,2,75,202,0.003458
+W2303808402,Tropical forest cover density mapping,referensi,2002,,13,4,74,202,0.000772
+W2750585339,Landsat-8 vs. Sentinel-2: examining the added value of sentinel-2’s red-edge bands to land-use and land-cover mapping in Burkina Faso,referensi,2017,10.1080/15481603.2017.1370169,13,3,79,197,0.00157
+W2764034829,Deep Learning in Remote Sensing: A Comprehensive Review and List of Resources,referensi,2017,10.1109/mgrs.2017.2762307,18,3,74,193,0.008746
+W3087408166,Recent Applications of Landsat 8/OLI and Sentinel-2/MSI for Land Use and Land Cover Mapping: A Systematic Review,referensi,2020,10.3390/rs12183062,15,3,73,192,0.001115
+W3207200417,Global land use / land cover with Sentinel 2 and deep learning,referensi,2021,10.1109/igarss47720.2021.9553499,20,3,69,192,0.003306
+W2648242067,A review of supervised object-based land-cover image classification,referensi,2017,10.1016/j.isprsjprs.2017.06.001,15,3,71,189,0.001433
+W2053154970,A Coefficient of Agreement for Nominal Scales,referensi,1960,10.1177/001316446002000104,19,5,62,186,0.000877
+W2591129009,Exploring Google Earth Engine Platform for Big Data Processing: Classification of Multi-Temporal Satellite Imagery for Crop Mapping,referensi,2017,10.3389/feart.2017.00017,14,6,58,180,0.000327
+W4281644017,COMPARISON OF MACHINE LEARNING CLASSIFIERS FOR MULTITEMPORAL AND MULTISENSOR MAPPING OF URBAN LULC FEATURES,referensi,2022,10.5194/isprs-archives-xliii-b3-2022-681-2022,15,2,62,179,0.000561
+W2964287450,"Comparing Deep Neural Networks, Ensemble Classifiers, and Support Vector Machine Algorithms for Object-Based Urban Land Use/Land Cover Classification",referensi,2019,10.3390/rs11141713,13,2,70,178,0.00246
+W2153820558,Global Consequences of Land Use,referensi,2005,10.1126/science.1111772,10,5,70,177,0.000721
+W2597944323,Sen2Cor for Sentinel-2,referensi,2017,10.1117/12.2278218,16,8,69,177,0.002448
+W2885406917,A 30-m landsat-derived cropland extent product of Australia and China using random forest machine learning algorithm on Google Earth Engine cloud computing platform,referensi,2018,10.1016/j.isprsjprs.2018.07.017,16,8,67,176,0.00072
+W3008900036,Spatial and semantic effects of LUCAS samples on fully automated land use/land cover classification in high-resolution Sentinel-2 data,referensi,2020,10.1016/j.jag.2020.102065,10,3,63,175,0.001731
+W2604086375,Deep Learning Classification of Land Cover and Crop Types Using Remote Sensing Data,referensi,2017,10.1109/lgrs.2017.2681128,18,3,68,172,0.006717
+W2903689264,Mapping pan-European land cover using Landsat spectral-temporal metrics and the European LUCAS survey,referensi,2018,10.1016/j.rse.2018.12.001,10,3,62,172,0.001179
+W3085831966,Performance of different machine learning algorithms on satellite image classification in rural and urban setup,referensi,2020,10.1016/j.rsase.2020.100410,9,6,66,171,0.000536
+W2755803111,"Fusion of Sentinel-1A and Sentinel-2A data for land cover mapping: a case study in the lower Magdalena region, Colombia",referensi,2017,10.1080/17445647.2017.1372316,12,4,69,170,0.001632
+W4292977286,"Global 10 m Land Use Land Cover Datasets: A Comparison of Dynamic World, World Cover and Esri Land Cover",referensi,2022,10.3390/rs14164101,13,3,66,170,0.001797
+W2996690471,Automatic Land-Cover Mapping using Landsat Time-Series Data based on Google Earth Engine,referensi,2019,10.3390/rs11243023,9,6,61,169,0.000355
+W2035222601,"Comparison of support vector machine, neural network, and CART algorithms for the land-cover classification using limited training data points",referensi,2012,10.1016/j.isprsjprs.2012.04.001,13,6,63,167,0.000521
+W2890225206,"Google Earth Engine Applications Since Inception: Usage, Trends, and Potential",referensi,2018,10.3390/rs10101509,15,6,64,163,0.001184
+W4393493644,ESA WorldCover 10 m 2020 v100,referensi,2021,10.5281/zenodo.5571935,14,3,61,161,0.002676
+W2964194231,EuroSAT: A Novel Dataset and Deep Learning Benchmark for Land Use and Land Cover Classification,referensi,2019,10.1109/jstars.2019.2918242,22,2,63,159,0.009751
+W3019464443,"Land Use/Land Cover Mapping Using Multitemporal Sentinel-2 Imagery and Four Classification Methods—A Case Study from Dak Nong, Vietnam",referensi,2020,10.3390/rs12091367,15,8,60,156,0.00267
+W4210699701,"Assessing the Accuracy of Remotely Sensed Data: Principles and Practices, Third Edition",referensi,2019,10.1201/9780429052729,16,4,63,155,0.002898
+W2920254659,Stable classification with limited sample: transferring a 30-m resolution sample set collected in 2015 to mapping 10-m resolution global land cover in 2017,referensi,2019,10.1016/j.scib.2019.03.002,11,3,61,155,0.002124
+W2040667072,Making better use of accuracy data in land change studies: Estimating accuracy and area and quantifying uncertainty using stratified estimation,referensi,2012,10.1016/j.rse.2012.10.031,12,6,62,152,0.000774
+W2953519913,Human-Induced Alterations to Land Use and Climate and Their Responses for Hydrology and Water Management in the Mekong River Basin,referensi,2019,10.3390/w11061307,6,6,56,152,0.000305
+W2001510610,Finer resolution observation and monitoring of global land cover: first mapping results with Landsat TM and ETM+ data,referensi,2012,10.1080/01431161.2012.748992,8,6,60,151,0.000317
+W2139709933,Landsat-8: Science and product vision for terrestrial global change research,referensi,2014,10.1016/j.rse.2014.02.001,8,6,58,151,0.000262
+W4210754462,Comparison of Random Forest and Support Vector Machine Classifiers for Regional Land Cover Mapping Using Coarse Resolution FY-3C Images,referensi,2022,10.3390/rs14030574,13,5,61,150,0.003141
+W3127729533,Machine Learning Classification of Mediterranean Forest Habitats in Google Earth Engine Based on Seasonal Sentinel-2 Time-Series and Input Image Composition Optimisation,referensi,2021,10.3390/rs13040586,11,4,60,149,0.001713
+W4200441431,Comparison between random forest and support vector machine algorithms for LULC classification,referensi,2023,10.26833/ijeg.987605,13,2,53,146,0.000334
+W2164777277,The Measurement of Observer Agreement for Categorical Data,referensi,1977,10.2307/2529310,14,4,57,141,0.00441
+W2952234521,"Land use/land cover in view of earth observation: data sources, input dimensions, and classifiers—a review of the state of the art",referensi,2019,10.1080/10106049.2019.1629647,13,8,56,141,0.002722
+W3167864888,Pixel- vs. Object-Based Landsat 8 Data Classification in Google Earth Engine Using Random Forest: The Case Study of Maiella National Park,referensi,2021,10.3390/rs13122299,11,5,55,141,0.000313
+W3082766779,Google Earth Engine Cloud Computing Platform for Remote Sensing Big Data Applications: A Comprehensive Review,referensi,2020,10.1109/jstars.2020.3021052,13,6,53,136,0.000592
+W4386001433,Land use and land cover classification using machine learning algorithms in google earth engine,referensi,2023,10.1007/s12145-023-01073-w,15,2,52,136,0.006215
+W4281643045,"PlanetScope, Sentinel-2, and Sentinel-1 Data Integration for Object-Based Land Cover Classification in Google Earth Engine",referensi,2022,10.3390/rs14112628,10,5,54,135,0.000459
+W2104896032,Death to Kappa: birth of quantity disagreement and allocation disagreement for accuracy assessment,referensi,2011,10.1080/01431161.2011.552923,13,5,51,135,0.000629
+W2999585470,Explaining the unsuitability of the kappa coefficient in the assessment and comparison of the accuracy of thematic maps obtained by image classification,referensi,2020,10.1016/j.rse.2019.111630,11,5,50,135,0.00042
+W2883026662,How much does multi-temporal Sentinel-2 data improve crop type classification?,referensi,2018,10.1016/j.jag.2018.06.007,11,3,59,134,0.00273
+W2610254470,Accuracy Assessment of Land Use/Land Cover Classification Using Remote Sensing and GIS,referensi,2017,10.4236/ijg.2017.84033,15,2,50,133,0.000821
+W3156957821,Continental-Scale Land Cover Mapping at 10 m Resolution Over Europe (ELC10),referensi,2021,10.3390/rs13122301,8,3,50,131,0.000246
+W2802954847,Using Google Earth Engine to detect land cover change: Singapore as a use case,referensi,2018,10.1080/22797254.2018.1451782,8,6,42,130,7.9e-05
+W2006929658,Global land cover mapping at 30 m resolution: A POK-based operational approach,referensi,2014,10.1016/j.isprsjprs.2014.09.002,12,3,45,129,0.001359
+W2905254777,Near real-time agriculture monitoring at national scale at parcel resolution: Performance assessment of the Sen2-Agri automated system in various cropping systems around the world,referensi,2018,10.1016/j.rse.2018.11.007,10,3,51,126,0.001199
+W1565635109,On the Importance of Training Data Sample Selection in Random Forest Image Classification: A Case Study in Peatland Ecosystem Mapping,referensi,2015,10.3390/rs70708489,14,6,47,126,0.002104
+W2759002195,Mapping land cover change over continental Africa using Landsat and Google Earth Engine cloud computing,referensi,2017,10.1371/journal.pone.0184926,8,6,50,125,0.000186
+W2058312673,Evaluating the capabilities of Sentinel-2 for quantitative estimation of biophysical variables in vegetation,referensi,2013,10.1016/j.isprsjprs.2013.04.007,12,4,52,124,0.000495
+W2900573306,Temporal Convolutional Neural Network for the Classification of Satellite Image Time Series,referensi,2019,10.3390/rs11050523,15,3,50,124,0.006739
+W1964672965,Multitemporal settlement and population mapping from Landsat using Google Earth Engine,referensi,2014,10.1016/j.jag.2014.09.005,7,6,43,124,7.4e-05
+W1680392829,A Study of Cross-Validation and Bootstrap for Accuracy Estimation and Model Selection,referensi,1995,10.5281/zenodo.19712698,6,6,44,122,7.6e-05
+W2900154455,"Spatial Prediction of Erosion Risk of a Small Mountainous Watershed Using RUSLE: A Case-Study of the Palar Sub-Watershed in Kodaikanal, South India",referensi,2018,10.3390/w10111608,4,6,45,120,6.2e-05
+W3175001099,"Land use mapping using Sentinel-1 and Sentinel-2 time series in a heterogeneous landscape in Niger, Sahel",referensi,2021,10.1016/j.isprsjprs.2021.06.005,11,1,48,119,0.000979
+W2953011380,Key issues in rigorous accuracy assessment of land cover products,referensi,2019,10.1016/j.rse.2019.05.018,12,3,47,118,0.001098
+W3127251988,Development of classification system for LULC using remote sensing and GIS,referensi,2021,10.1016/j.gltp.2021.01.002,12,2,51,117,0.007174
+W3153495029,Assessing the Effect of Training Sampling Design on the Performance of Machine Learning Classifiers for Land Cover Mapping Using Multi-Temporal Remote Sensing Data and Google Earth Engine,referensi,2021,10.3390/rs13081433,11,1,51,116,0.0014
+W2997591727,Scikit-learn: Machine Learning in Python,referensi,2011,,14,3,45,116,0.000649
+W4210751056,"Machine learning in modelling land-use and land cover-change (LULCC): Current status, challenges and prospects",referensi,2022,10.1016/j.scitotenv.2022.153559,16,2,49,115,0.001246
+W2515306179,Review of studies on tree species classification from remotely sensed data,referensi,2016,10.1016/j.rse.2016.08.013,7,5,48,115,0.000341
+W2829356528,Multitemporal Cloud Masking in the Google Earth Engine,referensi,2018,10.3390/rs10071079,6,6,43,115,7.1e-05
+W2078619499,An assessment of support vector machines for land cover classification,referensi,2002,10.1080/01431160110040323,12,5,45,114,0.000573
+W2938610884,Canadian Wetland Inventory using Google Earth Engine: The First Map and Preliminary Results,referensi,2019,10.3390/rs11070842,10,6,43,112,0.000251
+W2581906016,Operational High Resolution Land Cover Map Production at the Country Scale Using Satellite Image Time Series,referensi,2017,10.3390/rs9010095,12,3,43,112,0.001964
+W2766727660,Nominal 30-m Cropland Extent Map of Continental Africa by Integrating Pixel-Based and Object-Based Algorithms Using Sentinel-2 and Landsat-8 Data on Google Earth Engine,referensi,2017,10.3390/rs9101065,10,3,48,111,0.000529
+W2972170785,Auxiliary datasets improve accuracy of object-based land use/land cover classification in heterogeneous savanna landscapes,referensi,2019,10.1016/j.rse.2019.111354,7,4,46,111,0.000176
+W4205617034,Integrated use of Sentinel-1 and Sentinel-2 data and open-source machine learning algorithms for land cover mapping in a Mediterranean region,referensi,2022,10.1080/22797254.2021.2018667,8,4,44,111,0.000372
+W2103653062,Land cover mapping of large areas from satellites: Status and research priorities,referensi,2000,10.1080/014311600210092,7,6,40,111,3.4e-05
+W2078011814,Explaining the hydroclimatic variability and change in the Salmon River basin,referensi,2012,10.1007/s00382-012-1467-0,4,6,49,109,0.000219
+W3162245054,From parcel to continental scale – A first European crop type map based on Sentinel-1 and LUCAS Copernicus in-situ observations,referensi,2021,10.1016/j.rse.2021.112708,7,3,47,109,0.000441
+W2467985152,ASSESSMENT OF CLASSIFICATION ACCURACIES OF SENTINEL-2 AND LANDSAT-8 DATA FOR LAND COVER / USE MAPPING,referensi,2016,10.5194/isprsarchives-xli-b8-1055-2016,9,3,45,108,0.000818
+W2795353886,Geospatial analysis of land use change in the Savannah River Basin using Google Earth Engine,referensi,2018,10.1016/j.jag.2017.12.006,6,6,43,108,0.000182
+W2904282600,"Use of Sentinel-2 and LUCAS Database for the Inventory of Land Use, Land Use Change, and Forestry in Wallonia, Belgium",referensi,2018,10.3390/land7040154,6,3,41,108,0.000193
+W2946670873,The Comparison of Different Methods of Texture Analysis for Their Efficacy for Land Use Classification in Satellite Imagery,referensi,2019,10.3390/rs11101233,5,5,47,107,0.000321
+W4389060630,"Comparison of accuracy and reliability of random forest, support vector machine, artificial neural network and maximum likelihood method in land use/cover classification of urban setting",referensi,2023,10.1016/j.envc.2023.100800,12,2,44,107,0.000398
+W4298007422,Urban land use and land cover classification with interpretable machine learning – A case study using Sentinel-2 and auxiliary data,referensi,2022,10.1016/j.rsase.2022.100843,12,4,43,106,0.001183
+W2194775991,Deep Residual Learning for Image Recognition,referensi,2016,10.1109/cvpr.2016.90,12,2,42,104,0.003223
+W3021600026,Harmonised LUCAS in-situ land cover and use database for field surveys from 2006 to 2018 in the European Union,referensi,2020,10.1038/s41597-020-00675-z,7,3,39,104,0.000228
+W2188083314,"The global Landsat archive: Status, consolidation, and direction",referensi,2015,10.1016/j.rse.2015.11.032,7,6,38,102,8.6e-05
+W1901129140,U-Net: Convolutional Networks for Biomedical Image Segmentation,referensi,2015,10.1007/978-3-319-24574-4_28,12,3,41,100,0.001619
+W2992181570,Annual large-scale urban land mapping based on Landsat time series in Google Earth Engine and OpenStreetMap data: A case study in the middle Yangtze River basin,referensi,2019,10.1016/j.isprsjprs.2019.11.021,5,6,39,100,2.6e-05
+W4296100801,"Vegetation Mapping with Random Forest Using Sentinel 2 and GLCM Texture Feature—A Case Study for Lousã Region, Portugal",referensi,2022,10.3390/rs14184585,9,5,42,99,0.000136
+W2914272072,A Framework for Evaluating Land Use and Land Cover Classification Using Convolutional Neural Networks,referensi,2019,10.3390/rs11030274,14,2,41,99,0.00204
+W2890248767,Combining Sentinel-1 and Sentinel-2 data for improved land use and land cover mapping of monsoon regions,referensi,2018,10.1016/j.jag.2018.08.011,10,4,42,97,0.000727
+W3023901488,"Landsat-8 and Sentinel-2 based Forest fire burn area mapping using machine learning algorithms on GEE cloud platform over Uttarakhand, Western Himalaya",referensi,2020,10.1016/j.rsase.2020.100324,4,6,38,97,2.8e-05
+W4395069357,Characterizing land use/land cover change dynamics by an enhanced random forest machine learning model: a Google Earth Engine implementation,referensi,2024,10.1186/s12302-024-00901-0,10,2,37,97,0.000726
+W1965825034,A review of large area monitoring of land cover change using Landsat data,referensi,2012,10.1016/j.rse.2011.08.024,7,3,41,94,0.000109
+W2888154665,Land-cover mapping using Random Forest classification and incorporating NDVI time-series and texture: a case study of central Shandong,referensi,2018,10.1080/01431161.2018.1490976,10,4,38,94,0.000439
+W3163038524,Detailed and automated classification of land use/land cover using machine learning algorithms in Google Earth Engine,referensi,2021,10.1080/10106049.2021.1917005,9,2,40,93,0.000332
+W2118037698,Assessment of an Operational System for Crop Type Map Production Using High Temporal and Spatial Resolution Satellite Optical Imagery,referensi,2015,10.3390/rs70912356,8,3,41,91,0.001127
+W2546993872,Comparing supervised algorithms in Land Use and Land Cover classification of a Landsat time-series,referensi,2016,10.1109/igarss.2016.7730346,5,6,39,91,7.7e-05
+W3005790354,Land use/cover classification in an arid desert-oasis mosaic landscape of China using remote sensed imagery: Performance assessment of four machine learning algorithms,referensi,2020,10.1016/j.gecco.2020.e00971,10,2,36,91,0.003367
+W2919115771,Deep learning,referensi,2015,10.1038/nature14539,10,5,40,90,0.001362
+W2048976523,First Results From the Phenology-Based Synthesis Classifier Using Landsat 8 Imagery,referensi,2015,10.1109/lgrs.2015.2409982,4,6,39,89,4.2e-05
+W2145862305,Evaluation of Random Forest and Adaboost tree-based ensemble classification and spectral band selection for ecotope mapping using airborne hyperspectral imagery,referensi,2008,10.1016/j.rse.2008.02.011,9,8,39,89,0.000291
+W2767399814,Coupled Surface and Groundwater Hydrological Modeling in a Changing Climate,referensi,2017,10.1111/gwat.12610,3,6,35,89,3e-06
+W3211013176,Hydrogeochemical constraints on groundwater resource sustainable development in the arid Golmud alluvial fan plain on Tibetan plateau,referensi,2021,10.1007/s12665-021-10076-z,3,6,35,89,3e-06
+W946160360,A New Spectral Index for Extraction of Built-Up Area Using Landsat-8 Data,referensi,2015,10.1007/s12524-015-0460-6,6,8,39,88,0.000269
+W1998979050,Exploring issues of training data imbalance and mislabelling on random forest performance for large area land cover classification using the ensemble margin,referensi,2015,10.1016/j.isprsjprs.2015.03.014,9,3,35,87,0.00026
+W4281726412,"Land use/land cover and change detection mapping in Rahuri watershed area (MS), India using the google earth engine and machine learning approach",referensi,2022,10.1080/10106049.2022.2086622,9,2,37,86,0.000295
+W3130550871,"Crop Type and Land Cover Mapping in Northern Malawi Using the Integration of Sentinel-1, Sentinel-2, and PlanetScope Satellite Data",referensi,2021,10.3390/rs13040700,6,4,40,85,0.000539
+W2903282641,Deep learning based multi-temporal crop classification,referensi,2018,10.1016/j.rse.2018.11.032,10,3,36,85,0.003394
+W2913065079,"Evaluating Combinations of Temporally Aggregated Sentinel-1, Sentinel-2 and Landsat 8 for Land Cover Mapping with Google Earth Engine",referensi,2019,10.3390/rs11030288,7,6,35,85,0.000102
+W3048913743,LUCAS Copernicus 2018: Earth-observation-relevant in situ data on land cover and use throughout the European Union,referensi,2021,10.5194/essd-13-1119-2021,5,3,35,85,7.1e-05
+W3198940810,Land Use Land Cover Classification with U-Net: Advantages of Combining Sentinel-1 and Sentinel-2 Imagery,referensi,2021,10.3390/rs13183600,9,3,39,84,0.001377
+W2013360540,Global Land Cover Mapping: A Review and Uncertainty Analysis,referensi,2014,10.3390/rs61212070,7,5,35,83,0.000523
+W2780340088,Google Earth Engine Based Three Decadal Landsat Imagery Analysis for Mapping of Mangrove Forests and Its Surroundings in the Trat Province of Thailand,referensi,2017,10.4236/jcc.2018.61025,5,6,34,83,5e-05
+W2084744129,The Shuttle Radar Topography Mission,referensi,2007,10.1029/2005rg000183,11,6,32,83,0.000128
+W2767953525,Sentinel-2 cropland mapping using pixel-based and object-based time-weighted dynamic time warping analysis,referensi,2017,10.1016/j.rse.2017.10.005,12,5,29,83,0.000161
+W2993182755,Integrating Google Earth imagery with Landsat data to improve 30-m resolution land cover mapping,referensi,2019,10.1016/j.rse.2019.111563,5,4,37,82,9.1e-05
+W4392640075,Performance assessment of machine learning algorithms for mapping of land use/land cover using remote sensing data,referensi,2024,10.1016/j.ejrs.2024.03.003,11,2,32,82,0.000904
+W2136783177,NDVI-derived land cover classifications at a global scale,referensi,1994,10.1080/01431169408954345,5,8,38,81,0.000213
+W2084668217,Comparing Machine Learning Classifiers for Object-Based Land Cover Classification Using Very High Resolution Imagery,referensi,2014,10.3390/rs70100153,10,1,32,81,0.002142
+W2101234009,Scikit-learn: Machine Learning in Python,referensi,2012,10.48550/arxiv.1201.0490,13,3,32,80,0.001202
+W2084413241,Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages,referensi,1947,10.1007/bf02295996,7,4,33,79,0.00013
+W1981213426,High-Resolution Global Maps of 21st-Century Forest Cover Change,referensi,2013,10.1126/science.1244693,13,3,32,79,0.003046
+W3174408035,Sentinel-1 and 2 Time-Series for Vegetation Mapping Using Random Forest Classification: A Case Study of Northern Croatia,referensi,2021,10.3390/rs13122321,7,4,35,78,0.00091
+W3118969018,Synergistic Use of Sentinel-1 and Sentinel-2 to Map Natural Forest and Acacia Plantation and Stand Ages in North-Central Vietnam,referensi,2021,10.3390/rs13020185,7,4,34,78,0.000237
+W3126691167,Accuracy Improvements to Pixel-Based and Object-Based LULC Classification with Auxiliary Datasets from Google Earth Engine,referensi,2021,10.3390/rs13030453,8,2,33,78,0.00025
+W3045755298,Improved land cover map of Iran using Sentinel imagery within Google Earth Engine and a novel automatic workflow for land cover classification using migrated training samples,referensi,2020,10.1016/j.isprsjprs.2020.07.013,10,2,31,78,0.002757
+W2336807904,Water Bodies’ Mapping from Sentinel-2 Imagery with Modified Normalized Difference Water Index at 10-m Spatial Resolution Produced by Sharpening the SWIR Band,referensi,2016,10.3390/rs8040354,10,1,30,78,0.000681
+W2118463259,Using Thematic Mapper Data to Identify Contrasting Soil Plains and Tillage Practices,referensi,1997,,4,3,35,77,5.5e-05
+W3163231391,Sentinel-1 SAR Backscatter Analysis Ready Data Preparation in Google Earth Engine,referensi,2021,10.3390/rs13101954,7,4,32,77,0.0001
+W2531213996,Copernicus Sentinel-2A Calibration and Products Validation Status,referensi,2017,10.3390/rs9060584,8,4,30,77,0.000151
+W3088028382,Land Use/Land Cover Changes and Their Driving Factors in the Northeastern Tibetan Plateau Based on Geographical Detectors and Google Earth Engine: A Case Study in Gannan Prefecture,referensi,2020,10.3390/rs12193139,6,6,33,76,3.1e-05
+W2560136348,"Cross‐validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",referensi,2017,10.1111/ecog.02881,9,3,33,76,0.000801
+W4281696697,MAPPING VEGETATION AND MEASURING THE PERFORMANCE OF MACHINE LEARNING ALGORITHM IN LULC CLASSIFICATION IN THE LARGE AREA USING SENTINEL-2 AND LANDSAT-8 DATASETS OF DEHRADUN AS A TEST CASE,referensi,2022,10.5194/isprs-archives-xliii-b3-2022-529-2022,9,2,31,76,0.000249
+W1978034823,Mapping land-cover modifications over large areas: A comparison of machine learning algorithms,referensi,2008,10.1016/j.rse.2007.10.004,8,1,29,76,0.000118
+W2127559745,Development of a global land cover characteristics database and IGBP DISCover from 1 km AVHRR data,referensi,2000,10.1080/014311600210191,6,6,32,75,0.000417
+W4200531819,Testing Accuracy of Land Cover Classification Algorithms in the Qilian Mountains Based on GEE Cloud Platform,referensi,2021,10.3390/rs13245064,4,5,33,73,7.5e-05
+W2932298758,Spatio-Temporal Patterns of Land Use/Land Cover Change in the Heterogeneous Coastal Region of Bangladesh between 1990 and 2017,referensi,2019,10.3390/rs11070790,8,2,28,73,0.000692
+W2784208206,Very High Resolution Object-Based Land Use–Land Cover Urban Classification Using Extreme Gradient Boosting,referensi,2018,10.1109/lgrs.2018.2803259,10,4,31,72,0.000796
+W2290326488,"Mapping paddy rice planting area in northeastern Asia with Landsat 8 images, phenology-based algorithm and Google Earth Engine",referensi,2016,10.1016/j.rse.2016.02.016,3,6,32,71,1e-05
+W4230674625,The Nature of Statistical Learning Theory,referensi,2000,10.1007/978-1-4757-3264-1,8,3,31,71,0.000137
+W2794891691,Land cover 2.0,referensi,2018,10.1080/01431161.2018.1452075,8,3,31,71,0.001056
+W2592532736,Mapping major land cover dynamics in Beijing using all Landsat images in Google Earth Engine,referensi,2017,10.1016/j.rse.2017.02.021,6,2,30,71,0.000146
+W4393636991,ESA WorldCover 10 m 2021 v200,referensi,2022,10.5281/zenodo.7254220,12,3,27,71,0.000434
+W2091436265,Improving the normalized difference built-up index to map urban built-up areas using a semiautomatic segmentation approach,referensi,2010,10.1080/01431161.2010.481681,7,4,33,70,0.000192
+W2124706543,A relative evaluation of multiclass image classification by support vector machines,referensi,2004,10.1109/tgrs.2004.827257,8,5,26,70,0.000556
+W2082081125,A comparison of pixel-based and object-based image analysis with selected machine learning algorithms for the classification of agricultural landscapes using SPOT-5 HRG imagery,referensi,2011,10.1016/j.rse.2011.11.020,11,3,27,69,0.000105
+W2763734094,"Effect of classifier selection, reference sample size, reference class distribution and scene heterogeneity in per-pixel classification accuracy using 26 Landsat sites",referensi,2017,10.1016/j.rse.2017.09.035,8,1,26,69,0.000187
+W273955616,Classification and Regression by randomForest,referensi,2007,,9,1,26,69,0.000184
+W3032896144,Survey on Land Use/Land Cover (LU/LC) change analysis in remote sensing and GIS environment: Techniques and Challenges,referensi,2020,10.1007/s11356-020-09091-7,9,7,30,68,0.0031
+W4297957988,Classification And Regression Trees,referensi,2017,10.1201/9781315139470,9,2,28,68,6.8e-05
+W2585014453,Practical guidelines for choosing GLCM textures to use in landscape classification tasks over a range of moderate spatial scales,referensi,2017,10.1080/01431161.2016.1278314,6,4,28,68,3.1e-05
+W2900680941,CROP CLASSIFICATION ON SINGLE DATE SENTINEL-2 IMAGERY USING RANDOM FOREST AND SUPPOR VECTOR MACHINE,referensi,2018,10.5194/isprs-archives-xlii-5-683-2018,7,1,28,68,0.000258
+W1997443969,Improving the Accuracy of Land Use and Land Cover Classification of Landsat Data Using Post-Classification Enhancement,referensi,2009,10.3390/rs1030330,8,1,25,68,5.2e-05
+W3108730420,"National Scale Land Cover Classification for Ecosystem Services Mapping and Assessment, Using Multitemporal Copernicus EO Data and Google Earth Engine",referensi,2020,10.3390/rs12203303,4,5,31,67,9.5e-05
+W2920930972,"Current status of Landsat program, science, and applications",referensi,2019,10.1016/j.rse.2019.02.015,7,4,30,67,0.000297
+W2941722341,Evaluation of Sentinel-1 and 2 Time Series for Land Cover Classification of Forest–Agriculture Mosaics in Temperate and Tropical Landscapes,referensi,2019,10.3390/rs11080979,6,4,29,67,0.000246
+W2560167313,High-resolution mapping of global surface water and its long-term changes,referensi,2016,10.1038/nature20584,10,3,29,67,0.000334
+W3083097533,Mapping of Major Land-Use Changes in the Kolleru Lake Freshwater Ecosystem by Using Landsat Satellite Images in Google Earth Engine,referensi,2020,10.3390/w12092493,3,6,28,66,0.0
+W3124539583,Review on Convolutional Neural Networks (CNN) in vegetation remote sensing,referensi,2021,10.1016/j.isprsjprs.2020.12.010,10,5,27,66,0.000209
+W3140854437,"Review of deep learning: concepts, CNN architectures, challenges, applications, future directions",referensi,2021,10.1186/s40537-021-00444-8,5,2,29,65,0.000206
+W2617056706,Significant Remote Sensing Vegetation Indices: A Review of Developments and Applications,referensi,2017,10.1155/2017/1353691,10,4,28,65,0.000276
+W4283580205,"ELULC-10, a 10 m European Land Use and Land Cover Map Using Sentinel and Landsat Data in Google Earth Engine",referensi,2022,10.3390/rs14133041,7,3,28,65,0.000765
+W2022555621,Random forest classification of urban landscape using Landsat archive and ancillary data: Combining seasonal maps with decision level fusion,referensi,2014,10.1016/j.apgeog.2014.01.003,5,8,30,64,0.000129
+W3090964982,Evaluation of Light Gradient Boosted Machine Learning Technique in Large Scale Land Use and Land Cover Classification,referensi,2020,10.3390/environments7100084,4,4,30,64,0.000408
+W2988576146,Optimal Input Features for Tree Species Classification in Central Europe Based on Multi-Temporal Sentinel-2 Data,referensi,2019,10.3390/rs11222599,4,3,30,64,3e-05
+W2799727945,EXPLORING CAPABILITIES OF SENTINEL-2 FOR VEGETATION MAPPING USING RANDOM FOREST,referensi,2018,10.5194/isprs-archives-xlii-3-1499-2018,7,1,26,64,0.000312
+W3171474958,Assessment of Deep Learning Techniques for Land Use Land Cover Classification in Southern New Caledonia,referensi,2021,10.3390/rs13122257,7,2,30,63,0.000941
+W2755013453,Developments in Landsat Land Cover Classification Methods: A Review,referensi,2017,10.3390/rs9090967,8,1,25,63,4.9e-05
+W2966050092,Population–Urbanization–Energy Nexus: A Review,referensi,2019,10.3390/resources8030136,4,6,29,62,7.8e-05
+W4293592188,"Comparing Four Machine Learning Algorithms for Land Cover Classification in Gold Mining: A Case Study of Kyaukpahto Gold Mine, Northern Myanmar",referensi,2022,10.3390/su141710754,5,5,27,62,4.5e-05
+W4401591307,Modeling of land use and land cover changes using google earth engine and machine learning approach: implications for landscape management,referensi,2024,10.1186/s40068-024-00366-3,7,2,25,62,0.000111
+W3217586766,Deep Transfer Learning for Land Use and Land Cover Classification: A Comparative Study,referensi,2021,10.3390/s21238083,7,2,26,61,0.000628
+W2943550631,Methodological evaluation of vegetation indexes in land use and land cover (LULC) classification,referensi,2019,10.1080/24749508.2019.1608409,8,4,23,61,0.000108
+W2437953928,A Comparison of Machine Learning Algorithms for Mapping of Complex Surface-Mined and Agricultural Landscapes Using ZiYuan-3 Stereo Satellite Imagery,referensi,2016,10.3390/rs8060514,5,2,27,60,6e-05
+W4206966223,Designing a European-Wide Crop Type Mapping Approach Based on Machine Learning Algorithms Using LUCAS Field Survey and Sentinel-2 Data,referensi,2022,10.3390/rs14030541,6,3,25,60,0.000126
+W252376446,Classification and change detection of built-up lands from Landsat-7 ETM+ and Landsat-8 OLI/TIRS imageries: A comparative assessment of various spectral indices,referensi,2015,10.1016/j.ecolind.2015.03.037,5,8,28,58,7.1e-05
+W2218047931,Machine learning in geosciences and remote sensing,referensi,2015,10.1016/j.gsf.2015.07.003,7,4,26,58,0.00021
+W4384501801,Using machine learning and remote sensing to track land use/land cover changes due to armed conflict,referensi,2023,10.1016/j.scitotenv.2023.165600,6,2,23,58,2e-05
+W2148143831,SMOTE: Synthetic Minority Over-sampling Technique,referensi,2002,10.1613/jair.953,7,4,22,58,0.000128
+W3093130013,Understanding deep learning in land use classification based on Sentinel-2 time series,referensi,2020,10.1038/s41598-020-74215-5,8,3,27,56,0.002986
+W2119879130,Per-pixel vs. object-based classification of urban land cover extraction using high spatial resolution imagery,referensi,2011,10.1016/j.rse.2010.12.017,6,3,26,56,0.000222
+W4391257015,Google Earth Engine-based mapping of land use and land cover for weather forecast models using Landsat 8 imagery,referensi,2024,10.1016/j.ecoinf.2024.102498,8,2,24,56,0.000221
+W3129412873,A Modified Bare Soil Index to Identify Bare Land Features during Agricultural Fallow-Period in Southeast Asia Using Landsat 8,referensi,2021,10.3390/land10030231,6,4,24,56,0.000108
+W2080441468,Evaluation of Sentinel-2 Red-Edge Bands for Empirical Estimation of Green LAI and Chlorophyll Content,referensi,2011,10.3390/s110707063,7,4,23,56,0.000111
+W2033388392,"Evaluation of SVM, RVM and SMLR for Accurate Image Classification With Limited Ground Data",referensi,2012,10.1109/jstars.2012.2215310,3,6,26,55,1.5e-05
+W3012554302,"Synergistic use of Sentinel-1 and Sentinel-2 for improved LULC mapping with special reference to bad land class: a case study for Yamuna River floodplain, India",referensi,2020,10.1007/s41324-020-00325-x,5,7,26,55,0.001407
+W2418853085,Sentinel-2’s Potential for Sub-Pixel Landscape Feature Detection,referensi,2016,10.3390/rs8060488,6,3,24,55,9.2e-05
+W2955918140,Comparison of Various Indices to Differentiate Built-up and Bare Soil with Sentinel 2 Data,referensi,2019,10.1007/978-981-13-7067-0_39,4,8,25,54,3.3e-05
+W4200110597,"Analysis on Land-Use Change and Its Driving Mechanism in Xilingol, China, during 2000–2020 Using the Google Earth Engine",referensi,2021,10.3390/rs13245134,4,8,25,54,4.6e-05
+W2981869998,Evaluation and comparison of eight machine learning models in land use/land cover mapping using Landsat 8 OLI: a case study of the northern region of Iran,referensi,2019,10.1007/s42452-019-1527-8,8,1,24,54,0.000187
+W3186140930,"Input imagery, classifiers, and cloud computing: Insights from multi-temporal LULC mapping in the Cambodian Mekong Delta",referensi,2021,10.1080/22797254.2021.1948356,7,4,24,54,0.000594
+W2897712269,Long-Term Surface Water Dynamics Analysis Based on Landsat Imagery and the Google Earth Engine Platform: A Case Study in the Middle Yangtze River Basin,referensi,2018,10.3390/rs10101635,3,6,26,53,0.0
+W3090352315,Analysis of Normalized Difference Vegetation Index (NDVI) multi-temporal series for the production of forest cartography,referensi,2020,10.1016/j.rsase.2020.100419,4,8,25,53,4.4e-05
+W3191916205,Performance evaluation of machine learning algorithms using optical and microwave data for LULC classification,referensi,2021,10.1016/j.rsase.2021.100599,5,1,25,53,0.000239
+W2995788753,Crop classification in a heterogeneous agricultural environment using ensemble classifiers and single-date Sentinel-2A imagery,referensi,2019,10.1080/10106049.2019.1700556,7,7,24,53,0.001578
+W2795268736,Disturbance-Informed Annual Land Cover Classification Maps of Canada's Forested Ecosystems for a 29-Year Landsat Time Series,referensi,2018,10.1080/07038992.2018.1437719,5,1,24,53,0.00014
+W2331582811,Assessment of the Added-Value of Sentinel-2 for Detecting Built-up Areas,referensi,2016,10.3390/rs8040299,8,3,22,53,0.000957
+W2913976808,Separating Built-Up Areas from Bare Land in Mediterranean Cities Using Sentinel-2A Imagery,referensi,2019,10.3390/rs11030345,7,1,22,53,3.7e-05
+W2935706473,Mapping Forest Type and Tree Species on a Regional Scale Using Multi-Temporal Sentinel-2 Data,referensi,2019,10.3390/rs11080929,5,1,22,53,0.000143
+W2913586827,Evaluation of Sentinel-2 time-series for mapping floodplain grassland plant communities,referensi,2019,10.1016/j.rse.2019.01.018,3,5,26,52,2.5e-05
+W3088575968,Large-Scale and High-Resolution Crop Mapping in China Using Sentinel-2 Satellite Imagery,referensi,2020,10.3390/agriculture10100433,3,3,25,52,3.3e-05
+W2604870469,"Comparison of support vector machine, random forest and neural network classifiers for tree species classification on airborne hyperspectral APEX images",referensi,2017,10.1080/22797254.2017.1299557,5,8,25,52,2.8e-05
+W4223520639,Performance and the Optimal Integration of Sentinel-1/2 Time-Series Features for Crop Classification in Northern Mongolia,referensi,2022,10.3390/rs14081830,3,5,25,52,2.4e-05
+W4309003914,Land-Use and Land-Cover Classification in Semi-Arid Areas from Medium-Resolution Remote-Sensing Imagery: A Deep Learning Approach,referensi,2022,10.3390/s22228750,7,2,23,52,0.000166
+W3166233479,"Assessment of land use and land cover change detection and prediction using remote sensing and CA Markov in the northern coastal districts of Tamil Nadu, India",referensi,2021,10.1007/s11356-021-15782-6,8,2,22,52,0.000582
+W4223440009,Deforestation-induced climate change reduces carbon storage in remaining tropical forests,referensi,2022,10.1038/s41467-022-29601-0,3,6,24,51,7.2e-05
+W4383268025,COMPARISON OF MACHINE LEARNING ALGORITHMS FOR LAND USE AND LAND COVER ANALYSIS USING GOOGLE EARTH ENGINE (CASE STUDY: WANGGU WATERSHED),referensi,2023,10.30536/j.ijreses.2022.v19.a3803,5,2,23,51,0.000402
+W3198721099,Time series remote sensing image classification framework using combination of deep learning and multiple classifiers system,referensi,2021,10.1016/j.jag.2021.102477,5,6,23,51,8e-05
+W2008085934,"Monitoring US agriculture: the US Department of Agriculture, National Agricultural Statistics Service, Cropland Data Layer Program",referensi,2011,10.1080/10106049.2011.562309,6,3,21,51,0.000996
+W2999615587,From local explanations to global understanding with explainable AI for trees,referensi,2020,10.1038/s42256-019-0138-9,4,4,23,50,0.000367
+W3185051919,Spatial and temporal deep learning methods for deriving land-use following deforestation: A pan-tropical case study using Landsat time series,referensi,2021,10.1016/j.rse.2021.112600,5,3,24,49,0.000333
+W2885696803,Global land change from 1982 to 2016,referensi,2018,10.1038/s41586-018-0411-9,4,5,24,49,9e-06
+W3158568413,"Satellite-based data fusion crop type classification and mapping in Rio Grande do Sul, Brazil",referensi,2021,10.1016/j.isprsjprs.2021.04.015,3,5,24,49,2.6e-05
+W4386761531,Evaluation of different machine learning algorithms for LULC classification in heterogeneous landscape by using remote sensing and GIS techniques,referensi,2023,10.1088/2631-8695/acfa64,5,2,22,49,4.1e-05
+W3047317383,Deep Learning for Land Use and Land Cover Classification Based on Hyperspectral and Multispectral Earth Observation Data: A Review,referensi,2020,10.3390/rs12152495,8,2,22,49,0.000917
+W3197416260,A comparative analysis of different pixel and object-based classification algorithms using multi-source high spatial resolution satellite data for LULC mapping,referensi,2021,10.1007/s12145-021-00685-4,7,2,22,49,2.1e-05
+W2139086914,RANDOM FORESTS FOR CLASSIFICATION IN ECOLOGY,referensi,2007,10.1890/07-0539.1,10,4,18,49,5.2e-05
+W2955716942,Land use and land cover mapping in wetlands one step closer to the ground: Sentinel-2 versus landsat 8,referensi,2019,10.1016/j.jenvman.2019.06.084,6,1,22,48,2.5e-05
+W1554190159,An Evaluation of Different Training Sample Allocation Schemes for Discrete and Continuous Land Cover Classification Using Decision Tree-Based Algorithms,referensi,2015,10.3390/rs70809655,7,3,21,48,0.000132
+W2902880055,"Land Use/Land Cover (LULC) Using Landsat Data Series (MSS, TM, ETM+ and OLI) in Azrou Forest, in the Central Middle Atlas of Morocco",referensi,2018,10.3390/environments5120131,7,1,21,48,0.000198
+W4210296558,Urbanisation-driven land degradation and socioeconomic challenges in peri-urban areas: Insights from Southern Europe,referensi,2022,10.1007/s13280-022-01701-7,4,8,23,47,1.3e-05
+W3200731785,"A Synthesis of Land Use/Land Cover Studies: Definitions, Classification Systems, Meta-Studies, Challenges and Knowledge Gaps on a Global Landscape",referensi,2021,10.3390/land10090994,8,2,22,47,0.000565
+W2813443191,A new spectral index for the extraction of built-up land features from Landsat 8 satellite imagery,referensi,2018,10.1080/10106049.2018.1497094,3,3,22,47,0.0
+W1976193075,Selecting and interpreting measures of thematic classification accuracy,referensi,1997,10.1016/s0034-4257(97)00083-7,4,5,20,47,7e-06
+W2810004461,An object-based convolutional neural network (OCNN) for urban land use classification,referensi,2018,10.1016/j.rse.2018.06.034,7,3,20,47,0.000304
+W4285261518,"Analysis of Post-flood Impacts on Sentinel-2 Data Using Non-parametric Machine Learning Classifiers: A Case Study from Bihar Floods, Saharsa, India",referensi,2022,10.1007/978-981-19-2719-5_14,5,1,19,47,0.000149
+W2942497932,Integration of Convolutional Neural Networks and Object-Based Post-Classification Refinement for Land Use and Land Cover Mapping with Optical and SAR Data,referensi,2019,10.3390/rs11060690,6,3,22,46,0.000108
+W2212201313,Examining the potential of Sentinel-2 MSI spectral resolution in quantifying above ground biomass across different fertilizer treatments,referensi,2015,10.1016/j.isprsjprs.2015.10.005,5,3,22,46,0.000662
+W1996777760,Comparison of Classification Algorithms and Training Sample Sizes in Urban Land Classification with Landsat Thematic Mapper Imagery,referensi,2014,10.3390/rs6020964,7,1,20,46,0.0018
+W3090679658,GLC_FCS30: global land-cover product with fine classification system at 30 m using time-series Landsat imagery,referensi,2021,10.5194/essd-13-2753-2021,5,3,20,46,0.000116
+W3034892684,Addressing the need for improved land cover map products for policy support,referensi,2020,10.1016/j.envsci.2020.04.005,5,3,20,46,4.5e-05
+W4307291157,Land Use/Land Cover Mapping Based on GEE for the Monitoring of Changes in Ecosystem Types in the Upper Yellow River Basin over the Tibetan Plateau,referensi,2022,10.3390/rs14215361,6,2,19,46,2.6e-05
+W4224988789,Optimum Feature and Classifier Selection for Accurate Urban Land Use/Cover Mapping from Very High Resolution Satellite Imagery,referensi,2022,10.3390/rs14092097,3,5,22,45,1.5e-05
+W3098067298,"Extraction of built-up area using multi-sensor data—A case study based on Google earth engine in Zhejiang Province, China",referensi,2020,10.1080/01431161.2020.1809027,3,8,22,45,7e-06
+W2004056710,A Meta-Analysis of Global Urban Land Expansion,referensi,2011,10.1371/journal.pone.0023777,6,4,20,45,9.6e-05
+W2895854890,Synergistic Use of Radar Sentinel-1 and Optical Sentinel-2 Imagery for Crop Mapping: A Case Study for Belgium,referensi,2018,10.3390/rs10101642,6,4,18,45,0.000111
+W3147841105,Mapping Land Use/Cover Dynamics of the Yellow River Basin from 1986 to 2018 Supported by Google Earth Engine,referensi,2021,10.3390/rs13071299,3,5,22,44,3e-06
+W3003513242,Classification of Indian cities using Google Earth Engine,referensi,2019,10.1080/1747423x.2020.1720842,3,8,22,44,1.2e-05
+W1522301498,Adam: A Method for Stochastic Optimization,referensi,2014,10.48550/arxiv.1412.6980,6,2,21,44,0.000748
+W4313530822,"Identifying the land use land cover (LULC) changes using remote sensing and GIS approach: A case study at Bhaluka in Mymensingh, Bangladesh",referensi,2023,10.1016/j.cscee.2022.100293,7,2,20,44,8.9e-05
+W1686810756,Very Deep Convolutional Networks for Large-Scale Image Recognition,referensi,2014,10.48550/arxiv.1409.1556,5,2,20,44,0.000926
+W3023149787,Remote Sensing for Precision Agriculture: Sentinel-2 Improved Features and Applications,referensi,2020,10.3390/agronomy10050641,6,4,19,44,0.000102
+W2807838091,Mapping Vegetation and Land Use Types in Fanjingshan National Nature Reserve Using Google Earth Engine,referensi,2018,10.3390/rs10060927,7,6,15,44,2.2e-05
+W4281756631,Machine Learning Classification of Fused Sentinel-1 and Sentinel-2 Image Data towards Mapping Fruit Plantations in Highly Heterogenous Landscapes,referensi,2022,10.3390/rs14112621,5,4,21,43,0.000181
+W4390812147,Novel approach for the LULC change detection using GIS & Google Earth Engine through spatiotemporal analysis to evaluate the urbanization growth of Ahmedabad city,referensi,2024,10.1016/j.rineng.2024.101788,5,2,20,43,5.5e-05
+W3133146351,Comparison of Support Vector Machines and Random Forests for Corine Land Cover Mapping,referensi,2021,10.3390/rs13040777,5,5,20,43,9e-05
+W4383751735,Machine Learning Algorithms for Satellite Image Classification Using Google Earth Engine and Landsat Satellite Data: Morocco Case Study,referensi,2023,10.1109/access.2023.3293828,7,4,20,43,8.3e-05
+W2996984840,Mapping cropping intensity in China using time series Landsat and Sentinel-2 images and Google Earth Engine,referensi,2019,10.1016/j.rse.2019.111624,5,6,20,43,4.8e-05
+W4399040221,An integrated GEE and machine learning framework for detecting ecological stability under land use/land cover changes,referensi,2024,10.1016/j.gecco.2024.e03010,6,2,19,43,3e-05
+W2811511299,Applying Built-Up and Bare-Soil Indices from Landsat 8 to Cities in Dry Climates,referensi,2018,10.3390/land7030081,4,4,19,43,2e-05
+W2038819298,BCI: A biophysical composition index for remote sensing of urban environments,referensi,2012,10.1016/j.rse.2012.09.009,3,8,21,42,0.0
+W1965177832,Challenges and opportunities in mapping land use intensity globally,referensi,2013,10.1016/j.cosust.2013.06.002,5,7,20,42,6.8e-05
+W3205663347,"Mapping and Monitoring of Land Cover/Land Use (LCLU) Changes in the Crozon Peninsula (Brittany, France) from 2007 to 2018 by Machine Learning Algorithms (Support Vector Machine, Random Forest, and Convolutional Neural Network) and by Post-classification Comparison (PCC)",referensi,2021,10.3390/rs13193899,8,5,20,42,7.3e-05
+W2949456398,"Large-Area, High Spatial Resolution Land Cover Mapping Using Random Forests, GEOBIA, and NAIP Orthophotography: Findings and Recommendations",referensi,2019,10.3390/rs11121409,4,2,19,42,3.3e-05
+W2168481151,Thematic Map Comparison,referensi,2004,10.14358/pers.70.5.627,5,5,18,42,1.6e-05
+W4294214983,Interrater reliability: the kappa statistic,referensi,2012,10.11613/bm.2012.031,6,1,18,42,9e-06
+W2011010318,A comparison of vegetation indices over a global set of TM images for EOS-MODIS,referensi,1997,10.1016/s0034-4257(96)00112-5,5,6,18,42,1.6e-05
+W2082874195,An assessment of the effectiveness of decision tree methods for land cover classification,referensi,2003,10.1016/s0034-4257(03)00132-9,4,2,18,42,9e-06
+W2700341059,dtwSat: Time-Weighted Dynamic Time Warping for Satellite Image Time Series Analysis in R,referensi,2019,10.18637/jss.v088.i05,5,1,18,42,9.3e-05
+W3002507960,Improving the accuracy of land cover classification in cloud persistent areas using optical and radar satellite image time series,referensi,2020,10.1111/2041-210x.13359,5,4,18,41,8e-06
+W3081939977,"High-Resolution Surface Water Classifications of the Xingu River, Brazil, Pre and Post Operationalization of the Belo Monte Hydropower Complex",referensi,2020,10.3390/data5030075,3,2,18,41,7e-06
+W2803051956,A Cloud-Based Multi-Temporal Ensemble Classifier to Map Smallholder Farming Systems,referensi,2018,10.3390/rs10050729,4,6,18,41,1.6e-05
+W3039495143,Analyses of land use land cover (LULC) change and built-up expansion in the suburb of a metropolitan city: Spatio-temporal analysis of Delhi NCR using landsat datasets,referensi,2020,10.1016/j.jum.2020.05.004,7,2,17,41,0.000199
+W2589453516,Effect of Training Class Label Noise on Classification Performances for Land Cover Mapping with Satellite Image Time Series,referensi,2017,10.3390/rs9020173,4,3,20,40,3.2e-05
+W4377016701,Dynamicity of Land Use/Land Cover (LULC) An analysis from peri-urban and rural neighbourhoods of Durgapur Municipal Corporation (DMC) in India,referensi,2023,10.1016/j.regsus.2023.05.001,3,2,19,40,1.1e-05
+W2612271937,Superpixels and Polygons Using Simple Non-iterative Clustering,referensi,2017,10.1109/cvpr.2017.520,5,4,19,40,1.3e-05
+W3039947102,"Performance evaluation of MLE, RF and SVM classification algorithms for watershed scale land use/land cover mapping using sentinel 2 bands",referensi,2020,10.1016/j.rsase.2020.100351,6,4,19,40,4.7e-05
+W2012686349,Optimization of soil-adjusted vegetation indices,referensi,1996,10.1016/0034-4257(95)00186-7,6,4,18,40,3.2e-05
+W4323924298,Random forest classifications for landuse mapping to assess rapid flood damage using Sentinel-1 and Sentinel-2 data,referensi,2023,10.1016/j.rsase.2023.100947,4,1,17,40,0.000119
+W2897856113,Guidance on and comparison of machine learning classifiers for Landsat-based land cover and land use mapping,referensi,2018,10.1080/01431161.2018.1524179,7,1,17,40,0.000115
+W4313650698,Classification of land use/land cover using artificial intelligence (ANN-RF),referensi,2023,10.3389/frai.2022.964279,10,2,15,40,0.000109
+W2946090470,Key determinants of global land-use projections,referensi,2019,10.1038/s41467-019-09945-w,3,6,19,39,3.5e-05
+W4310787115,"Modelling land use/land cover (LULC) change dynamics, future prospects, and its environmental impacts based on geospatial data models and remote sensing data",referensi,2022,10.1007/s11356-022-24442-2,4,2,19,39,0.000507
+W2967165937,"Lessons learned implementing an operational continuous United States national land change monitoring capability: The Land Change Monitoring, Assessment, and Projection (LCMAP) approach",referensi,2019,10.1016/j.rse.2019.111356,3,3,19,39,2.2e-05
+W1995581599,Automated Water Extraction Index: A new technique for surface water mapping using Landsat imagery,referensi,2013,10.1016/j.rse.2013.08.029,7,8,18,39,2.4e-05
+W3080892035,EXPLORING SENTINEL-2 FOR LAND COVER AND CROP MAPPING IN PORTUGAL,referensi,2020,10.5194/isprs-archives-xliii-b3-2020-83-2020,5,3,18,39,0.000142
+W3083207009,Assessing SAR C-band data to effectively distinguish modified land uses in a heavily disturbed Amazon forest,referensi,2020,10.1016/j.jag.2020.102214,6,4,17,39,4.6e-05
+W3080319602,Reconstructing Three Decades of Land Use and Land Cover Changes in Brazilian Biomes with Landsat Archive and Earth Engine,referensi,2020,10.3390/rs12172735,7,4,17,39,0.000447
+W4321482447,Urban land-use classification using machine learning classifiers: comparative evaluation and post-classification multi-feature fusion approach,referensi,2023,10.1080/22797254.2023.2173659,6,2,17,39,0.00011
+W2792369728,A new synergistic approach for monitoring wetlands using Sentinels -1 and 2 data with object-based machine learning algorithms,referensi,2018,10.1016/j.envsoft.2018.01.023,5,4,16,39,6.2e-05
+W3048862661,Multispectral and hyperspectral images based land use / land cover change prediction analysis: an extensive review,referensi,2020,10.1007/s11042-020-09531-z,5,7,19,38,0.001765
+W2058723831,Mapping paddy rice agriculture in southern China using multi-temporal MODIS images,referensi,2005,10.1016/j.rse.2004.12.009,4,4,19,38,1.2e-05
+W4391882981,"Utilizing Sentinel-2 Satellite Imagery for LULC and NDVI Change Dynamics for Gelephu, Bhutan",referensi,2024,10.3390/app14041578,4,6,18,38,4.8e-05
+W4313826317,Deep Learning Semantic Segmentation for Land Use and Land Cover Types Using Landsat 8 Imagery,referensi,2023,10.3390/ijgi12010014,4,1,18,38,0.00024
+W172260869,"Beyond Accuracy, F-Score and ROC: A Family of Discriminant Measures for Performance Evaluation",referensi,2006,10.1007/11941439_114,3,4,17,38,1.2e-05
+W2412588858,Deep Learning for Remote Sensing Data: A Technical Tutorial on the State of the Art,referensi,2016,10.1109/mgrs.2016.2540798,6,3,17,38,0.00065
+W2247062920,A Review of the Application of Optical and Radar Remote Sensing Data Fusion to Land Use Mapping and Monitoring,referensi,2016,10.3390/rs8010070,6,4,16,38,9.6e-05
+W2790063226,A comparison of resampling methods for remote sensing classification and accuracy assessment,referensi,2018,10.1016/j.rse.2018.02.026,5,3,17,37,0.000106
+W2755465408,Semiautomatic approach for land cover classification: a remote sensing study for arid climate in southeastern Tunisia,referensi,2017,10.1007/s41207-017-0036-7,5,2,16,37,0.000116
+W2910829991,"Classification of Land Cover, Forest, and Tree Species Classes with ZiYuan-3 Multispectral and Stereo Data",referensi,2019,10.3390/rs11020164,3,6,16,37,0.0
+W1971240982,"Land cover change assessment using decision trees, support vector machines and maximum likelihood classification algorithms",referensi,2009,10.1016/j.jag.2009.11.002,8,1,15,37,0.000445
+W1980318860,Land use and land cover classification over a large area in Iran based on single date analysis of satellite imagery,referensi,2011,10.1016/j.isprsjprs.2011.04.001,5,7,17,36,0.000413
+W2490264735,Detecting the Boundaries of Urban Areas in India: A Dataset for Pixel-Based Image Classification in Google Earth Engine,referensi,2016,10.3390/rs8080634,5,6,17,36,1.1e-05
+W3096936835,High-resolution wall-to-wall land-cover mapping and land change assessment for Australia from 1985 to 2015,referensi,2020,10.1016/j.rse.2020.112148,4,3,17,36,1e-05
+W3121069613,Sentinel-2 Satellite Imagery for Urban Land Cover Classification by Optimized Random Forest Classifier,referensi,2021,10.3390/app11020543,7,5,16,36,9.5e-05
+W2058781237,Fusion of High Resolution Aerial Multispectral and LiDAR Data: Land Cover in the Context of Urban Mosquito Habitat,referensi,2011,10.3390/rs3112364,4,2,16,36,1.3e-05
+W3165962056,"Spatio-temporal classification and prediction of land use and land cover change for the Vembanad Lake system, Kerala: a machine learning approach",referensi,2021,10.1007/s11356-021-17257-0,7,2,16,36,2.8e-05
+W2066131315,Global forecasts of urban expansion to 2030 and direct impacts on biodiversity and carbon pools,referensi,2012,10.1073/pnas.1211658109,7,4,16,36,7e-06
+W4229007566,"A comparative evaluation of state-of-the-art ensemble learning algorithms for land cover classification using WorldView-2, Sentinel-2 and ROSIS imagery",referensi,2022,10.1007/s12517-022-10243-x,4,4,16,36,0.000185
+W2996948100,Dimensionality Reduction and Feature Selection for Object-Based Land Cover Classification based on Sentinel-1 and Sentinel-2 Time Series Using Google Earth Engine,referensi,2019,10.3390/rs12010076,4,6,15,36,5e-06
+W4400762160,Random forests,referensi,2024,10.29172/7c2a6982-6d72-4cd8-bba6-2fccb06a7011,7,4,14,36,1.9e-05
+W2946046457,Object-Based Land Cover Classification of Cork Oak Woodlands using UAV Imagery and Orfeo ToolBox,referensi,2019,10.3390/rs11101238,4,4,17,35,7.3e-05
+W3087890773,Improving land cover classification in an urbanized coastal area by random forests: The role of variable selection,referensi,2020,10.1016/j.rse.2020.112105,6,5,16,35,1.3e-05
+W4295883582,Sentinel-2 Data for Land Use Mapping: Comparing Different Supervised Classifications in Semi-Arid Areas,referensi,2022,10.3390/agriculture12091429,5,5,16,35,1.2e-05
+W4321373850,"Prediction of Future Land Use/Land Cover Changes Using a Coupled CA-ANN Model in the Upper Omo–Gibe River Basin, Ethiopia",referensi,2023,10.3390/rs15041148,5,2,16,35,0.002038
+W4378191420,Land Use Land Cover Classification in Remote Sensing Using Machine Learning Techniques,referensi,2023,10.1109/ihcsp56702.2023.10127126,6,1,16,35,0.000103
+W2115769370,Mapping CORINE Land Cover from Sentinel-1A SAR and SRTM Digital Elevation Model Data using Random Forests,referensi,2015,10.3390/rs71114876,5,5,16,35,0.000187
+W2000102737,A modified soil adjusted vegetation index,referensi,1994,10.1016/0034-4257(94)90134-1,8,4,12,35,2e-06
+W2121025662,Global land cover mapping from MODIS: algorithms and early results,referensi,2002,10.1016/s0034-4257(02)00078-0,5,5,16,34,1.4e-05
+W2912253559,Regional Groundwater Potential Analysis Using Classification and Regression Trees,referensi,2019,10.1016/b978-0-12-815226-3.00022-3,3,6,16,34,1.4e-05
+W2921254630,Construction of a drought monitoring model using deep learning based on multi-source remote sensing data,referensi,2019,10.1016/j.jag.2019.03.006,3,6,16,34,1.4e-05
+W2065040528,Sampling designs for accuracy assessment of land cover,referensi,2009,10.1080/01431160903131000,5,1,15,34,1.3e-05
+W2538244214,Convolutional Neural Networks for Large-Scale Remote-Sensing Image Classification,referensi,2016,10.1109/tgrs.2016.2612821,5,5,15,34,0.000425
+W4402049234,Assessment of Machine Learning Algorithms for Land Cover Classification in a Complex Mountainous Landscape,referensi,2024,10.1007/s41651-024-00195-z,5,2,14,34,2.5e-05
+W2087556827,Training set size requirements for the classification of a specific class,referensi,2006,10.1016/j.rse.2006.03.004,4,1,13,34,1.3e-05
+W2008347724,Landsat continuity: Issues and opportunities for land cover monitoring,referensi,2007,10.1016/j.rse.2007.07.004,5,1,16,33,4.2e-05
+W3178168147,A global analysis of the temporal availability of PlanetScope high spatial resolution multi-spectral imagery,referensi,2021,10.1016/j.rse.2021.112586,3,2,16,33,0.0
+W4286493286,"Mapping of cropland, cropping patterns and crop types by combining optical remote sensing images with decision tree classifier and random forest",referensi,2022,10.1080/10095020.2022.2100287,6,6,16,33,1.4e-05
+W4399361816,"Assessment of land use-land cover dynamics and its future projection through Google Earth Engine, machine learning and QGIS-MOLUSCE: A case study in Jagatsinghpur district, Odisha, India",referensi,2024,10.1007/s12040-024-02305-3,4,2,16,33,0.000193
+W3013089811,"Land Use Change, Spatial Interaction, and Sustainable Development in the Metropolitan Urban Areas, South Sulawesi Province, Indonesia",referensi,2020,10.3390/land9030095,3,2,16,33,0.000174
+W2946413603,Using of Multi-Source and Multi-Temporal Remote Sensing Data Improves Crop-Type Mapping in the Subtropical Agriculture Region,referensi,2019,10.3390/s19102401,4,4,16,33,0.000113
+W2807718286,APPLYING RANDOM FOREST CLASSIFICATION TO MAP LAND USE/LAND COVER USING LANDSAT 8 OLI,referensi,2018,10.5194/isprs-archives-xlii-3-w4-363-2018,5,1,15,33,0.001879
+W2912934387,Bagging Predictors,referensi,1996,10.1007/bf00058655,6,1,14,33,6e-06
+W3160732124,"Using Sentinel-1, Sentinel-2, and Planet Imagery to Map Crop Type of Smallholder Farms",referensi,2021,10.3390/rs13101870,6,4,13,33,5.1e-05
+W4303832955,Land Use and Land Cover Mapping in the Era of Big Data,referensi,2022,10.3390/land11101692,8,2,15,32,0.000169
+W4288420805,Fifty years of Landsat science and impacts,referensi,2022,10.1016/j.rse.2022.113195,5,3,15,32,0.000235
+W3008439211,Deep learning in environmental remote sensing: Achievements and challenges,referensi,2020,10.1016/j.rse.2020.111716,6,3,15,32,0.000112
+W3081716019,Assessment of Sentinel-2 Satellite Images and Random Forest Classifier for Rainforest Mapping in Gabon,referensi,2020,10.3390/f11090941,5,4,15,32,6.5e-05
+W2030025097,Meta-discoveries from a synthesis of satellite-based land-cover mapping research,referensi,2014,10.1080/01431161.2014.930206,7,6,14,32,5.1e-05
+W3082106469,"Comparison of Machine-Learning Methods for Urban Land-Use Mapping in Hangzhou City, China",referensi,2020,10.3390/rs12172817,5,5,15,31,1.9e-05
+W3159278315,Spatial dependence between training and test sets: another pitfall of classification accuracy assessment in remote sensing,referensi,2021,10.1007/s10994-021-05972-1,5,4,15,31,7.8e-05
+W3028248982,Integration of Sentinel-1 and Sentinel-2 Data for Land Cover Mapping Using W-Net,referensi,2020,10.3390/s20102969,3,2,15,31,1e-05
+W2520771490,Random Forest Algorithm for Land Cover Classification,referensi,2016,,8,5,14,31,0.00037
+W4285214781,Land Use Land Cover Classification Using Different ML Algorithms on Sentinel-2 Imagery,referensi,2022,10.1007/978-981-19-0840-8_59,6,2,14,31,3.6e-05
+W4323022345,Interpretable Deep Learning Framework for Land Use and Land Cover Classification in Remote Sensing Using SHAP,referensi,2023,10.1109/lgrs.2023.3251652,8,2,14,31,0.002567
+W2897285410,The Harmonized Landsat and Sentinel-2 surface reflectance data set,referensi,2018,10.1016/j.rse.2018.09.002,9,1,14,31,8.3e-05
+W4407239100,"Land-Use Land-Cover Dynamics and Future Projections Using GEE, ML, and QGIS-MOLUSCE: A Case Study in Manisa",referensi,2025,10.3390/su17041363,4,4,14,31,1.4e-05
+W2766138163,The effect of fusing Sentinel-2 bands on land-cover classification,referensi,2017,10.1080/01431161.2017.1392640,5,3,14,31,0.000191
+W2030165874,Large-area crop mapping using time-series MODIS 250 m NDVI data: An assessment for the U.S. Central Great Plains,referensi,2007,10.1016/j.rse.2007.07.019,5,3,13,31,0.000357
+W2564730549,Multi-source remotely sensed data fusion for improving land cover classification,referensi,2016,10.1016/j.isprsjprs.2016.12.008,6,5,14,30,0.000269
+W2808374792,Land cover classification analysis of volcanic island in Aleutian Arc using an artificial neural network (ANN) and a support vector machine (SVM) from Landsat imagery,referensi,2018,10.1007/s12303-018-0023-2,5,1,14,30,6e-06
+W2997168047,Improvement in Land Cover and Crop Classification based on Temporal Features Learning from Sentinel-2 Data Using Recurrent-Convolutional Neural Network (R-CNN),referensi,2019,10.3390/app10010238,5,3,14,30,8.9e-05
+W4245539475,"Assessing the Accuracy of Remotely Sensed Data: Principles and Practices, Second Edition",referensi,2008,10.1201/9781420055139,7,5,13,30,3e-06
+W2122111042,Nearest neighbor pattern classification,referensi,1967,10.1109/tit.1967.1053964,5,1,13,30,1e-05
+W4405610928,Current and Potential Land Use/Land Cover (LULC) Scenarios in Dry Lands Using a CA-Markov Simulation Model and the Classification and Regression Tree (CART) Method: A Cloud-Based Google Earth Engine (GEE) Approach,referensi,2024,10.3390/su162411130,3,2,14,29,1e-05
+W2004206930,Sample size determination for image classification accuracy assessment and comparison,referensi,2009,10.1080/01431160903130937,5,4,14,29,5e-06
+W1989266958,Selection of classification techniques for land use/land cover change investigation,referensi,2012,10.1016/j.asr.2012.06.032,6,1,14,29,0.00013
+W2169627224,Testing the red edge channel for improving land-use classifications based on high-resolution multi-spectral satellite data,referensi,2012,10.1080/01431161.2012.666812,5,3,12,29,1.5e-05
+W3203391155,Progress and Trends in the Application of Google Earth and Google Earth Engine,referensi,2021,10.3390/rs13183778,5,2,12,29,1.2e-05
+W2100714408,Rule-Based Classification Systems Using Classification and Regression Tree (CART) Analysis,referensi,2001,,5,5,12,29,2e-06
+W2029185882,Land Cover Classification of Landsat Data with Phenological Features Extracted from Time Series MODIS NDVI Data,referensi,2014,10.3390/rs61111518,3,3,14,28,0.000306
+W3119605326,Current and near-term advances in Earth observation for ecological applications,referensi,2021,10.1186/s13717-020-00255-4,3,2,14,28,1.6e-05
+W2907353757,Delineation of Cocoa Agroforests Using Multiseason Sentinel-1 SAR Images: A Low Grey Level Range Reduces Uncertainties in GLCM Texture-Based Mapping,referensi,2019,10.3390/ijgi8040179,5,4,13,28,7.4e-05
+W4280639351,Land use land cover classification of remote sensing images based on the deep learning approaches: a statistical analysis and review,referensi,2022,10.1007/s12517-022-10246-8,4,2,13,28,1.7e-05
+W4318479452,"Forest Land Resource Information Acquisition with Sentinel-2 Image Utilizing Support Vector Machine, K-Nearest Neighbor, Random Forest, Decision Trees and Multi-Layer Perceptron",referensi,2023,10.3390/f14020254,4,1,13,28,4.9e-05
+W2981849677,Multiresolution Segmentation-an optimization approach for high quality multi-scale image segmentation,referensi,2000,,6,3,13,28,5e-06
+W3047569605,"Utilization of Google Earth Engine (GEE) for land cover monitoring over Klang Valley, Malaysia",referensi,2020,10.1088/1755-1315/540/1/012003,4,6,13,28,4e-06
+W2775069442,Co-Orbital Sentinel 1 and 2 for LULC Mapping with Emphasis on Wetlands in a Mediterranean Setting Based on Machine Learning,referensi,2017,10.3390/rs9121259,4,4,13,28,3.4e-05
+W2029058476,A method for integrating MODIS and Landsat data for systematic monitoring of forest cover and change in the Congo Basin,referensi,2008,10.1016/j.rse.2007.11.012,3,6,13,28,1e-06
+W2103079830,Geographic Object-Based Image Analysis – Towards a new paradigm,referensi,2013,10.1016/j.isprsjprs.2013.09.014,5,3,12,28,1.2e-05
+W2890443177,DuPLO: A DUal view Point deep Learning architecture for time series classificatiOn,referensi,2019,10.1016/j.isprsjprs.2019.01.011,5,3,12,28,0.000167
+W2795553744,Use of Sentinel-2 for forest classification in Mediterranean environments,referensi,2018,10.12899/asr-1463,4,4,13,27,1e-05
+W3024860805,Does environmental data increase the accuracy of land use and land cover classification?,referensi,2020,10.1016/j.jag.2020.102128,5,8,13,27,2e-06
+W3163193707,Global land use changes are four times greater than previously estimated,referensi,2021,10.1038/s41467-021-22702-2,4,4,13,27,3e-06
+W2952232639,U-Net: Convolutional Networks for Biomedical Image Segmentation,referensi,2015,10.48550/arxiv.1505.04597,5,3,13,27,0.000132
+W2807778988,A Hybrid CNN + Random Forest Approach to Delineate Debris Covered Glaciers Using Deep Features,referensi,2018,10.1007/s12524-018-0750-x,3,1,13,27,0.0
+W2889780520,A hybrid of deep learning and hand-crafted features based approach for snow cover mapping,referensi,2018,10.1080/01431161.2018.1519277,3,1,13,27,0.0
+W2157675604,Opening the archive: How free data has enabled the science and monitoring promise of Landsat,referensi,2012,10.1016/j.rse.2012.01.010,6,3,13,27,0.000873
+W3145223390,"Land Use and Land Cover Classification Using CNN, SVM, and Channel Squeeze & Spatial Excitation Block",referensi,2021,10.1088/1755-1315/704/1/012048,4,2,12,27,0.000156
+W3016495922,An Overview of Platforms for Big Earth Observation Data Management and Analysis,referensi,2020,10.3390/rs12081253,4,3,12,27,8e-06
+W2070493638,Stochastic gradient boosting,referensi,2002,10.1016/s0167-9473(01)00065-2,4,1,12,27,2.8e-05
+W3135240807,The Effect of DEM on the Land Use/Cover Classification Accuracy of Landsat OLI Images,referensi,2021,10.1007/s12524-021-01318-5,5,7,13,26,0.000531
+W4387232012,Relative performance evaluation of machine learning algorithms for land use classification using multispectral moderate resolution data,referensi,2023,10.1007/s42452-023-05496-4,4,2,13,26,0.00013
+W1967400946,Toward intelligent training of supervised image classifications: directing training data acquisition for SVM classification,referensi,2004,10.1016/j.rse.2004.06.017,4,4,13,26,1.1e-05
+W2952605620,Using Landsat satellite data for assessing the land use and land cover change in Kashmir valley,referensi,2019,10.1007/s10708-019-10037-x,5,1,12,26,2.7e-05
+W2027442956,"Geological mapping using remote sensing data: A comparison of five machine learning algorithms, their response to variations in the spatial distribution of training data and the use of explicit spatial information",referensi,2013,10.1016/j.cageo.2013.10.008,4,1,12,26,7.8e-05
+W2140908571,Detecting trends in forest disturbance and recovery using yearly Landsat time series: 1. LandTrendr — Temporal segmentation algorithms,referensi,2010,10.1016/j.rse.2010.07.008,5,1,12,26,4.6e-05
+W4390501772,Remote sensing based forest cover classification using machine learning,referensi,2024,10.1038/s41598-023-50863-1,6,2,12,26,0.002009
+W3187037246,Mangrove Ecosystem Mapping Using Sentinel-1 and Sentinel-2 Satellite Images and Random Forest Algorithm in Google Earth Engine,referensi,2021,10.3390/rs13132565,8,7,12,26,0.002383
+W4387911428,"Quantitative assessment of Land use/land cover changes in a developing region using machine learning algorithms: A case study in the Kurdistan Region, Iraq",referensi,2023,10.1016/j.heliyon.2023.e21253,4,2,12,26,5.6e-05
+W4390535848,Land use land cover mapping and snow cover detection in Himalayan region using machine learning and multispectral Sentinel-2 satellite imagery,referensi,2024,10.1007/s41870-023-01673-1,6,1,12,26,0.000101
+W3112926737,"Earth Observation Data Cubes for Brazil: Requirements, Methodology and Products",referensi,2020,10.3390/rs12244033,4,1,12,26,2.8e-05
+W2095705004,Dropout: a simple way to prevent neural networks from overfitting,referensi,2014,,4,3,11,26,0.00018
+W4210334192,10 m crop type mapping using Sentinel-2 reflectance and 30 m cropland data layer product,referensi,2022,10.1016/j.jag.2022.102692,4,4,12,25,6e-06
+W2729999264,Mapping Typical Urban LULC from Landsat Imagery without Training Samples or Self-Defined Parameters,referensi,2017,10.3390/rs9070700,3,1,12,25,1e-05
+W2010150056,Modeling spatial patterns of fire occurrence in Mediterranean Europe using Multiple Regression and Random Forest,referensi,2012,10.1016/j.foreco.2012.03.003,3,6,12,25,0.0
+W2082220750,Predicting Spatial and Decadal LULC Changes Through Cellular Automata Markov Chain Models Using Earth Observation Datasets and Geo-information,referensi,2015,10.1007/s40710-015-0062-x,4,2,12,25,0.001521
+W4306909829,Use of support vector machine and cellular automata methods to evaluate impact of irrigation project on LULC,referensi,2022,10.1007/s10661-022-10588-6,3,2,12,25,0.000139
+W3104656040,Multi-Temporal Land Cover Change Mapping Using Google Earth Engine and Ensemble Learning Methods,referensi,2020,10.3390/app10228083,4,6,12,25,6e-06
+W1974289021,"A Multi-Temporal and Multi-Spectral Method to Estimate Aerosol Optical Thickness over Land, for the Atmospheric Correction of FormoSat-2, LandSat, VENμS and Sentinel-2 Images",referensi,2015,10.3390/rs70302668,6,3,12,25,0.000114
+W3162327333,"Spatiotemporal mapping of Land Use/Land Cover dynamics using Remote Sensing and GIS approach: a case study of Prayagraj City, India (1988–2018)",referensi,2021,10.1007/s10668-021-01475-0,4,7,12,25,0.000821
+W3005814862,Mapping the Land Cover of Africa at 10 m Resolution from Multi-Source Remote Sensing Data with Google Earth Engine,referensi,2020,10.3390/rs12040602,3,6,12,25,0.0
+W3166869167,Improving Parcel-Level Mapping of Smallholder Crops from VHSR Imagery: An Ensemble Machine-Learning-Based Framework,referensi,2021,10.3390/rs13112146,3,1,12,25,1.2e-05
+W2165577558,Change detection techniques,referensi,2004,10.1080/0143116031000139863,5,2,11,25,2.4e-05
+W3018762055,Impact of Various Atmospheric Corrections on Sentinel-2 Land Cover Classification Accuracy Using Machine Learning Classifiers,referensi,2020,10.3390/ijgi9040277,4,3,11,25,2.5e-05
+W2963614266,Repeat-pass SAR interferometry for land cover classification: A methodology using Sentinel-1 Short-Time-Series,referensi,2019,10.1016/j.rse.2019.111277,7,2,9,25,6.6e-05
+W4386833023,Enhancing Land Cover Mapping and Monitoring: An Interactive and Explainable Machine Learning Approach Using Google Earth Engine,referensi,2023,10.3390/rs15184585,4,4,12,24,0.000106
+W3015882936,Land Cover Mapping in Cloud-Prone Tropical Areas Using Sentinel-2 Data: Integrating Spectral Features with Ndvi Temporal Dynamics,referensi,2020,10.3390/rs12071163,3,4,12,24,5e-06
+W2982000048,Comparing Support Vector Machines and Maximum Likelihood Classifiers for Mapping of Urbanization,referensi,2019,10.1007/s12524-019-01056-9,3,2,12,24,3.1e-05
+W4387706600,Comparing Three Methods of Selecting Training Samples in Supervised Classification of Multispectral Remote Sensing Images,referensi,2023,10.3390/s23208530,3,4,12,24,8.5e-05
+W2611080000,Comparison of Sentinel-2 and Landsat 8 in the estimation of boreal forest canopy cover and leaf area index,referensi,2017,10.1016/j.rse.2017.03.021,4,3,12,24,0.00047
+W2774723322,Performance Evaluation of Downscaling Sentinel-2 Imagery for Land Use and Land Cover Classification by Spectral-Spatial Features,referensi,2017,10.3390/rs9121274,3,5,12,24,6e-06
+W3000671084,Cloud-computing and machine learning in support of country-level land cover and ecosystem extent mapping in Liberia and Gabon,referensi,2020,10.1371/journal.pone.0227438,4,4,12,24,8e-06
+W3196847946,Evaluation of classification algorithms for land use land cover mapping in the snow-fed Alaknanda River Basin of the Northwest Himalayan Region,referensi,2021,10.1007/s12518-021-00401-3,4,2,11,24,1.1e-05
+W4200223653,Evaluation and comparison of the earth observing sensors in land cover/land use studies using machine learning algorithms,referensi,2021,10.1016/j.ecoinf.2021.101522,5,4,11,24,0.002221
+W4213056123,Developments in Land Use and Land Cover Classification Techniques in Remote Sensing: A Review,referensi,2022,10.4236/jgis.2022.141001,4,2,11,24,7e-06
+W2770221842,Improvement of land-cover classification over frequently cloud-covered areas using Landsat 8 time-series composites and an ensemble of supervised classifiers,referensi,2017,10.1080/01431161.2017.1399477,5,4,11,24,7e-06
+W4200286965,Climate Change Risk of Urban Growth and Land Use/Land Cover Conversion: An In-Depth Review of the Recent Research in Iran,referensi,2021,10.3390/su14010338,4,1,11,24,7.3e-05
+W4200375520,Classifying land-use patterns by integrating time-series electricity data and high-spatial resolution remote sensing imagery,referensi,2021,10.1016/j.jag.2021.102664,4,1,11,24,7.3e-05
+W2129038850,Improved Sigma Filter for Speckle Filtering of SAR Imagery,referensi,2008,10.1109/tgrs.2008.2002881,4,6,11,24,2e-06
+W2963446712,Densely Connected Convolutional Networks,referensi,2017,10.1109/cvpr.2017.243,4,2,11,24,4.9e-05
+W2069099149,Harshness in image classification accuracy assessment,referensi,2008,10.1080/01431160701442120,5,1,11,24,4e-06
+W3037492164,Machine Learning Classification Ensemble of Multitemporal Sentinel-2 Images: The Case of a Mixed Mediterranean Ecosystem,referensi,2020,10.3390/rs12122005,4,1,11,24,9e-06
+W3094306770,Consistency Analysis and Accuracy Assessment of Three Global 30-m Land-Cover Products over the European Union using the LUCAS Dataset,referensi,2020,10.3390/rs12213479,4,3,10,24,1.4e-05
+W2786038065,Multi-Temporal Land Cover Classification with Sequential Recurrent Encoders,referensi,2018,10.3390/ijgi7040129,4,4,11,23,0.0
+W2106677999,Remote sensing technology for mapping and monitoring land-cover and land-use change,referensi,2003,10.1016/s0305-9006(03)00066-7,5,4,11,23,5e-06
+W2945897702,Forest Stand Species Mapping Using the Sentinel-2 Time Series,referensi,2019,10.3390/rs11101197,3,1,11,23,7e-06
+W4391831565,Comparison of Random Forest and XGBoost Classifiers Using Integrated Optical and SAR Features for Mapping Urban Impervious Surface,referensi,2024,10.3390/rs16040665,4,4,10,23,3.8e-05
+W3174114335,IMPROVING LULC CLASSIFICATION FROM SATELLITE IMAGERY USING DEEP LEARNING – EUROSAT DATASET,referensi,2021,10.5194/isprs-archives-xliii-b3-2021-369-2021,4,2,10,23,3.3e-05
+W2787894218,The Elements of Statistical Learning,referensi,2009,10.1007/978-0-387-84858-7,4,1,10,23,3e-06
+W2278948991,Improved Land Cover Mapping using Random Forests Combined with Landsat Thematic Mapper Imagery and Ancillary Geographic Data,referensi,2010,10.14358/pers.76.7.833,5,7,10,23,0.000365
+W2094677081,Development of a two-band enhanced vegetation index without a blue band,referensi,2008,10.1016/j.rse.2008.06.006,4,4,10,23,8e-06
+W3216498661,Synergy of Sentinel-1 and Sentinel-2 Imagery for Early Seasonal Agricultural Crop Mapping,referensi,2021,10.3390/rs13234891,4,7,11,22,0.000295
+W4388904029,"Evaluating Landsat-8, Landsat-9 and Sentinel-2 imageries in land use and land cover (LULC) classification in a heterogeneous urban area",referensi,2023,10.1007/s10708-023-10982-8,5,2,11,22,3e-06
+W2076627662,An Automated Artificial Neural Network System for Land Use/Land Cover Classification from Landsat TM Imagery,referensi,2009,10.3390/rs1030243,3,7,11,22,1e-05
+W2952204377,Land cover mapping using Sentinel-1 SAR and Landsat 8 imageries of Lagos State for 2017,referensi,2019,10.1007/s11356-019-05589-x,3,7,11,22,0.000172
+W3008120615,Assessing land use and land cover change in coastal urban wetlands of international importance in Ghana using Intensity Analysis,referensi,2020,10.1007/s11273-020-09712-5,3,7,11,22,0.000188
+W3088086362,"Quantifying the impacts of land use/land cover change on the water balance in the afforested River Basin, Pakistan",referensi,2020,10.1007/s12665-020-09206-w,3,7,11,22,1.3e-05
+W2077570405,GLC2000: a new approach to global land cover mapping from Earth observation data,referensi,2005,10.1080/01431160412331291297,4,3,10,22,1e-06
+W4386286083,Using Landsat-5 for Accurate Historical LULC Classification: A Comparison of Machine Learning Models,referensi,2023,10.3390/data8090138,4,2,10,22,3.6e-05
+W2064578974,The impact of global land-cover change on the terrestrial water cycle,referensi,2012,10.1038/nclimate1690,3,4,10,22,0.0
+W2972199278,"Land-Use and Land-Cover (LULC) Change Detection in Wami River Basin, Tanzania",referensi,2019,10.3390/land8090136,5,2,10,22,4e-06
+W4401070611,Sen4Map: Advancing Mapping With Sentinel-2 by Providing Detailed Semantic Descriptions and Customizable Land-Use and Land-Cover Data,referensi,2024,10.1109/jstars.2024.3435081,3,3,10,22,7e-06
+W2896217987,Evaluating multiple classifier system for the reduction of salt-and-pepper noise in the classification of very-high-resolution satellite images,referensi,2018,10.1080/01431161.2018.1528400,4,4,10,22,4.4e-05
+W2944117987,Comparing different classification algorithms for monitoring mangrove cover changes in southern Iran,referensi,2019,10.1016/j.gecco.2019.e00662,4,6,10,22,0.000177
+W3088522164,Evaluation of machine learning algorithms for forest stand species mapping using Sentinel-2 imagery and environmental data in the Polish Carpathians,referensi,2020,10.1016/j.rse.2020.112103,4,1,9,22,5e-06
+W2595044712,"A Combined Random Forest and OBIA Classification Scheme for Mapping Smallholder Agriculture at Different Nomenclature Levels Using Multisource Data (Simulated Sentinel-2 Time Series, VHRS and DEM)",referensi,2017,10.3390/rs9030259,6,1,8,22,1e-06
+W3075555257,Land cover classification in Thailand's Eastern Economic Corridor (EEC) using convolutional neural network on satellite images,referensi,2020,10.1016/j.rsase.2020.100394,4,2,7,22,0.0
+W2230508580,Support Vector Machines for Classification,referensi,2015,10.1007/978-1-4302-5990-9_3,4,2,10,21,2e-06
+W2610947800,"Early season large-area winter crop mapping using MODIS NDVI data, growing degree days information and a Gaussian mixture model",referensi,2017,10.1016/j.rse.2017.04.026,3,3,10,21,4.6e-05
+W3037002701,DeepCropMapping: A multi-temporal deep learning approach with improved spatial generalizability for dynamic corn and soybean mapping,referensi,2020,10.1016/j.rse.2020.111946,3,5,10,21,1.5e-05
+W4223893333,The Global 2000-2020 Land Cover and Land Use Change Dataset Derived From the Landsat Archive: First Results,referensi,2022,10.3389/frsen.2022.856903,5,2,10,21,2.1e-05
+W4399447123,"Comparison of different machine-learning algorithms for land use land cover mapping in a heterogenous landscape over the Eastern Nile river basin, Ethiopia",referensi,2024,10.1016/j.asr.2024.06.010,3,2,10,21,4e-06
+W3037640242,Deep Learning for Change Detection in Remote Sensing Images: Comprehensive Review and Meta-Analysis,referensi,2020,10.1109/access.2020.3008036,4,1,10,21,1.8e-05
+W2921701549,Google Earth Engine Applications,referensi,2019,10.3390/rs11050591,6,4,10,21,2.2e-05
+W133093544,CORINE Land Cover and Land Cover Change Products,referensi,2014,10.1007/978-94-007-7969-3_5,3,3,10,21,1e-06
+W2899101283,Joint Deep Learning for land cover and land use classification,referensi,2018,10.1016/j.rse.2018.11.014,5,2,10,21,3.2e-05
+W2770654566,Less is more: optimizing classification performance through feature selection in a very-high-resolution remote sensing object-based urban application,referensi,2017,10.1080/15481603.2017.1408892,4,4,10,21,7.6e-05
+W2774152043,Barest Pixel Composite for Agricultural Areas Using Landsat Time Series,referensi,2017,10.3390/rs9121245,4,6,10,21,2e-06
+W1580493526,"Assessing the impact of training sample selection on accuracy of an urban classification: a case study in Denver, Colorado",referensi,2014,10.1080/01431161.2014.885152,3,1,10,21,4e-06
+W2126699720,Remote sensing of arid soil surface color with Landsat thematic mapper,referensi,1989,10.1016/0273-1177(89)90481-x,3,4,10,21,1e-06
+W2768866931,PIXEL-BASED CLASSIFICATION ANALYSIS OF LAND USE LAND COVER USING SENTINEL-2 AND LANDSAT-8 DATA,referensi,2017,10.5194/isprs-archives-xlii-4-w6-91-2017,5,1,9,21,1.4e-05
+W2113283209,"Coincident detection of crop water stress, nitrogen status and canopy density using ground-based multispectral data.",referensi,2000,,4,4,9,21,0.0
+W2992272595,Evaluating Combinations of Sentinel-2 Data and Machine-Learning Algorithms for Mangrove Mapping in West Africa,referensi,2019,10.3390/rs11242928,5,6,9,21,0.000183
+W2156909104,The Nature of Statistical Learning Theory,referensi,1995,10.1007/978-1-4757-2440-0,9,1,8,21,5e-06
+W2888593184,A 3D convolutional neural network method for land cover classification using LiDAR and multi-temporal Landsat imagery,referensi,2018,10.1016/j.isprsjprs.2018.08.005,3,2,7,21,0.0
+W2980635588,Fully automatic multi-temporal land cover classification using Sentinel-2 image data,referensi,2019,10.1016/j.procs.2019.09.220,3,2,7,21,0.0
+W3010061138,An improved land cover classification using polarization signatures for PALSAR 2 data,referensi,2020,10.1016/j.asr.2020.02.028,3,2,7,21,0.0
+W2990495879,Land cover classification using maximum likelihood method (2000 and 2019) at Khandgait valley in Mongolia,referensi,2019,10.1088/1755-1315/381/1/012054,4,2,10,20,1.5e-05
+W4384662475,Urban land use land cover classification based on GF-6 satellite imagery and multi-feature optimization,referensi,2023,10.1080/10106049.2023.2236579,3,4,10,20,1e-06
+W3091161885,"Prediction of soil organic carbon and the C:N ratio on a national scale using machine learning and satellite data: A comparison between Sentinel-2, Sentinel-3 and Landsat-8 images",referensi,2020,10.1016/j.scitotenv.2020.142661,5,7,10,20,0.001811
+W2912717711,Assessing global Sentinel-2 coverage dynamics and data availability for operational Earth observation (EO) applications using the EO-Compass,referensi,2019,10.1080/17538947.2019.1572799,4,1,10,20,4.7e-05
+W3003630756,Big Data for a Big Country: The First Generation of Canadian Wetland Inventory Map at a Spatial Resolution of 10-m Using Sentinel-1 and Sentinel-2 Data on the Google Earth Engine Cloud Computing Platform,referensi,2020,10.1080/07038992.2019.1711366,4,3,10,20,7e-06
+W4221056521,Cloud Mask Intercomparison eXercise (CMIX): An evaluation of cloud masking algorithms for Landsat 8 and Sentinel-2,referensi,2022,10.1016/j.rse.2022.112990,5,4,10,20,1e-05
+W2896998982,Using long short-term memory recurrent neural network in land cover classification on Landsat and Cropland data layer time series,referensi,2018,10.1080/01431161.2018.1516313,4,3,10,20,3e-06
+W2618851150,A Unified Approach to Interpreting Model Predictions,referensi,2017,10.48550/arxiv.1705.07874,4,5,10,20,0.000111
+W4200602065,Analysis of Land Use and Land Cover Changes in Urban Areas Using Remote Sensing: Case of Blantyre City,referensi,2021,10.1155/2021/8011565,3,2,10,20,4e-06
+W3043730869,A multinomial logistic model-based land use and land cover classification for the South Asian Association for Regional Cooperation nations using Moderate Resolution Imaging Spectroradiometer product,referensi,2020,10.1007/s10668-020-00864-1,3,7,10,20,0.0
+W3085183823,"An Optimal Approach for Land-Use / Land-Cover Mapping by Integration and Fusion of Multispectral Landsat OLI Images: Case Study in Baghdad, Iraq",referensi,2020,10.1007/s11270-020-04846-x,3,7,10,20,0.0
+W4200208593,"Land use land cover change modeling by integrating artificial neural network with cellular Automata-Markov chain model in Gidabo river basin, main Ethiopian rift",referensi,2021,10.1016/j.envc.2021.100419,3,7,10,20,0.0
+W2782150440,Estimating defoliation of Scots pine stands using machine learning methods and vegetation indices of Sentinel-2,referensi,2018,10.1080/22797254.2017.1417745,3,4,10,20,5e-06
+W2981691152,Machine-learned prediction of annual crop planting in the U.S. Corn Belt based on historical crop planting maps,referensi,2019,10.1016/j.compag.2019.104989,3,3,9,20,3.3e-05
+W3018158283,Transfer Learning for Crop classification with Cropland Data Layer data (CDL) as training samples,referensi,2020,10.1016/j.scitotenv.2020.138869,3,3,9,20,3.3e-05
+W4285011117,Google Earth Engine and Artificial Intelligence (AI): A Comprehensive Review,referensi,2022,10.3390/rs14143253,5,2,9,20,4e-06
+W2989888859,Land-cover classification with high-resolution remote sensing images using transferable deep models,referensi,2019,10.1016/j.rse.2019.111322,6,3,9,20,1.8e-05
+W4366984365,"Effects of land use land cover change on streamflow of Akaki catchment, Addis Ababa, Ethiopia",referensi,2023,10.1007/s40899-023-00831-4,3,2,9,20,5.7e-05
+W4416321837,Sentinel-2 Land Cover Classification: State-of-the-Art Methods and the Reality of Operational Deployment—A Systematic Review,referensi,2025,10.3390/su172210324,4,4,9,20,9.5e-05
+W4376139050,"Remote sensing in forestry: current challenges, considerations and directions",referensi,2023,10.1093/forestry/cpad024,3,1,9,20,2e-06
+W2039065141,"Land cover classification using Landsat 8 Operational Land Imager data in Beijing, China",referensi,2014,10.1080/10106049.2014.894586,4,1,9,20,1.1e-05
+W2143426320,Gene Selection for Cancer Classification using Support Vector Machines,referensi,2002,10.1023/a:1012487302797,3,4,9,20,0.0
+W3112273466,Crop Classification Using Multi-Temporal Sentinel-2 Data in the Shiyang River Basin of China,referensi,2020,10.3390/rs12244052,3,4,9,20,3e-06
+W2216946510,A random forest guided tour,referensi,2016,10.1007/s11749-016-0481-7,6,4,8,20,1.7e-05
+W2016023958,Classification and regression trees,referensi,2011,10.1002/widm.8,4,6,8,20,0.0
+W2036670520,Remote sensing image-based analysis of the relationship between urban heat island and land use/cover changes,referensi,2006,10.1016/j.rse.2005.11.016,4,6,8,20,0.0
+W2999443735,Mapping smallholder and large-scale cropland dynamics with a flexible classification system and pixel-based composites in an emerging frontier of Mozambique,referensi,2020,10.1016/j.rse.2019.111611,3,6,9,19,2e-06
+W2968310321,Changing pattern of urban landscape and its effect on land surface temperature in and around Delhi,referensi,2019,10.1007/s10661-019-7645-3,4,2,9,19,3.4e-05
+W3182299891,Pre- and within-season crop type classification trained with archival land cover information,referensi,2021,10.1016/j.rse.2021.112576,4,3,9,19,0.00012
+W4387331740,Accuracy Assessment: Quantifying Classification Quality,referensi,2023,10.1007/978-3-031-26588-4_7,4,1,9,19,2e-06
+W2900975744,A COMPARATIVE STUDY OF ADVANCED LAND USE/LAND COVER CLASSIFICATION ALGORITHMS USING SENTINEL-2 DATA,referensi,2018,10.5194/isprs-archives-xlii-5-665-2018,4,2,9,19,4e-05
+W4406024554,Assessment of Machine Learning Techniques in Mapping Land Use/Land Cover Changes in a Semi-Arid Environment,referensi,2025,10.1007/s41748-024-00562-2,4,2,9,19,1e-05
+W2918114101,Polarimetric Target Decompositions and Light Gradient Boosting Machine for Crop Classification: A Comparative Evaluation,referensi,2019,10.3390/ijgi8020097,3,4,9,19,4e-06
+W2883987780,Development of a spatially complete floodplain map of the conterminous United States using random forest,referensi,2018,10.1016/j.scitotenv.2018.07.353,4,4,9,19,4e-06
+W2976567510,The Potential of Open Geodata for Automated Large-Scale Land Use and Land Cover Classification,referensi,2019,10.3390/rs11192249,3,3,9,19,1e-06
+W2019452249,Remote sensing and GIS for mapping and monitoring land cover and land-use changes in the Northwestern coastal zone of Egypt,referensi,2006,10.1016/j.apgeog.2006.09.004,5,6,9,19,2e-06
+W2059432853,Statistical and structural approaches to texture,referensi,1979,10.1109/proc.1979.11328,5,4,8,19,4e-06
+W2035419249,Classifier ensembles for land cover mapping using multitemporal SAR imagery,referensi,2009,10.1016/j.isprsjprs.2009.01.003,6,5,8,19,0.0
+W2026393993,Testing the reliability and stability of the internal accuracy assessment of random forest for classifying tree defoliation levels using different validation methods,referensi,2015,10.1080/10106049.2014.997303,3,5,8,19,0.0
+W2798434869,Supervised learning with quantum-enhanced feature spaces,referensi,2019,10.1038/s41586-019-0980-2,3,3,7,19,0.0
+W3022140654,"Remote Sensing Image Scene Classification Meets Deep Learning: Challenges, Methods, Benchmarks, and Opportunities",referensi,2020,10.1109/jstars.2020.3005403,4,3,7,19,0.0
+W3122759250,Advantages and Bottlenecks of Quantum Machine Learning for Remote Sensing,referensi,2021,10.1109/igarss47720.2021.9553133,3,3,7,19,0.0
+W3131862063,Multi-Spectral Image Classification with Quantum Neural Network,referensi,2020,10.1109/igarss39084.2020.9323065,3,3,7,19,0.0
+W3201342863,On Circuit-Based Hybrid Quantum Neural Networks for Remote Sensing Imagery Classification,referensi,2021,10.1109/jstars.2021.3134785,3,3,7,19,0.0
+W4282976009,"Monthly Burned-Area Mapping using Multi-Sensor Integration of Sentinel-1 and Sentinel-2 and machine learning: Case Study of 2019's fire events in South Sumatra Province, Indonesia",referensi,2022,10.1016/j.rsase.2022.100790,3,4,9,18,6e-06
+W4402901097,European Union crop map 2022: Earth observation’s 10-meter dive into Europe’s crop tapestry,referensi,2024,10.1038/s41597-024-03884-y,3,3,9,18,3.9e-05
+W3135378836,Identifying Spatiotemporal Patterns in Land Use and Cover Samples from Satellite Image Time Series,referensi,2021,10.3390/rs13050974,3,1,9,18,9.3e-05
+W2751042086,"Comparison of simulated hyperspectral HyspIRI and multispectral Landsat 8 and Sentinel-2 imagery for multi-seasonal, regional land-cover mapping",referensi,2017,10.1016/j.rse.2017.08.028,3,1,9,18,1e-06
+W2653148934,"Random forest wetland classification using ALOS-2 L-band, RADARSAT-2 C-band, and TerraSAR-X imagery",referensi,2017,10.1016/j.isprsjprs.2017.05.010,3,4,9,18,0.0
+W2025745000,"Improvement and expansion of the Fmask algorithm: cloud, cloud shadow, and snow detection for Landsats 4–7, 8, and Sentinel 2 images",referensi,2015,10.1016/j.rse.2014.12.014,4,3,9,18,9.2e-05
+W4200542845,"Habitat Integrity in Protected Areas Threatened by LULC Changes and Fragmentation: A Case Study in Tehran Province, Iran",referensi,2021,10.3390/land11010006,3,1,9,18,0.000127
+W2906848991,Hierarchical mapping of annual global land cover 2001 to present: The MODIS Collection 6 Land Cover product,referensi,2019,10.1016/j.rse.2018.12.013,3,3,8,18,2e-06
+W2974408721,"Deep learning for multi-modal classification of cloud, shadow and land cover scenes in PlanetScope and Sentinel-2 imagery",referensi,2019,10.1016/j.isprsjprs.2019.08.018,6,3,8,18,1e-06
+W2088794999,"Gradient boosting machines, a tutorial",referensi,2013,10.3389/fnbot.2013.00021,5,4,8,18,5e-06
+W2789758093,Ensemble learning: A survey,referensi,2018,10.1002/widm.1249,4,5,8,18,9e-06
+W3202889773,Land use/land cover classification using machine learning models,referensi,2022,10.11591/ijece.v12i2.pp2040-2046,5,2,8,18,6.6e-05
+W2955034228,Land Cover Maps Production with High Resolution Satellite Image Time Series and Convolutional Neural Networks: Adaptations and Limits for Operational Systems,referensi,2019,10.3390/rs11171986,4,4,8,18,0.0
+W2076656703,A kernel functions analysis for support vector machines for land cover classification,referensi,2009,10.1016/j.jag.2009.06.002,5,1,8,18,1e-06
+W4390617422,Spatiotemporal LULC change detection and future prediction for the Mand catchment using MOLUSCE tool,referensi,2024,10.1007/s12665-023-11381-5,3,2,8,18,2.2e-05
+W6948349386,W6948349386,referensi,,,6,3,8,18,0.000107
+W2745131289,Understanding the temporal behavior of crops using Sentinel-1 and Sentinel-2-like data for agricultural applications,referensi,2017,10.1016/j.rse.2017.07.015,5,7,7,18,0.000264
+W2163241395,"Estimation and mapping of forest stand density, volume, and cover type using the k-nearest neighbors method",referensi,2001,10.1016/s0034-4257(01)00209-7,3,1,8,17,1e-06
+W1988590943,"Monitoring land use/cover change using remote sensing and GIS techniques: A case study of Hawalbagh block, district Almora, Uttarakhand, India",referensi,2015,10.1016/j.ejrs.2015.02.002,3,5,8,17,0.0
+W4282575352,"The Classification Method Study of Crops Remote Sensing with Deep Learning, Machine Learning, and Google Earth Engine",referensi,2022,10.3390/rs14122758,3,5,8,17,4.3e-05
+W2911554154,Comparison of Sentinel-2 and Landsat 8 imagery for forest variable prediction in boreal region,referensi,2019,10.1016/j.rse.2019.01.019,5,5,8,17,5e-06
+W3012668426,Accounting for Training Data Error in Machine Learning Applied to Earth Observations,referensi,2020,10.3390/rs12061034,3,3,8,17,2e-06
+W3201290087,Land cover mapping at national scale with Sentinel-2 and LUCAS: a case study in Portugal,referensi,2021,10.1117/12.2598789,3,3,8,17,3.9e-05
+W1984670836,GMES Sentinel-1 mission,referensi,2012,10.1016/j.rse.2011.05.028,3,4,8,17,0.0
+W7082970604,W7082970604,referensi,,,3,4,8,17,3e-06
+W3188524028,The 30 m annual land cover dataset and its dynamics in China from 1990 to 2019,referensi,2021,10.5194/essd-13-3907-2021,4,3,8,17,3e-06
+W4390874575,Segment Anything,referensi,2023,10.1109/iccv51070.2023.00371,3,3,8,17,0.0
+W2898446904,Performance evaluation of textural features in improving land use/land cover classification accuracy of heterogeneous landscape using multi-sensor remote sensing data,referensi,2018,10.1007/s12145-018-0369-z,4,6,8,17,3.3e-05
+W3200020991,A machine learning-based classification of LANDSAT images to map land use and land cover of India,referensi,2021,10.1016/j.rsase.2021.100624,6,2,8,17,9e-06
+W2608146202,On the overestimation of random forest’s out-of-bag error,referensi,2018,10.1371/journal.pone.0201904,3,5,8,17,0.0
+W2754311648,Analysis of multitemporal Sentinel-2 images in the framework of the ESA Scientific Exploitation of Operational Missions,referensi,2017,10.1109/multi-temp.2017.8035230,3,3,8,17,3.1e-05
+W2990158732,Sentinel-2 Satellites Provide Near-Real Time Evaluation of Catastrophic Floods in the West Mediterranean,referensi,2019,10.3390/w11122499,3,3,8,17,3.1e-05
+W3013879714,Evaluation of Sentinel-1 & 2 time series for predicting wheat and rapeseed phenological stages,referensi,2020,10.1016/j.isprsjprs.2020.03.009,3,1,8,17,3.7e-05
+W4382137977,Machine Learning Classifier Evaluation for Different Input Combinations: A Case Study with Landsat 9 and Sentinel-2 Data,referensi,2023,10.3390/rs15133241,3,4,8,17,0.0
+W4392506694,Machine Learning-Based Wetland Vulnerability Assessment in the Sindh Province Ramsar Site Using Remote Sensing Data,referensi,2024,10.3390/rs16050928,6,4,7,17,0.000428
+W2907459272,The First Wetland Inventory Map of Newfoundland at a Spatial Resolution of 10 m Using Sentinel-1 and Sentinel-2 Data on the Google Earth Engine Cloud Computing Platform,referensi,2018,10.3390/rs11010043,6,1,7,17,3.9e-05
+W2898152330,Tree Species Classification with Multi-Temporal Sentinel-2 Data,referensi,2018,10.3390/rs10111794,5,1,6,17,0.0
+W3209089785,"National-Scale Cropland Mapping Based on Phenological Metrics, Environmental Covariates, and Machine Learning on Google Earth Engine",referensi,2021,10.3390/rs13214378,3,4,8,16,7.5e-05
+W4388797150,"Support vector machine-based spatiotemporal land use land cover change analysis in a complex urban and rural landscape of Akaki river catchment, a Suburb of Addis Ababa, Ethiopia",referensi,2023,10.1016/j.heliyon.2023.e22510,3,4,8,16,6.9e-05
+W2914767405,How Does Land Use/Land Cover Map's Accuracy Depend on Number of Classification Classes?,referensi,2019,10.2151/sola.2019-006,3,4,8,16,1e-06
+W3010659387,Appraisal of kappa-based metrics and disagreement indices of accuracy assessment for parametric and nonparametric techniques used in LULC classification and change detection,referensi,2020,10.1007/s40808-020-00740-x,4,2,8,16,5e-06
+W3001618554,"Exploring the Impact of Various Spectral Indices on Land Cover Change Detection Using Change Vector Analysis: A Case Study of Crete Island, Greece",referensi,2020,10.3390/rs12020319,4,4,8,16,3e-06
+W2803507394,Crop classification from Sentinel-2-derived vegetation indices using ensemble learning,referensi,2018,10.1117/1.jrs.12.026019,5,4,8,16,0.0
+W2342893289,Improved Early Crop Type Identification By Joint Use of High Temporal Resolution SAR And Optical Image Time Series,referensi,2016,10.3390/rs8050362,3,3,8,16,1e-05
+W3009000090,Use of SAR and Optical Time Series for Tropical Forest Disturbance Mapping,referensi,2020,10.3390/rs12040727,4,4,8,16,3e-05
+W2886438884,Use of the SAR Shadowing Effect for Deforestation Detection with Sentinel-1 Time Series,referensi,2018,10.3390/rs10081250,3,4,8,16,3.1e-05
+W88102679,Using known map category marginal frequencies to improve estimates of thematic map accuracy,referensi,1982,,3,6,8,16,0.0
+W2792827505,Learning Spectral-Spatial-Temporal Features via a Recurrent Convolutional Neural Network for Change Detection in Multispectral Imagery,referensi,2018,10.1109/tgrs.2018.2863224,3,3,8,16,9e-06
+W2952623980,SEN12MS – A CURATED DATASET OF GEOREFERENCED MULTI-SPECTRAL SENTINEL-1/2 IMAGERY FOR DEEP LEARNING AND DATA FUSION,referensi,2019,10.5194/isprs-annals-iv-2-w7-153-2019,5,2,8,16,0.000114
+W4387910234,Sen-2 LULC: Land use land cover dataset for deep learning approaches,referensi,2023,10.1016/j.dib.2023.109724,3,2,8,16,2e-06
+W2108598243,ImageNet: A large-scale hierarchical image database,referensi,2009,10.1109/cvpr.2009.5206848,3,4,8,16,1e-06
+W2793091350,"Comparing fully convolutional networks, random forest, support vector machine, and patch-based deep convolutional neural networks for object-based wetland mapping using images from small unmanned aircraft system",referensi,2018,10.1080/15481603.2018.1426091,3,3,8,16,1e-06
+W2916589414,"Validation of Copernicus Sentinel-2 Cloud Masks Obtained from MAJA, Sen2Cor, and FMask Processors Using Reference Cloud Masks Generated with a Supervised Active Learning Procedure",referensi,2019,10.3390/rs11040433,3,3,8,16,2e-06
+W2944787920,Long-Term Satellite Image Time-Series for Land Use/Land Cover Change Detection Using Refined Open Source Data in a Rural Region,referensi,2019,10.3390/rs11091104,4,1,8,16,4e-05
+W2138751033,TIMESAT—a program for analyzing time-series of satellite sensor data,referensi,2004,10.1016/j.cageo.2004.05.006,3,3,8,16,4.7e-05
+W1594031697,Classification and Regression Trees.,referensi,1984,10.2307/2530946,3,2,8,16,6e-06
+W3052473028,Land Cover Classification in Mangrove Ecosystems Based on VHR Satellite Data and Machine Learning—An Upscaling Approach,referensi,2020,10.3390/rs12172684,3,6,8,16,0.000549
+W6910681941,W6910681941,referensi,,,4,5,7,16,3e-06
+W2118364838,Detecting trends in forest disturbance and recovery using yearly Landsat time series: 2. TimeSync — Tools for calibration and validation,referensi,2010,10.1016/j.rse.2010.07.010,3,1,7,16,9e-06
+W3160426019,"Classification comparison of Landsat-8 and Sentinel-2 data in Google Earth Engine, study case of the city of Kabul",referensi,2022,10.26833/ijeg.860077,3,5,7,16,2e-06
+W4238284510,On the Uniform Convergence of Relative Frequencies of Events to Their Probabilities,referensi,1971,10.1137/1116025,3,1,7,16,0.0
+W3191326136,Mapping Maize Area in Heterogeneous Agricultural Landscape with Multi-Temporal Sentinel-1 and Sentinel-2 Images Based on Random Forest,referensi,2021,10.3390/rs13152988,3,1,7,15,5.3e-05
+W4367833951,"Modelling of land use land cover changes using machine learning and GIS techniques: a case study in El-Fayoum Governorate, Egypt",referensi,2023,10.1007/s10661-023-11224-7,4,2,7,15,2e-06
+W2143824332,"Analyzing Land Use/Land Cover Changes Using Remote Sensing and GIS in Rize, North-East Turkey",referensi,2008,10.3390/s8106188,3,6,7,15,1e-06
+W4382458173,"Machine learning approach to detect Land Use Land Cover (LULC) change in Chure region of Sarlahi district, Nepal",referensi,2023,10.26832/24566632.2023.0802012,4,2,7,15,0.0
+W4403353058,"Machine learning for urban land use/ cover mapping: Comparison of artificial neural network, random forest and support vector machine, a case study of Dilla town",referensi,2024,10.1016/j.heliyon.2024.e39146,4,2,7,15,1.5e-05
+W3132612943,Assessment of Annual Composite Images Obtained by Google Earth Engine for Urban Areas Mapping Using Random Forest,referensi,2021,10.3390/rs13040748,3,4,7,15,5e-06
+W2982114374,Analyzing the impact of red-edge band on land use land cover classification using multispectral RapidEye imagery and machine learning techniques,referensi,2019,10.1117/1.jrs.13.044511,4,1,7,15,5e-06
+W4295233892,"Rapid method for yearly LULC classification using Random Forest and incorporating time-series NDVI and topography: a case study of Thanh Hoa province, Vietnam",referensi,2022,10.1080/10106049.2022.2123959,3,2,7,15,0.000103
+W2154578030,"Comparison of Four Classification Methods to Extract Land Use and Land Cover from Raw Satellite Images for Some Remote Arid Areas, Kingdom of Saudi Arabia",referensi,2009,10.4197/ear.20-1.9,3,1,7,15,2.6e-05
+W2920667433,Examining the effectiveness of Sentinel-1 and 2 imagery for commercial forest species mapping,referensi,2019,10.1080/10106049.2019.1585483,3,4,7,15,0.0
+W2034085189,Remote estimation of crop and grass chlorophyll and nitrogen content using red-edge bands on Sentinel-2 and -3,referensi,2012,10.1016/j.jag.2012.10.008,4,1,7,15,3e-06
+W2945667213,FORCE—Landsat + Sentinel-2 Analysis Ready Data and Beyond,referensi,2019,10.3390/rs11091124,3,3,7,15,1e-06
+W3112528966,Land-Use and Land-Cover Classification Using a Human Group-Based Particle Swarm Optimization Algorithm with an LSTM Classifier on Hybrid Pre-Processing Remote-Sensing Images,referensi,2020,10.3390/rs12244135,5,2,7,15,1.6e-05
+W4323527464,Automatic Mapping of Deciduous and Evergreen Forest by Using Machine Learning and Satellite Imagery,referensi,2023,10.1007/978-3-031-27609-5_16,3,1,7,15,6e-06
+W2261645655,The climate hazards infrared precipitation with stations—a new environmental record for monitoring extremes,referensi,2015,10.1038/sdata.2015.66,4,4,6,15,1e-06
+W2732932856,Mapping Mediterranean seagrasses with Sentinel-2 imagery,referensi,2017,10.1016/j.marpolbul.2017.06.075,4,5,6,15,2e-06
+W3170544306,SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers,referensi,2021,10.48550/arxiv.2105.15203,5,3,7,14,9.3e-05
+W2982571809,The Performance of Random Forest Classification Based on Phenological Metrics Derived from Sentinel-2 and Landsat 8 to Map Crop Cover in an Irrigated Semi-arid Region,referensi,2019,10.1007/s41976-019-00023-9,3,5,7,14,0.0
+W2619820913,Using the 500 m MODIS land cover product to derive a consistent continental scale 30 m Landsat land cover classification,referensi,2017,10.1016/j.rse.2017.05.024,3,3,7,14,0.0
+W4387534567,Enhancing Land Cover/Land Use (LCLU) classification through a comparative analysis of hyperparameters optimization approaches for deep neural network (DNN),referensi,2023,10.1016/j.ecoinf.2023.102333,4,4,7,14,0.0
+W2118978333,Learning from Imbalanced Data,referensi,2009,10.1109/tkde.2008.239,3,5,7,14,2e-06
+W2102662878,Accuracy assessment and validation of remotely sensed and other spatial information,referensi,2001,10.1071/wf01031,4,5,7,14,2e-06
+W3134494589,A novel CNN-LSTM-based approach to predict urban expansion,referensi,2021,10.1016/j.ecoinf.2021.101325,4,2,7,14,4e-06
+W4214538766,Evaluation of a deep-learning model for multispectral remote sensing of land use and crop classification,referensi,2022,10.1016/j.cj.2022.01.009,3,7,7,14,6.4e-05
+W4404244405,Comparative Study of Random Forest and Support Vector Machine for Land Cover Classification and Post-Wildfire Change Detection,referensi,2024,10.3390/land13111878,3,5,7,14,0.0
+W2159961845,Relationships between leaf chlorophyll content and spectral reflectance and algorithms for non-destructive chlorophyll assessment in higher plant leaves,referensi,2003,10.1078/0176-1617-00887,3,4,7,14,3e-06
+W4385805065,Comprehensive quality assessment of optical satellite imagery using weakly supervised video learning,referensi,2023,10.1109/cvprw59228.2023.00206,3,4,7,14,1.7e-05
+W3206212707,Influence of Sample Size in Land Cover Classification Accuracy Using Random Forest and Sentinel-2 Data in Portugal,referensi,2021,10.1109/igarss47720.2021.9553924,3,3,7,14,3e-06
+W3007268491,ResUNet-a: A deep learning framework for semantic segmentation of remotely sensed data,referensi,2020,10.1016/j.isprsjprs.2020.01.013,3,5,7,14,0.0
+W4313319008,Improving Land Use/Cover Classification Accuracy from Random Forest Feature Importance Selection Based on Synergistic Use of Sentinel Data and Digital Elevation Model in Agriculturally Dominated Landscape,referensi,2022,10.3390/agriculture13010098,5,4,7,14,1.3e-05
+W4403588986,Accuracy Assessment of Land Use Land Cover Classification Using Machine Learning Classifiers in Google Earth Engine; A Case Study of Jammu District,referensi,2024,10.5194/isprs-archives-xlviii-4-2024-263-2024,4,2,7,14,0.000132
+W4367173901,"A multi-layer perceptron–Markov chain based LULC change analysis and prediction using remote sensing data in Prayagraj district, India",referensi,2023,10.1007/s10661-023-11205-w,4,3,7,14,0.0
+W4206278361,Comparison of Machine Learning Classifiers for Land Cover Changes using Google Earth Engine,referensi,2021,10.1109/icares53960.2021.9665186,4,2,7,14,0.000193
+W2172120354,A new index for delineating built‐up land features in satellite imagery,referensi,2008,10.1080/01431160802039957,3,8,7,14,4e-06
+W3037496421,Hierarchical classification of Sentinel 2-a images for land use and land cover mapping and its use for the CORINE system,referensi,2020,10.1117/1.jrs.14.026524,3,3,7,14,0.0
+W2070647518,Development of Decadal (1985–1995–2005) Land Use and Land Cover Database for India,referensi,2015,10.3390/rs70302401,4,6,7,14,3e-06
+W2771038928,Improving Land Use/Land Cover Classification by Integrating Pixel Unmixing and Decision Tree Methods,referensi,2017,10.3390/rs9121222,4,4,7,14,1e-06
+W2147800946,Backpropagation Applied to Handwritten Zip Code Recognition,referensi,1989,10.1162/neco.1989.1.4.541,4,2,7,14,6e-06
+W2913079708,"Remote Sensing Approaches for Monitoring Mangrove Species, Structure, and Biomass: Opportunities and Challenges",referensi,2019,10.3390/rs11030230,4,6,7,14,0.000919
+W3127347439,The 10-m crop type maps in Northeast China during 2017–2019,referensi,2021,10.1038/s41597-021-00827-9,3,3,7,14,0.000176
+W2792676371,A comparative study of ALOS-2 PALSAR and landsat-8 imagery for land cover classification using maximum likelihood classifier,referensi,2018,10.1016/j.ejrs.2018.03.003,3,6,7,14,0.0
+W2625756857,A Remote Sensing Approach for Regional-Scale Mapping of Agricultural Land-Use Systems Based on NDVI Time Series,referensi,2017,10.3390/rs9060600,4,3,7,14,0.000226
+W2963966579,Remote Sensing Image Classification in R,referensi,2019,10.1007/978-981-13-8012-9,3,1,7,14,0.0
+W2899315938,Urban Land Use and Land Cover Classification Using Novel Deep Learning Models Based on High Spatial Resolution Satellite Imagery,referensi,2018,10.3390/s18113717,7,1,6,14,1.8e-05
+W2464329271,High spatial resolution land use and land cover mapping of the Brazilian Legal Amazon in 2008 using Landsat-5/TM and MODIS data,referensi,2016,10.1590/1809-4392201505504,4,1,6,14,7e-06
+W2768348081,LightGBM: A Highly Efficient Gradient Boosting Decision Tree,referensi,2017,,4,3,6,14,0.0
+W2167277498,Approximate Statistical Tests for Comparing Supervised Classification Learning Algorithms,referensi,1998,10.1162/089976698300017197,4,5,6,14,0.0
+W2167594433,"Advances in Remote Sensing of Agriculture: Context Description, Existing Operational Monitoring Systems and Major Information Needs",referensi,2013,10.3390/rs5020949,4,6,6,14,0.0
+W2736036091,Measuring land-use and land-cover change using the U.S. department of agriculture’s cropland data layer: Cautions and recommendations,referensi,2017,10.1016/j.jag.2017.06.007,3,3,6,14,3e-06
+W2001440241,Evaluation of different machine learning methods for land cover mapping of a Mediterranean area using multi-seasonal Landsat images and Digital Terrain Models,referensi,2012,10.1080/17538947.2012.748848,3,1,6,14,3e-06
+W2943472941,Smallholder maize area and yield mapping at national scales with Google Earth Engine,referensi,2019,10.1016/j.rse.2019.04.016,3,3,6,14,1e-05
+W3013341479,Copernicus Global Land Cover Layers—Collection 2,referensi,2020,10.3390/rs12061044,4,3,6,13,3e-06
+W3003966725,Dynamics of ecosystem services (ESs) in response to land use land cover (LU/LC) changes in the lower Gangetic plain of India,referensi,2020,10.1016/j.ecolind.2020.106121,3,1,6,13,0.0
+W4200539771,"Analysing land use/land cover changes and its dynamics using remote sensing and GIS in Gubalafito district, Northeastern Ethiopia",referensi,2021,10.1007/s42452-021-04915-8,5,1,6,13,5.4e-05
+W4402498080,"A performance evaluation of random forest, artificial neural network, and support vector machine learning algorithms to predict spatio-temporal land use-land cover dynamics: a case from lusaka and colombo",referensi,2024,10.3389/fenvs.2024.1431645,3,5,6,13,0.0
+W4394807950,Land use/land cover (LULC) classification using hyperspectral images: a review,referensi,2024,10.1080/10095020.2024.2332638,3,2,6,13,0.0
+W2978030930,Overselling overall map accuracy misinforms about research reliability,referensi,2019,10.1007/s10980-019-00916-6,3,1,6,13,0.0
+W4387911460,"Mapping and monitoring land use land cover dynamics employing Google Earth Engine and machine learning algorithms on Chattogram, Bangladesh",referensi,2023,10.1016/j.heliyon.2023.e21245,3,2,6,13,1.8e-05
+W2989925718,Crop classification using spectral indices derived from Sentinel-2A imagery,referensi,2019,10.1080/24751839.2019.1694765,5,1,6,13,2e-06
+W4214602573,"Random Forest Classification of Land Use, Land-Use Change and Forestry (LULUCF) Using Sentinel-2 Data—A Case Study of Czechia",referensi,2022,10.3390/rs14051189,5,2,6,13,1.6e-05
+W2888842680,Statistical Machine Learning Methods and Remote Sensing for Sustainable Development Goals: A Review,referensi,2018,10.3390/rs10091365,4,1,6,13,1e-06
+W3009624360,Introducing APiC for regionalised land cover mapping on the national scale using Sentinel-2A imagery,referensi,2020,10.1016/j.rse.2020.111673,3,1,6,13,0.0
+W2536760076,Fusion of Sentinel-2 images,referensi,2016,10.1016/j.rse.2016.10.030,6,1,6,13,0.000159
+W2953707985,Using time-series Sentinel-1 data for soil prediction on invaded coastal wetlands,referensi,2019,10.1007/s10661-019-7580-3,3,7,6,13,0.0
+W4389069581,A review of regional and Global scale Land Use/Land Cover (LULC) mapping products generated from satellite remote sensing,referensi,2023,10.1016/j.isprsjprs.2023.11.014,5,3,6,12,0.001994
+W2412782625,"DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs",referensi,2017,10.1109/tpami.2017.2699184,5,3,6,12,1.4e-05
+W3088604489,Crop Classification Method Based on Optimal Feature Selection and Hybrid CNN-RF Networks for Multi-Temporal Remote Sensing Imagery,referensi,2020,10.3390/rs12193119,3,7,6,12,7e-06
+W2884474920,Generalizing machine learning regression models using multi-site spectral libraries for mapping vegetation-impervious-soil fractions across multiple cities,referensi,2018,10.1016/j.rse.2018.07.011,3,4,6,12,4e-06
+W2106584184,Pixel-Based Image Compositing for Large-Area Dense Time Series Applications and Science,referensi,2014,10.1080/07038992.2014.945827,3,3,6,12,1e-06
+W2099507093,Analysis of time-series MODIS 250 m vegetation index data for crop classification in the U.S. Central Great Plains,referensi,2007,10.1016/j.rse.2006.11.021,4,3,6,12,1.2e-05
+W4321608133,"An Ensemble Learning Approach for Land Use/Land Cover Classification of Arid Regions for Climate Simulation: A Case Study of Xinjiang, Northwest China",referensi,2023,10.1109/jstars.2023.3247624,4,1,6,12,0.000123
+W2010735452,Artificial neural networks for land-cover classification and mapping,referensi,1993,10.1080/02693799308901949,4,1,6,12,5e-06
+W4225164675,Monitoring Annual Land Use/Land Cover Change in the Tucson Metropolitan Area with Google Earth Engine (1986–2020),referensi,2022,10.3390/rs14092127,3,5,6,12,0.0
+W4281394154,"PlanetScope contributions compared to Sentinel-2, and Landsat-8 for LULC mapping",referensi,2022,10.1016/j.rsase.2022.100774,4,5,6,12,0.0
+W2737468510,Analysis and Applications of GlobeLand30: A Review,referensi,2017,10.3390/ijgi6080230,3,3,6,12,3e-06
+W3090330565,Monitoring Forest Change in the Amazon Using Multi-Temporal Remote Sensing Data and Machine Learning Classification on Google Earth Engine,referensi,2020,10.3390/ijgi9100580,5,2,6,12,3e-06
+W4408567318,Optimizing deep neural networks for high-resolution land cover classification through data augmentation,referensi,2025,10.1007/s10661-025-13870-5,3,4,6,12,1.6e-05
+W3210159389,RETRACTED: Integration of Sentinel 1 and Sentinel 2 Satellite Images for Crop Mapping,referensi,2021,10.3390/app112110104,3,7,6,12,1.4e-05
+W2889695893,"Evaluating the Performance of Sentinel-2, Landsat 8 and Pléiades-1 in Mapping Mangrove Extent and Species",referensi,2018,10.3390/rs10091468,4,2,6,12,0.0
+W4313584312,A Comprehensive Review on Land Use/Land Cover (LULC) Change Modeling for Urban Development: Current Status and Future Prospects,referensi,2023,10.3390/su15020903,5,2,6,12,0.000594
+W4403008702,Comparing Sentinel-2 and Landsat 9 for land use and land cover mapping assessment in the north of Congo Republic: a case study in Sangha region,referensi,2024,10.1080/01431161.2024.2394238,4,4,6,12,1.1e-05
+W1971109292,Geo-Wiki: An online platform for improving global land cover,referensi,2011,10.1016/j.envsoft.2011.11.015,3,3,6,12,0.0
+W2080225150,Remote sensing of ecosystem services: A systematic review,referensi,2015,10.1016/j.ecolind.2015.01.007,3,3,6,12,0.000143
+W3196968202,Semi-Automatic Classification Plugin: A Python tool for the download and processing of remote sensing images in QGIS,referensi,2021,10.21105/joss.03172,5,3,6,12,2e-06
+W4283728319,Image Classification and Land Cover Mapping Using Sentinel-2 Imagery: Optimization of SVM Parameters,referensi,2022,10.3390/land11070993,3,5,6,12,1.7e-05
+W2735821925,Sentinel-1A SAR and sentinel-2A MSI data fusion for urban ecosystem service mapping,referensi,2017,10.1016/j.rsase.2017.07.006,3,4,6,12,1e-06
+W2131022626,Dynamics of Land-Use and Land-Cover Change in Tropical Regions,referensi,2003,10.1146/annurev.energy.28.050302.105459,5,2,6,12,3e-05
+W3087865311,Limitations of cloud cover for optical remote sensing of agricultural areas across South America,referensi,2020,10.1016/j.rsase.2020.100414,3,4,6,12,0.00011
+W2964121744,Adam: A Method for Stochastic Optimization,referensi,2015,,4,5,6,12,7.4e-05
+W3217442030,A comparison of the integrated fuzzy object-based deep learning approach and three machine learning techniques for land use/cover change monitoring and environmental impacts assessment,referensi,2021,10.1080/15481603.2021.2000350,3,2,6,12,0.0
+W2166516660,Novel algorithms for remote estimation of vegetation fraction,referensi,2002,10.1016/s0034-4257(01)00289-9,4,4,6,12,4e-06
+W2597898080,Land-cover classification and analysis of change using machine-learning classifiers and multi-temporal remote sensing imagery,referensi,2017,10.1007/s12517-017-2899-y,3,4,6,12,0.0
+W2152640741,Spatial Metrics and Image Texture for Mapping Urban Land Use,referensi,2003,10.14358/pers.69.9.991,3,5,6,12,5e-06
+W1831050183,Building Predictive Models in R Using the caret Package,referensi,2008,10.18637/jss.v028.i05,4,2,6,12,0.000276
+W2754952061,ASSESSMENTS OF SENTINEL-2 VEGETATION RED-EDGE SPECTRAL BANDS FOR IMPROVING LAND COVER CLASSIFICATION,referensi,2017,10.5194/isprs-archives-xlii-2-w7-871-2017,3,1,6,12,6e-06
+W2971879541,Mapping sugarcane in complex landscapes by integrating multi-temporal Sentinel-2 images and machine learning algorithms,referensi,2019,10.1016/j.landusepol.2019.104190,3,4,6,12,0.00014
+W2080513211,Supervised and unsupervised landuse map generation from remotely sensed images using ant based systems,referensi,2011,10.1016/j.asoc.2011.02.030,3,1,6,12,4e-06
+W2623913549,Mapping of Urban Surface Water Bodies from Sentinel-2 MSI Imagery at 10 m Resolution via NDWI-Based Image Sharpening,referensi,2017,10.3390/rs9060596,4,2,6,12,2e-06
+W2137155271,Design and Analysis for Thematic Map Accuracy Assessment,referensi,1998,10.1016/s0034-4257(98)00010-8,3,1,6,12,0.0
+W2887300625,Regional Scale Mapping of Grassland Mowing Frequency with Sentinel-2 Time Series,referensi,2018,10.3390/rs10081221,3,3,6,12,5e-06
+W1998651992,A comparison of classification techniques to support land cover and land use analysis in tropical coastal zones,referensi,2010,10.1016/j.apgeog.2010.11.007,3,4,6,12,0.0
+W1522907087,A Review of Assessing the Accuracy of Classifications of Remotely Sensed Data and of Methods Including Remote Sensing Data in Forest Inventory,referensi,1998,,3,2,6,12,0.0
+W2112796928,Gradient-based learning applied to document recognition,referensi,1998,10.1109/5.726791,3,2,6,12,3.1e-05
+W2915254566,Segmentation for Object-Based Image Analysis (OBIA): A review of algorithms and challenges from remote sensing perspective,referensi,2019,10.1016/j.isprsjprs.2019.02.009,3,5,6,12,2e-06
+W4379229760,Review of deep learning methods for remote sensing satellite images classification: experimental survey and comparative analysis,referensi,2023,10.1186/s40537-023-00772-x,3,2,6,12,9.1e-05
+W4288069169,"Fine-Scale Classification of Urban Land Use and Land Cover with PlanetScope Imagery and Machine Learning Strategies in the City of Cape Town, South Africa",referensi,2022,10.3390/su14159139,4,2,5,12,1e-06
+W3126087996,Effects of Training Set Size on Supervised Machine-Learning Land-Cover Classification of Large-Area High-Resolution Remotely Sensed Data,referensi,2021,10.3390/rs13030368,5,1,5,12,0.0
+W4281716397,Limiting the Collection of Ground Truth Data for Land Use and Land Cover Maps with Machine Learning Algorithms,referensi,2022,10.3390/ijgi11060333,3,5,5,12,0.0
+W2793327769,High-resolution multi-temporal mapping of global urban land using Landsat images based on the Google Earth Engine Platform,referensi,2018,10.1016/j.rse.2018.02.055,3,6,5,11,0.0
+W2732720900,Orfeo ToolBox: open source processing of remote sensing images,referensi,2017,10.1186/s40965-017-0031-6,4,1,5,11,0.0
+W4310059577,Deep learning U-Net classification of Sentinel-1 and 2 fusions effectively demarcates tropical montane forest's deforestation,referensi,2022,10.1016/j.rsase.2022.100887,4,5,5,11,1e-06
+W2797928606,Hyperparameters and tuning strategies for random forest,referensi,2019,10.1002/widm.1301,5,1,5,11,6e-06
+W2171979590,Atmospherically resistant vegetation index (ARVI) for EOS-MODIS,referensi,1992,10.1109/36.134076,3,4,5,11,0.0
+W2610176873,"Land Cover Classification in an Ecuadorian Mountain Geosystem Using a Random Forest Classifier, Spectral Vegetation Indices, and Ancillary Geographic Data",referensi,2017,10.3390/geosciences7020034,3,5,5,11,0.0
+W2886775386,Estimating smallholder crops production at village level from Sentinel-2 time series in Mali's cotton belt,referensi,2018,10.1016/j.rse.2018.06.036,3,1,5,11,1e-06
+W2994400255,"Next Generation Mapping: Combining Deep Learning, Cloud Computing, and Big Remote Sensing Data",referensi,2019,10.3390/rs11232881,3,1,5,11,0.0
+W4402033239,Utilizing multitemporal indices and spectral bands of Sentinel-2 to enhance land use and land cover classification with random forest and support vector machine,referensi,2024,10.1016/j.asr.2024.08.062,6,2,5,11,1e-06
+W4225530673,"Predicting the future land use and land cover changes for Bhavani basin, Tamil Nadu, India, using QGIS MOLUSCE plugin",referensi,2022,10.1007/s11356-021-17904-6,3,2,5,11,6e-06
+W3114429882,Deep Learning for Land Cover Change Detection,referensi,2020,10.3390/rs13010078,4,1,5,11,5e-06
+W4417248811,Prithvi-EO-2.0: A Versatile Multitemporal Foundation Model for Earth Observation Applications,referensi,2025,10.1109/tgrs.2025.3642610,4,3,5,11,6.9e-05
+W2986943971,Bigearthnet: A Large-Scale Benchmark Archive for Remote Sensing Image Understanding,referensi,2019,10.1109/igarss.2019.8900532,3,2,5,11,1.9e-05
+W3166637903,Forest Land Cover Mapping at a Regional Scale Using Multi-Temporal Sentinel-2 Imagery and RF Models,referensi,2021,10.3390/rs13122237,3,1,5,11,0.0
+W2981830988,Self-attention for raw optical Satellite Time Series Classification,referensi,2020,10.1016/j.isprsjprs.2020.06.006,4,3,5,11,3e-05
+W2549971823,Mapping alien and indigenous vegetation in the KwaZulu-Natal Sandstone Sourveld using remotely sensed data,referensi,2016,10.4102/abc.v46i2.2103,3,1,5,11,0.0
+W4248710273,Training Deep Convolutional Neural Networks for Land–Cover Classification of High-Resolution Imagery,referensi,2017,10.1109/lgrs.2017.2657778,3,2,5,11,1.6e-05
+W2963351448,Focal Loss for Dense Object Detection,referensi,2017,10.1109/iccv.2017.324,3,3,5,10,0.000404
+W2023912087,A support vector machine to identify irrigated crop types using time-series Landsat NDVI data,referensi,2014,10.1016/j.jag.2014.07.002,3,4,5,10,2e-06
+W4320031144,Land cover classification based optical satellite images using machine learning algorithms,referensi,2022,10.26555/ijain.v8i3.803,3,2,5,10,0.0
+W2162348455,Biodiversity hotspots for conservation priorities,referensi,2000,10.1038/35002501,3,4,5,10,0.0
+W3204146575,A data-driven machine learning-based approach for urban land cover change modeling: A case of Khulna City Corporation area,referensi,2021,10.1016/j.rsase.2021.100634,3,4,5,10,0.0
+W2973253973,Needle in a haystack: Mapping rare and infrequent crops using satellite imagery and data balancing methods,referensi,2019,10.1016/j.rse.2019.111375,4,5,5,10,0.0
+W2144994528,"Using a time series of satellite imagery to detect land use and land cover changes in the Atlanta, Georgia metropolitan area",referensi,2002,10.1080/01431160110075802,3,6,5,10,0.0
+W2945199820,Optical and SAR Remote Sensing Synergism for Mapping Vegetation Types in the Endangered Cerrado/Amazon Ecotone of Nova Mutum—Mato Grosso,referensi,2019,10.3390/rs11101161,3,4,5,10,2e-06
+W2516589589,"Best Accuracy Land Use/Land Cover (LULC) Classification to Derive Crop Types Using Multitemporal, Multisensor, and Multi-Polarization SAR Satellite Images",referensi,2016,10.3390/rs8080684,4,6,5,10,5e-06
+W2764259642,Land use/land cover change detection combining automatic processing and visual interpretation,referensi,2017,10.1080/22797254.2017.1387505,3,2,5,10,0.0
+W2477957191,Mapping long-term land use and land cover change in the central Himalayan region using a tree-based ensemble classification approach,referensi,2016,10.1016/j.apgeog.2016.07.008,3,2,5,10,9e-06
+W4313643695,"Spatiotemporal change detection of land use land cover (LULC) in Fashiakhali wildlife sanctuary (FKWS) impact area, Bangladesh, employing multispectral images and GIS",referensi,2023,10.1007/s40808-022-01653-7,4,2,5,10,2e-06
+W7098372655,W7098372655,referensi,,,3,4,5,10,0.000144
+W4389322984,Use of machine learning-based classification algorithms in the monitoring of Land Use and Land Cover practices in a hilly terrain,referensi,2023,10.1007/s10661-023-12131-7,3,2,5,10,0.0
+W2167869331,Wide Dynamic Range Vegetation Index for Remote Quantification of Biophysical Characteristics of Vegetation,referensi,2004,10.1078/0176-1617-01176,3,6,5,10,0.0
+W4308736555,Sentinel2GlobalLULC: A Sentinel-2 RGB image tile dataset for global land use/cover mapping with deep learning,referensi,2022,10.1038/s41597-022-01775-8,3,2,5,10,1e-06
+W4387601411,Understanding the role of training sample size in the uncertainty of high-resolution LULC mapping using random forest,referensi,2023,10.1007/s12145-023-01117-1,3,2,5,10,2e-06
+W3196524215,Analysis of Land Use and Land Cover Change Using Time-Series Data and Random Forest in North Korea,referensi,2021,10.3390/rs13173501,4,3,5,10,1e-05
+W3135743954,Application of the Random Forest Classifier to Map Irrigated Areas Using Google Earth Engine,referensi,2021,10.3390/rs13050876,3,5,5,10,0.0
+W4405078961,"An assessment of training data for agricultural land cover classification: a case study of Bafra, Türkiye",referensi,2024,10.1007/s12145-024-01555-5,3,4,5,10,0.0
+W2970971581,"PyTorch: An Imperative Style, High-Performance Deep Learning Library",referensi,2019,10.48550/arxiv.1912.01703,4,3,5,10,1e-06
+W3016537533,Comparison of Cloud Cover Detection Algorithms on Sentinel–2 Images of the Amazon Tropical Forest,referensi,2020,10.3390/rs12081284,3,1,5,10,0.0
+W1565746575,Statistical Comparisons of Classifiers over Multiple Data Sets,referensi,2006,,4,5,5,10,2e-06
+W2999712229,Pre-harvest classification of crop types using a Sentinel-2 time-series and machine learning,referensi,2020,10.1016/j.compag.2019.105164,3,2,5,10,1e-06
+W2081829028,Mining dense Landsat time series for separating cropland and pasture in a heterogeneous Brazilian savanna landscape,referensi,2014,10.1016/j.rse.2014.10.014,3,4,5,10,0.000133
+W2807297025,Scalable Parcel-Based Crop Identification Scheme Using Sentinel-2 Data Time-Series for the Monitoring of the Common Agricultural Policy,referensi,2018,10.3390/rs10060911,3,1,5,10,0.000309
+W2926385963,Land-use and land-cover classification using Sentinel-2 data and machine-learning algorithms: operational method and its implementation for a mountainous area of Nepal,referensi,2019,10.1117/1.jrs.13.014530,3,2,5,10,1e-06
+W2621021710,Landsat-based classification in the cloud: An opportunity for a paradigm shift in land cover monitoring,referensi,2017,10.1016/j.rse.2017.05.025,3,3,5,10,0.0
+W2068094410,"Feature Selection of Time Series MODIS Data for Early Crop Classification Using Random Forest: A Case Study in Kansas, USA",referensi,2015,10.3390/rs70505347,4,3,5,10,4e-06
+W2152334070,Comparison of pixel- and object-based classification in land cover change mapping,referensi,2011,10.1080/01431160903571791,4,5,5,10,7.1e-05
+W2619577109,Mapping Winter Wheat with Multi-Temporal SAR and Optical Images in an Urban Agricultural Region,referensi,2017,10.3390/s17061210,3,4,5,10,0.0
+W2066416082,UAV Remote Sensing for Urban Vegetation Mapping Using Random Forest and Texture Analysis,referensi,2015,10.3390/rs70101074,3,1,5,10,0.0
+W2591402717,Mapping the expansion of galamsey gold mines in the cocoa growing area of Ghana using optical remote sensing,referensi,2017,10.1016/j.jag.2017.02.009,3,1,5,10,1.3e-05
+W3134412929,Production of global daily seamless data cubes and quantification of global land cover change from 1985 to 2020 - iMap World 1.0,referensi,2021,10.1016/j.rse.2021.112364,4,3,5,10,1e-06
+W1998842586,Remote sensing of chlorophyll concentration in higher plant leaves,referensi,1998,10.1016/s0273-1177(97)01133-2,3,1,5,10,3e-06
+W2994236666,Mapping land cover on Reunion Island in 2017 using satellite imagery and geospatial ground data,referensi,2019,10.1016/j.dib.2019.104934,3,3,5,10,0.0
+W1988790447,A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting,referensi,1997,10.1006/jcss.1997.1504,4,1,5,10,0.0
+W3172939713,Implementation of Machine Learning Classifiers for Built-up Extraction Using Textural Features on Sentinel-2 Data,referensi,2021,10.1109/icaccs51430.2021.9441713,3,1,5,10,1e-06
+W2509132632,Land Cover Classification Based on Fused Data from GF-1 and MODIS NDVI Time Series,referensi,2016,10.3390/rs8090741,3,3,5,10,4e-06
+W4289261981,Evaluating the efficiency of coarser to finer resolution multispectral satellites in mapping paddy rice fields using GEE implementation,referensi,2022,10.1038/s41598-022-17454-y,3,7,5,10,9.5e-05
+W2920560278,"Optimal Segmentation Scale Parameter, Feature Subset and Classification Algorithm for Geographic Object-Based Crop Recognition Using Multisource Satellite Imagery",referensi,2019,10.3390/rs11050514,3,5,5,10,0.0
+W4303980688,DeepForest: Novel Deep Learning Models for Land Use and Land Cover Classification Using Multi-Temporal and -Modal Sentinel Data of the Amazon Basin,referensi,2022,10.3390/rs14195000,3,2,5,10,4e-06
+W2157026765,Change detection from remotely sensed images: From pixel-based to object-based approaches,referensi,2013,10.1016/j.isprsjprs.2013.03.006,4,1,4,10,0.0
+W2912361013,Evaluation of Different Machine Learning Methods and Deep-Learning Convolutional Neural Networks for Landslide Detection,referensi,2019,10.3390/rs11020196,3,5,4,10,0.0
+W2904606389,Characterizing land cover/land use from multiple years of Landsat and MODIS time series: A novel approach using land surface phenology modeling and random forest classifier,referensi,2018,10.1016/j.rse.2018.12.016,3,1,4,10,0.0
+W4393149535,Vegetation Classification and Evaluation of Yancheng Coastal Wetlands Based on Random Forest Algorithm from Sentinel-2 Images,referensi,2024,10.3390/rs16071124,4,1,4,9,4e-06
+W4408220938,Refining land cover classification and change detection for urban water management using comparative machine learning approach,referensi,2025,10.1016/j.envc.2025.101118,3,5,4,9,0.0
+W2794040130,Using Landsat Spectral Indices in Time-Series to Assess Wildfire Disturbance and Recovery,referensi,2018,10.3390/rs10030460,3,1,4,9,0.0
+W2012670902,Dynamics of Urbanization and Its Impact on Land-Use/Land-Cover: A Case Study of Megacity Delhi,referensi,2011,10.4236/jep.2011.29147,4,1,4,9,0.0
+W2891711602,Evaluation of Different Machine Learning Algorithms for Scalable Classification of Tree Types and Tree Species Based on Sentinel-2 Data,referensi,2018,10.3390/rs10091419,3,1,4,9,0.0
+W2614464134,WorldClim 2: new 1‐km spatial resolution climate surfaces for global land areas,referensi,2017,10.1002/joc.5086,3,3,4,9,0.0
+W2597284376,SENTINEL-2 SEN2COR: L2A Processor for Users,referensi,2016,,3,1,4,9,0.0
+W4385546004,Application of Deep Learning in Multitemporal Remote Sensing Image Classification,referensi,2023,10.3390/rs15153859,3,1,4,9,1e-06
+W2014555541,Random Forest classification of Mediterranean land cover using multi-seasonal imagery and multi-seasonal texture,referensi,2012,10.1016/j.rse.2011.12.003,3,1,4,9,0.0
+W2782794599,Remote Sensing and Cropping Practices: A Review,referensi,2018,10.3390/rs10010099,3,3,4,9,0.0
+W2772365113,"Google Earth Engine, Open-Access Satellite Data, and Machine Learning in Support of Large-Area Probabilistic Wetland Mapping",referensi,2017,10.3390/rs9121315,4,6,4,8,2e-06
+W1980385468,Towards a common validation sample set for global land-cover mapping,referensi,2014,10.1080/01431161.2014.930202,3,6,4,8,0.0
+W2884821113,Very Deep Convolutional Neural Networks for Complex Land Cover Mapping Using Multispectral Remote Sensing Imagery,referensi,2018,10.3390/rs10071119,3,3,4,8,0.0
+W4379259060,Quantifying the agreement and accuracy characteristics of four satellite-based LULC products for cropland classification in China,referensi,2023,10.1016/j.jia.2023.06.005,3,5,4,8,0.0
+W3151057550,"Land use/land cover (LULC) analysis (2009–2019) with Google Earth Engine and 2030 prediction using Markov-CA in the Rondônia State, Brazil",referensi,2021,10.1007/s10661-021-09016-y,4,5,4,8,0.0
+W2238226741,Integrating OpenStreetMap crowdsourced data and Landsat time-series imagery for rapid land use/land cover (LULC) mapping: Case study of the Laguna de Bay area of the Philippines,referensi,2016,10.1016/j.apgeog.2015.12.006,4,4,4,8,2e-06
+W4399829676,"Evaluating Machine-Learning Algorithms for Mapping LULC of the uMngeni Catchment Area, KwaZulu-Natal",referensi,2024,10.3390/rs16122219,3,4,4,8,0.0
+W2052331316,A comparison of selected classification algorithms for mapping bamboo patches in lower Gangetic plains using very high resolution WorldView 2 imagery,referensi,2013,10.1016/j.jag.2013.08.011,3,1,4,8,0.0
+W2002290084,"Remote detection of invasive plants: a review of spectral, textural and phenological approaches",referensi,2013,10.1007/s10530-013-0578-9,3,1,4,8,1e-05
+W3195355841,Deep learning for the prediction and classification of land use and land cover changes using deep convolutional neural network,referensi,2021,10.1016/j.ecoinf.2021.101412,3,4,4,8,0.0
+W2801774111,A review of accuracy assessment for object-based image analysis: From per-pixel to per-polygon approaches,referensi,2018,10.1016/j.isprsjprs.2018.04.002,3,2,4,8,0.0
+W4385172496,Google Earth Engine: A Global Analysis and Future Trends,referensi,2023,10.3390/rs15143675,3,6,4,8,0.0
+W4388333579,Land Use and Land Cover Classification Meets Deep Learning: A Review,referensi,2023,10.3390/s23218966,6,2,4,8,3.6e-05
+W3200021186,Change Detection Techniques for Land Cover Change Analysis Using Spatial Datasets: a Review,referensi,2021,10.1007/s41976-021-00056-z,3,4,4,8,0.0
+W4385220944,"Mapping, intensities and future prediction of land use/land cover dynamics using google earth engine and CA- artificial neural network model",referensi,2023,10.1371/journal.pone.0288694,3,2,4,8,3.1e-05
+W2562763039,Preliminary Comparison of Sentinel-2 and Landsat 8 Imagery for a Combined Use,referensi,2016,10.3390/rs8121014,3,5,4,8,0.0
+W2970364834,A New Vegetation Index to Detect Periodically Submerged Mangrove Forest Using Single-Tide Sentinel-2 Imagery,referensi,2019,10.3390/rs11172043,3,6,4,8,0.00014
+W3035067580,Development and application of a new mangrove vegetation index (MVI) for rapid and accurate mangrove mapping,referensi,2020,10.1016/j.isprsjprs.2020.06.001,4,7,4,8,0.002288
+W4406820231,Predicting land use and land cover changes for sustainable land management using CA-Markov modelling and GIS techniques,referensi,2025,10.1038/s41598-025-87796-w,4,1,4,8,0.0
+W4387876389,Optimal parameters of random forest for land cover classification with suitable data type and dataset on Google Earth Engine,referensi,2023,10.3389/feart.2023.1188093,4,2,4,8,6e-06
+W2964309882,Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation,referensi,2018,10.1007/978-3-030-01234-2_49,4,3,4,8,6.4e-05
+W4210361695,"Assessment of Land Use Land Cover Changes and Future Predictions Using CA-ANN Simulation for Selangor, Malaysia",referensi,2022,10.3390/w14030402,3,2,4,8,5.1e-05
+W4220989674,An object-based image analysis in QGIS for image classification and assessment of coastal spatial planning,referensi,2022,10.1016/j.ejrs.2022.03.002,3,1,4,8,0.0
+W4391756396,"Land use and land cover mapping using Landsat-8 and Sentinel-2 data in Al Qunfudhah coast, western Saudi Arabia: A comparative study",referensi,2024,10.1016/j.rsma.2024.103429,3,2,4,8,0.0
+W2026942553,Enhanced Built-Up and Bareness Index (EBBI) for Mapping Built-Up and Bare Land in an Urban Area,referensi,2012,10.3390/rs4102957,4,5,4,8,5e-06
+W3027323630,A global cloud free pixel- based image composite from Sentinel-2 data,referensi,2020,10.1016/j.dib.2020.105737,3,5,4,8,0.0
+W2006690683,"Classification accuracy comparison: Hypothesis tests and the use of confidence intervals in evaluations of difference, equivalence and non-inferiority",referensi,2009,10.1016/j.rse.2009.03.014,3,1,4,8,7e-06
+W2166307050,Mapping invasive plants using hyperspectral imagery and Breiman Cutler classifications (randomForest),referensi,2005,10.1016/j.rse.2005.10.014,3,5,4,8,0.0
+W2905880828,Development of a Sentinel-2 burned area algorithm: Generation of a small fire database for sub-Saharan Africa,referensi,2018,10.1016/j.rse.2018.12.011,3,1,4,8,0.0
+W2912813928,Crop type classification using a combination of optical and radar remote sensing data: a review,referensi,2019,10.1080/01431161.2019.1569791,3,5,4,8,0.0
+W4317423291,Mapping LULC Dynamics and Its Potential Implication on Forest Cover in Malam Jabba Region with Landsat Time Series Imagery and Random Forest Classification,referensi,2023,10.3390/su15031858,3,2,4,8,0.0
+W2055718260,Continuous change detection and classification of land cover using all available Landsat data,referensi,2014,10.1016/j.rse.2014.01.011,4,1,4,8,0.000134
+W1610015390,Satellite remote sensing of wetlands,referensi,2002,10.1023/a:1020908432489,3,1,4,8,0.0
+W2973227822,LAND USE AND LAND COVER CLASSIFICATION OF SENTINEL 2-A: ST PETERSBURG CASE STUDY,referensi,2019,10.5194/isprs-archives-xlii-1-w2-13-2019,3,8,4,8,0.0
+W3021798522,BREIZHCROPS: A TIME SERIES DATASET FOR CROP TYPE MAPPING,referensi,2020,10.5194/isprs-archives-xliii-b2-2020-1545-2020,3,3,4,8,6e-06
+W1536340909,A land use and land cover classification system for use with remote sensor data,referensi,1976,10.3133/pp964,6,1,4,8,0.0
+W3017143921,Pattern classification and scene analysis,referensi,1973,,3,1,4,8,0.0
+W7133201458,SatMAE: Pre-Training Transformers for Temporal and Multi-Spectral Satellite Imagery,referensi,2022,10.52202/068431-0015,3,3,4,8,4e-06
+W7218052852,"Classification Performance of Land Use from Multispectral Remote Sensing Images using Decision Tree, K-Nearest Neighbor, Random Forest and Support Vector Machine Using EuroSAT Data",referensi,2022,,3,4,4,8,0.0
+W2009235968,"Remote sensing of impervious surfaces in the urban areas: Requirements, methods, and trends",referensi,2011,10.1016/j.rse.2011.02.030,3,1,4,8,0.0
+W2160615957,Status and distribution of mangrove forests of the world using earth observation satellite data,referensi,2010,10.1111/j.1466-8238.2010.00584.x,3,6,4,8,0.0
+W2058963764,The emergence of land change science for global environmental change and sustainability,referensi,2007,10.1073/pnas.0704119104,3,5,4,8,1e-06
+W2190186811,Land Use Classification in Remote Sensing Images by Convolutional Neural Networks,referensi,2015,10.48550/arxiv.1508.00092,3,2,4,8,1e-06
+W2952411786,Sentinel-1 GRD Preprocessing Workflow,referensi,2019,10.3390/ecrs-3-06201,4,4,4,8,0.0
+W3013568459,Long-Term Land Use/Land Cover Change Assessment of the Kilombero Catchment in Tanzania Using Random Forest Classification and Robust Change Vector Analysis,referensi,2020,10.3390/rs12071057,3,1,4,8,6.1e-05
+W2898514183,More Than Meets the Eye: Using Sentinel-2 to Map Small Plantations in Complex Forest Landscapes,referensi,2018,10.3390/rs10111693,3,3,4,8,2e-06
+W4214749134,Mapping disturbance in mangrove ecosystems: Incorporating landscape metrics and PCA-based spatial analysis,referensi,2022,10.1016/j.ecolind.2022.108718,3,6,4,8,0.000646
+W179179905,An empirical study of the naive Bayes classifier,referensi,2001,,3,2,4,8,0.0
+W2009175701,Land use and land cover change detection in the western Nile delta of Egypt using remote sensing data,referensi,2010,10.1016/j.apgeog.2010.10.012,3,2,4,8,0.0
+W4212863985,Pattern Recognition and Machine Learning,referensi,2006,10.1007/978-0-387-45528-0,4,1,3,8,0.0
+W7220037522,A Terrain Ruggedness Index That Quantifies Topographic Heterogeneity,referensi,1999,,3,1,3,7,0.0
+W3163503561,A Review on Land Use and Land Cover Change in Ethiopian Basins,referensi,2021,10.3390/land10060585,3,2,3,7,0.0
+W2111256709,A Review of Remote Sensing Image Classification Techniques: the Role of Spatio-contextual Information,referensi,2014,10.5721/eujrs20144723,3,1,3,7,0.0
+W2985766090,"Modeling flood susceptibility using data-driven approaches of naïve Bayes tree, alternating decision tree, and random forest methods",referensi,2019,10.1016/j.scitotenv.2019.134979,3,1,3,7,1e-06
+W4377011105,Identification of time-varying wetlands neglected in Pakistan through remote sensing techniques,referensi,2023,10.1007/s11356-023-27554-5,3,4,3,7,0.0
+W4409209563,Land Use and Land Cover Classification with Deep Learning-Based Fusion of SAR and Optical Data,referensi,2025,10.3390/rs17071298,3,1,3,7,0.0
+W4400664264,A review of crowdsourced geographic information for land-use and land-cover mapping: current progress and challenges,referensi,2024,10.1080/13658816.2024.2379468,3,5,3,7,0.0
+W4409187027,Empowering a coupled hydrological-geotechnical model to simulate long-term vegetation dynamics and their impact on catchment-scale flood and landslide hazards,referensi,2025,10.1016/j.jhydrol.2025.133225,3,5,3,7,0.0
+W2734660147,Ensemble-based canonical correlation forest (CCF) for land use and land cover classification using sentinel-2 and Landsat OLI imagery,referensi,2017,10.1080/2150704x.2017.1354262,3,1,3,7,0.0
+W2776305546,Remote sensing for wetland classification: a comprehensive review,referensi,2017,10.1080/15481603.2017.1419602,4,4,3,7,0.0
+W2807493049,A Progressive Crop-Type Classification Using Multitemporal Remote Sensing Data and Phenological Information,referensi,2018,10.1007/s41064-018-0050-7,3,3,3,7,0.0
+W2022944615,Comparing global vegetation maps with the Kappa statistic,referensi,1992,10.1016/0304-3800(92)90003-w,3,1,3,7,0.0
+W2141815566,Sensitivity of the Enhanced Vegetation Index (EVI) and Normalized Difference Vegetation Index (NDVI) to Topographic Effects: A Case Study in High-density Cypress Forest,referensi,2007,10.3390/s7112636,3,4,3,6,0.000161
+W4244307164,Classification of multispectral images using Random Forest algorithm,referensi,2012,10.9733/jgg.241212.1,3,1,3,6,0.0
+W2158698691,An introduction to ROC analysis,referensi,2005,10.1016/j.patrec.2005.10.010,4,1,3,6,0.0
+W3152821670,TimeSen2Crop: A Million Labeled Samples Dataset of Sentinel 2 Image Time Series for Crop-Type Classification,referensi,2021,10.1109/jstars.2021.3073965,3,2,3,6,1e-06
+W4308463798,Effects of auxiliary and ancillary data on LULC classification in a heterogeneous environment using optimized random forest algorithm,referensi,2022,10.1007/s12145-022-00874-9,3,4,3,6,0.0
+W4293731545,"Cloud-based large-scale data retrieval, mapping, and analysis for land monitoring applications with Google Earth Engine (GEE)",referensi,2022,10.1016/j.envc.2022.100605,3,2,3,6,0.0
+W3209733456,"Bagging and Boosting Ensemble Classifiers for Classification of Multispectral, Hyperspectral and PolSAR Data: A Comparative Evaluation",referensi,2021,10.3390/rs13214405,3,2,3,6,1e-06
+W2159773298,Challenges in using land use and land cover data for global change studies,referensi,2011,10.1111/j.1365-2486.2010.02307.x,5,5,3,6,2.9e-05
+W3012845775,Accuracy assessment of supervised classification methods for extraction land use maps using remote sensing and GIS techniques,referensi,2020,10.1088/1757-899x/745/1/012166,3,1,3,6,0.0
+W2884678245,Mapping Mining Areas in the Brazilian Amazon Using MSI/Sentinel-2 Imagery (2017),referensi,2018,10.3390/rs10081178,3,1,3,6,1e-06
+W3023120202,Land Use and Land Cover Change Detection and Prediction in the Kathmandu District of Nepal Using Remote Sensing and GIS,referensi,2020,10.3390/su12093925,3,2,3,6,0.0
+W3186478549,A Systematic Review of Landsat Data for Change Detection Applications: 50 Years of Monitoring the Earth,referensi,2021,10.3390/rs13152869,3,5,3,6,0.0
+W3138000966,Sentinel SAR-optical fusion for crop type mapping using deep learning and Google Earth Engine,referensi,2021,10.1016/j.isprsjprs.2021.02.018,3,1,3,6,0.0
+W4302763946,Remote sensing of land change: A multifaceted perspective,referensi,2022,10.1016/j.rse.2022.113266,4,5,3,6,8e-06
+W1976526581,The relationship between Precision-Recall and ROC curves,referensi,2006,10.1145/1143844.1143874,3,1,3,6,0.0
+W3171327960,Multispectral Sentinel-2 and SAR Sentinel-1 Integration for Automatic Land Cover Classification,referensi,2021,10.3390/land10060611,3,4,3,6,0.0
+W2884260323,"Monitoring and predicting land use and land cover changes using remote sensing and GIS techniques—A case study of a hilly area, Jiangle, China",referensi,2018,10.1371/journal.pone.0200493,3,2,3,6,0.000284
+W2967663220,Hyperparameter Optimization for Machine Learning Models Based on Bayesian Optimization,referensi,2019,10.11989/jest.1674-862x.80904120,4,4,3,6,0.0
+W3035023109,"Monitoring and modeling of spatio-temporal urban expansion and land-use/land-cover change using markov chain model: a case study in Siliguri Metropolitan area, West Bengal, India",referensi,2020,10.1007/s40808-020-00842-6,3,1,3,6,0.0
+W4376253916,Development of a map for land use and land cover classification of the Northern Border Region using remote sensing and GIS,referensi,2023,10.1016/j.ejrs.2023.04.005,5,2,3,6,0.001986
+W4386383563,AGTML: A novel approach to land cover classification by integrating automatic generation of training samples and machine learning algorithms on Google Earth Engine,referensi,2023,10.1016/j.ecolind.2023.110904,3,4,3,6,1e-06
+W2745627344,Open land cover from OpenStreetMap and remote sensing,referensi,2017,10.1016/j.jag.2017.07.014,3,3,3,6,0.0
+W2170505850,A systematic analysis of performance measures for classification tasks,referensi,2009,10.1016/j.ipm.2009.03.002,3,1,3,6,1e-06
+W4315702421,Comparison between Parametric and Non-Parametric Supervised Land Cover Classifications of Sentinel-2 MSI and Landsat-8 OLI Data,referensi,2023,10.3390/geographies3010005,3,5,3,6,0.0
+W4405571067,Evaluating the effects of rapid urbanization on the encroachment of the east Kolkata Wetland ecosystem: a remote sensing and hybrid machine learning approach,referensi,2024,10.1007/s10668-024-05832-7,3,2,3,6,0.0
+W3216406547,Leveraging cloud-based computing and spatial modeling approaches for land surface temperature disparities in response to land cover change: Evidence from Pakistan,referensi,2021,10.1016/j.rsase.2021.100665,3,4,3,6,0.0
+W2136624896,Precise Global DEM Generation by ALOS PRISM,referensi,2014,10.5194/isprsannals-ii-4-71-2014,3,1,3,6,0.0
+W3187276607,Improving Urban Land Cover Classification with Combined Use of Sentinel-2 and Sentinel-1 Imagery,referensi,2021,10.3390/ijgi10080533,4,5,3,6,0.0
+W3204816638,Integration of Sentinel optical and radar data for mapping smallholder coffee production systems in Vietnam,referensi,2021,10.1016/j.rse.2021.112709,3,1,3,6,0.0
+W3194508523,Spatial cross-validation is not the right way to evaluate map accuracy,referensi,2021,10.1016/j.ecolmodel.2021.109692,3,5,3,6,0.0
+W2462610241,Allometric equations for integrating remote sensing imagery into forest monitoring programmes,referensi,2016,10.1111/gcb.13388,3,8,3,6,0.0
+W4411873194,Land Use and Land Cover (LULC) Mapping Accuracy Using Single-Date Sentinel-2 MSI Imagery with Random Forest and Classification and Regression Tree Classifiers,referensi,2025,10.3390/geomatics5030029,3,6,3,6,0.0
+W3084316422,"Dynamics of land use, land cover change trend and its drivers in Jimma Geneti District, Western Ethiopia",referensi,2020,10.1016/j.landusepol.2020.105011,3,1,3,6,3e-06
+W3016556954,Impact of land use change on ecosystem services: A review,referensi,2020,10.1016/j.envdev.2020.100527,4,1,3,6,0.0
+W2163605009,ImageNet classification with deep convolutional neural networks,referensi,2017,10.1145/3065386,4,2,3,6,1e-06
+W2558258243,A semi-automated approach for the generation of a new land use and land cover product for Germany based on Landsat time-series and Lucas in-situ data,referensi,2016,10.1080/2150704x.2016.1249299,3,3,3,6,0.0
+W3085271102,Comparing Sentinel-1 and -2 Data and Indices for Agricultural Land Use Monitoring,referensi,2020,10.3390/rs12182919,3,4,3,6,0.0
+W3090641518,Comparison of cloud detection algorithms for Sentinel-2 imagery,referensi,2020,10.1016/j.srs.2020.100010,3,3,3,6,3.8e-05
+W2035549557,Decision tree classification of land cover from remotely sensed data,referensi,1997,10.1016/s0034-4257(97)00049-7,3,5,3,6,0.0
+W2098676252,Transferring Deep Convolutional Neural Networks for the Scene Classification of High-Resolution Remote Sensing Imagery,referensi,2015,10.3390/rs71114680,3,5,3,6,0.0
+W2256456552,An overview of 21 global and 43 regional land-cover mapping products,referensi,2015,10.1080/01431161.2015.1093195,3,1,3,6,0.0
+W2068167377,Estimating area and map accuracy for stratified random sampling when the strata are different from the map classes,referensi,2014,10.1080/01431161.2014.930207,3,3,3,6,0.0
+W2160434086,"Sentinels for science: Potential of Sentinel-1, -2, and -3 missions for scientific observations of ocean, cryosphere, and land",referensi,2012,10.1016/j.rse.2011.09.026,3,3,3,6,0.0
+W2047752910,Are agricultural land-use models able to predict changes in land-use intensity?,referensi,2000,10.1016/s0167-8809(00)00235-8,3,1,3,6,0.0
+W2126236168,Remote Sensing of Mangrove Ecosystems: A Review,referensi,2011,10.3390/rs3050878,3,6,3,6,0.0
+W3043490760,"Mapping croplands of Europe, Middle East, Russia, and Central Asia using Landsat, Random Forest, and Google Earth Engine",referensi,2020,10.1016/j.isprsjprs.2020.06.022,3,5,3,6,0.0
+W4281700351,Anthropogenic Land Use and Land Cover Changes—A Review on Its Environmental Consequences and Climate Change,referensi,2022,10.1007/s12524-022-01569-w,3,2,3,6,0.0
+W4313419997,Benchmarking and scaling of deep learning models for land cover image classification,referensi,2022,10.1016/j.isprsjprs.2022.11.012,4,1,3,6,0.0
+W2157154835,The causes of land-use and land-cover change: moving beyond the myths,referensi,2001,10.1016/s0959-3780(01)00007-3,3,2,3,6,7e-06
+W4393129124,Synergizing google earth engine and earth observations for potential impact of land use/ land cover on air quality,referensi,2024,10.1016/j.rineng.2024.102039,3,2,3,6,0.0
+W2161548576,Newer Classification and Regression Tree Techniques: Bagging and Random Forests for Ecological Prediction,referensi,2006,10.1007/s10021-005-0054-1,3,1,2,6,0.0
+W2062645558,"Assessment of Surface Water Dynamicsin Bangalore Using WRI, NDWI, MNDWI, Supervised Classification and K-T Transformation",referensi,2015,10.1016/j.aqpro.2015.02.095,3,2,2,5,0.0
+W2141643785,Introduction to the Issue on Advances in Remote Sensing Image Processing,referensi,2011,10.1109/jstsp.2011.2142490,3,1,2,5,0.0
+W1903029394,Fully convolutional networks for semantic segmentation,referensi,2015,10.1109/cvpr.2015.7298965,4,3,2,5,0.0
+W180836830,Köppen's climate classification map for Brazil,referensi,2013,10.1127/0941-2948/2013/0507,3,4,2,5,0.0
+W4213018968,Integrated topographic corrections improve forest mapping using Landsat imagery,referensi,2022,10.1016/j.jag.2022.102716,3,1,2,5,0.0
+W2754093725,Open land-use map: a regional land-use mapping strategy for incorporating OpenStreetMap with earth observations,referensi,2017,10.1080/10095020.2017.1371385,3,1,2,5,0.0
+W4385655182,A Systematic Review on Advancements in Remote Sensing for Assessing and Monitoring Land Use and Land Cover Changes Impacts on Surface Water Resources in Semi-Arid Tropical Environments,referensi,2023,10.3390/rs15163926,4,1,2,4,0.0
+W4379984088,Extended Vision Transformer (ExViT) for Land Use and Land Cover Classification: A Multimodal Deep Learning Framework,referensi,2023,10.1109/tgrs.2023.3284671,3,2,2,4,7e-06
+W2169929747,A scalable approach to mapping annual land cover at 250 m using MODIS time series data: A case study in the Dry Chaco ecoregion of South America,referensi,2010,10.1016/j.rse.2010.07.001,3,1,2,4,0.0
+W4210788561,"A Review of Landcover Classification with Very-High Resolution Remotely Sensed Optical Images—Analysis Unit, Model Scalability and Transferability",referensi,2022,10.3390/rs14030646,3,1,2,4,0.0
+W4378894210,"Land use land cover change detection and urban sprawl prediction for Kuwait metropolitan region, using multi-layer perceptron neural networks (MLPNN)",referensi,2023,10.1016/j.ejrs.2023.05.003,4,8,2,4,0.0
+W4399104414,Comparison of machine and deep learning algorithms using Google Earth Engine and Python for land classifications,referensi,2024,10.3389/fenvs.2024.1378443,3,2,2,4,0.0
+W4405383313,A novel image fusion-based post classification framework for agricultural variations detection using Sentinel-1 and Sentinel-2 data,referensi,2024,10.1007/s12145-024-01506-0,3,5,2,4,0.0
+W2901787552,Classification of Land Cover from Sentinel-2 Imagery Using Supervised Classification Technique (Preliminary Study),referensi,2018,10.1109/icimtech.2018.8528122,3,1,2,4,0.0
+W2983485297,Improving accuracy of Landsat-8 OLI classification using image composite and multisource data with Google Earth Engine,referensi,2019,10.1080/2150704x.2019.1690792,4,2,2,4,0.0
+W2959382537,Detailed Urban Land Use Land Cover Classification at the Metropolitan Scale Using a Three-Layer Classification Scheme,referensi,2019,10.3390/s19143120,4,5,2,4,0.0
+W4366088580,Challenges of Retrieving LULC Information in Rural-Forest Mosaic Landscapes Using Random Forest Technique,referensi,2023,10.3390/f14040816,3,1,2,4,0.0
+W2288396407,Support Vector Machines for Land Cover Mapping from Remote Sensor Imagery,referensi,2015,10.1007/978-94-017-9813-6_13,3,5,2,4,1e-06
+W4398765751,Land use land cover classification using Sentinel imagery based on deep learning models,referensi,2024,10.1007/s12040-024-02298-z,3,1,2,4,0.0
+W3094643344,Mapping global forest canopy height through integration of GEDI and Landsat data,referensi,2020,10.1016/j.rse.2020.112165,3,1,2,4,0.0
+W3176919093,"Spatial and decadal prediction of land use/land cover using multi-layer perceptron-neural network (MLP-NN) algorithm for a semi-arid region of Asir, Saudi Arabia",referensi,2021,10.1007/s12145-021-00633-2,4,1,2,4,2e-06
+W747777283,Land use/land cover change detection and prediction in the north-western coastal desert of Egypt using Markov-CA,referensi,2015,10.1016/j.apgeog.2015.06.015,3,2,2,4,0.0
+W3185010272,"Urban flood modeling using deep-learning approaches in Seoul, South Korea",referensi,2021,10.1016/j.jhydrol.2021.126684,3,1,2,4,0.0
+W2903593275,Remote sensing and GIS techniques for prediction of land use land cover change effects on soil erosion in the high basin of the Oum Er Rbia River (Morocco),referensi,2018,10.1016/j.rsase.2018.12.004,5,1,2,4,0.0
+W3116354113,Improvement of Mangrove Soil Carbon Stocks Estimation in North Vietnam Using Sentinel-2 Data and Machine Learning Approach,referensi,2020,10.1080/15481603.2020.1857623,3,7,2,4,9e-06
+W2136251662,Classification of hyperspectral remote sensing images with support vector machines,referensi,2004,10.1109/tgrs.2004.831865,3,5,2,4,0.0
+W3094502228,An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale,referensi,2020,10.48550/arxiv.2010.11929,3,2,2,4,0.0
+W3124264197,MLAs land cover mapping performance across varying geomorphology with Landsat OLI-8 and minimum human intervention,referensi,2021,10.1016/j.ecoinf.2021.101227,3,5,2,4,3.4e-05
+W2999309192,The advantages of the Matthews correlation coefficient (MCC) over F1 score and accuracy in binary classification evaluation,referensi,2020,10.1186/s12864-019-6413-7,4,1,2,4,0.0
+W1996745738,Appraisal of land use/land cover of mangrove forest ecosystem using support vector machine,referensi,2013,10.1007/s12665-013-2628-0,3,2,2,4,0.0
+W4200179324,Fast Urban Land Cover Mapping Exploiting Sentinel-1 and Sentinel-2 Data,referensi,2021,10.3390/rs14010036,3,3,2,4,0.0
+W3200026094,Machine Learning Algorithms for Urban Land Use Planning: A Review,referensi,2021,10.3390/urbansci5030068,3,8,2,4,0.0
+W3003266520,How Well Do Deep Learning-Based Methods for Land Cover Classification and Object Detection Perform on High Resolution Remote Sensing Imagery?,referensi,2020,10.3390/rs12030417,4,1,2,4,0.0
+W2742982421,"Land cover classification from multi-temporal, multi-spectral remotely sensed imagery using patch-based recurrent neural networks",referensi,2018,10.1016/j.neunet.2018.05.019,3,4,2,4,0.0
+W3004741759,Continental-scale land surface phenology from harmonized Landsat 8 and Sentinel-2 imagery,referensi,2020,10.1016/j.rse.2020.111685,3,1,2,4,0.0
+W3034757054,"Mapping Land Cover and Tree Canopy Cover in Zagros Forests of Iran: Application of Sentinel-2, Google Earth, and Field Data",referensi,2020,10.3390/rs12121912,3,1,2,4,0.0
+W2463445076,LAND COVER MAPPING USING SENTINEL-1 SAR DATA,referensi,2016,10.5194/isprsarchives-xli-b7-757-2016,3,3,2,4,0.0
+W2981692395,Harmonization of Landsat and Sentinel 2 for Crop Monitoring in Drought Prone Areas: Case Studies of Ninh Thuan (Vietnam) and Bekaa (Lebanon),referensi,2020,10.3390/rs12020281,3,6,2,4,0.0
+W2591659917,Mapping Urban Bare Land Automatically from Landsat Imagery with a Simple Index,referensi,2017,10.3390/rs9030249,3,1,2,4,0.0
+W2026337749,Satellite-derived land surface temperature: Current status and perspectives,referensi,2013,10.1016/j.rse.2012.12.008,3,1,2,4,6e-06
+W2042386716,Mapping crop phenology using NDVI time-series derived from HJ-1 A/B data,referensi,2014,10.1016/j.jag.2014.08.011,3,3,2,4,1e-06
+W1992024126,Land cover mapping based on random forest classification of multitemporal spectral and thermal images,referensi,2015,10.1007/s10661-015-4489-3,3,1,2,4,0.0
+W1918072595,Proximate Causes and Underlying Driving Forces of Tropical Deforestation,referensi,2002,10.1641/0006-3568(2002)052[0143:pcaudf]2.0.co;2,4,1,2,4,0.0
+W3003568080,Landsat Analysis Ready Data for Global Land Cover and Land Cover Change Mapping,referensi,2020,10.3390/rs12030426,3,1,2,4,0.0
+W107942146,Methodologies for Mapping Land Cover/Land Use and its Change,referensi,2008,10.1007/978-1-4020-6450-0_13,3,1,2,4,0.0
+W3214533654,Land cover classification in an era of big and open data: Optimizing localized implementation and training data selection to improve mapping outcomes,referensi,2021,10.1016/j.rse.2021.112780,3,5,2,4,0.0
+W3006382827,An evaluation of Guided Regularized Random Forest for classification and regression tasks in remote sensing,referensi,2020,10.1016/j.jag.2020.102051,3,3,2,4,0.0
+W2783096881,Object-based classification of hyperspectral data using Random Forest algorithm,referensi,2018,10.1080/10095020.2017.1399674,3,1,2,4,0.0
+W2155278882,Use of classification and regression trees (CART) to classify remotely-sensed digital images,referensi,2004,10.1109/igarss.2003.1295258,3,1,2,4,0.0
+W2901852697,"Empirical cross sensor comparison of Sentinel-2A and 2B MSI, Landsat-8 OLI, and Landsat-7 ETM+ top of atmosphere spectral characteristics over the conterminous United States",referensi,2018,10.1016/j.rse.2018.11.012,3,1,2,4,0.0
+W2998993395,Random search for hyper-parameter optimization,referensi,2012,,3,3,2,4,0.0
+W4206911630,"Land use and land cover (LULC) change analysis using TM, ETM+ and OLI Landsat images in district of Okara, Punjab, Pakistan",referensi,2022,10.1016/j.pce.2022.103117,3,1,2,4,0.0
+W2026400855,Free and open-access satellite data are key to biodiversity conservation,referensi,2014,10.1016/j.biocon.2014.11.048,3,1,2,4,0.0
+W4400823820,Random Forest Algorithm Overview,referensi,2024,10.58496/bjml/2024/007,3,1,1,3,0.0
+W3200616406,Deep Forest classifier for wetland mapping using the combination of Sentinel-1 and Sentinel-2 data,referensi,2021,10.1080/15481603.2021.1965399,3,1,1,3,0.0
+W4211056572,System for Automated Geoscientific Analyses (SAGA) v. 2.1.4,referensi,2015,10.5194/gmd-8-1991-2015,3,1,1,3,0.0
+W4388074107,comparative analysis of machine learning algorithms for land use and land cover classification using google earth engine platform,referensi,2023,10.58825/jog.2023.17.2.96,3,1,1,2,0.0
+W2996836954,Convolutional Neural Network for Remote-Sensing Scene Classification: Transfer Learning Analysis,referensi,2019,10.3390/rs12010086,3,1,1,2,0.0
+W4400841921,Transformer-based land use and land cover classification with explainability using satellite imagery,referensi,2024,10.1038/s41598-024-67186-4,3,3,1,2,0.0
+W4309002253,Assessing the Added Value of Sentinel-1 PolSAR Data for Crop Classification,referensi,2022,10.3390/rs14225739,3,3,1,2,0.0
+W4390638448,Spatial and temporal classification and prediction of LULC in Brahmani and Baitarni basin using integrated cellular automata models,referensi,2024,10.1007/s10661-023-12289-0,3,2,1,2,0.0
+W3048036408,INTEGRATION OF MULTITEMPORAL SENTINEL-1 AND SENTINEL-2 IMAGERY FOR LAND-COVER CLASSIFICATION USING MACHINE LEARNING METHODS,referensi,2020,10.5194/isprs-archives-xliii-b1-2020-91-2020,3,2,1,2,0.0
+W2973255267,LULC classification methodology based on simple Convolutional Neural Network to map complex urban forms at finer scale: Evidence from Mumbai,referensi,2019,10.48550/arxiv.1909.09774,3,2,1,2,0.0
+W4389429189,A global land cover training dataset from 1984 to 2020,referensi,2023,10.1038/s41597-023-02798-5,3,6,1,2,0.0
+W2927539500,A comparative assessment of flood susceptibility modeling using Multi-Criteria Decision-Making Analysis and Machine Learning Methods,referensi,2019,10.1016/j.jhydrol.2019.03.073,3,9,1,2,0.0
+W3091948139,Flood susceptibility modelling using advanced ensemble machine learning models,referensi,2020,10.1016/j.gsf.2020.09.006,4,9,1,2,0.0
+W2117141344,Carbon emissions from land use and land-cover change,referensi,2012,10.5194/bg-9-5125-2012,3,2,1,2,0.0
+W3177102266,"Modeling the relationship between land use/land cover and land surface temperature in Dhaka, Bangladesh using CA-ANN algorithm",referensi,2021,10.1016/j.envc.2021.100190,3,2,1,2,0.0
+W3122949800,Mapping Seasonal Agricultural Land Use Types Using Deep Learning on Sentinel-2 Image Time Series,referensi,2021,10.3390/rs13020289,3,4,1,2,0.0
+W4413403488,GLC_FCS10: a global 10 m land-cover dataset with a fine classification system from Sentinel-1 and Sentinel-2 time-series data in Google Earth Engine,referensi,2025,10.5194/essd-17-4039-2025,3,5,1,2,0.0
+W2467726483,Dynamics of land use and land cover change (LULCC) using geospatial techniques: a case study of Islamabad Pakistan,referensi,2016,10.1186/s40064-016-2414-z,3,1,1,2,0.0
+W4400405987,"Semi-automated mangrove mapping at National-Scale using Sentinel-2, Sentinel-1, and SRTM data with Google Earth Engine: A case study in Thailand",referensi,2024,10.1016/j.ejrs.2024.07.001,3,7,1,2,0.0
+W4283729155,"Application of Convolutional Neural Networks With Object-Based Image Analysis for Land Cover and Land Use Mapping in Coastal Areas: A Case Study in Ain Témouchent, Algeria",referensi,2022,10.1109/jstars.2022.3185185,3,2,1,2,0.0
+W2095483845,Remote sensing big data computing: Challenges and opportunities,referensi,2014,10.1016/j.future.2014.10.029,3,1,1,2,0.0
+W4317899726,Machine learning based combinatorial analysis for land use and land cover assessment in Kyiv City (Ukraine),referensi,2023,10.1117/1.jrs.17.014506,3,1,1,2,0.0
+W4210994343,"Machine learning algorithm based prediction of land use land cover and land surface temperature changes to characterize the surface urban heat island phenomena over Ahmedabad city, India",referensi,2022,10.1016/j.uclim.2022.101116,4,2,1,2,0.0
+W2084441738,Multi-year global land cover mapping at 300 m and characterization for climate modelling: achievements of the Land Cover component of the ESA Climate Change Initiative,referensi,2015,10.5194/isprsarchives-xl-7-w3-323-2015,3,6,1,2,0.0
+W4321102310,"Evaluation of Land Use Land Cover Changes in Nan Province, Thailand, Using Multi-Sensor Satellite Data and Google Earth Engine",referensi,2023,10.32526/ennrj/21/202200200,3,2,1,2,0.0
+W2778588213,Multi-temporal Land Use Mapping of Coastal Wetlands Area using Machine Learning in Google Earth Engine,referensi,2017,10.1088/1755-1315/98/1/012042,3,8,1,2,0.0
+W4396650716,Learning spectral-indices-fused deep models for time-series land use and land cover mapping in cloud-prone areas: The case of Pearl River Delta,referensi,2024,10.1016/j.rse.2024.114190,3,2,1,2,0.0
+W4389087718,"Fusion of sentinel-1 SAR and sentinel-2 MSI data for accurate Urban land use-land cover classification in Gondar City, Ethiopia",referensi,2023,10.1186/s40068-023-00324-5,3,3,1,2,0.0
+W3133823124,Evaluation of Crop Type Classification with Different High Resolution Satellite Data Sources,referensi,2021,10.3390/rs13050911,3,4,1,2,0.0
+W2990370456,A generalized supervised classification scheme to produce provincial wetland inventory maps: an application of Google Earth Engine for big geo data processing,referensi,2019,10.1080/20964471.2019.1690404,3,1,1,2,0.0
+W2797779281,"Decision-Tree, Rule-Based, and Random Forest Classification of High-Resolution Multispectral Imagery for Wetland Mapping and Inventory",referensi,2018,10.3390/rs10040580,3,1,1,2,0.0
+W2150280378,The role of satellite remote sensing in climate change studies,referensi,2013,10.1038/nclimate1908,3,4,1,2,0.0
+W2920607084,Preliminary comparative assessment of various spectral indices for built-up land derived from Landsat-8 OLI and Sentinel-2A MSI imageries,referensi,2019,10.1080/22797254.2019.1584737,3,4,1,2,0.0
+W3041479205,Synergy of High-Resolution Radar and Optical Images Satellite for Identification and Mapping of Wetland Macrophytes on the Danube Delta,referensi,2020,10.3390/rs12142188,3,5,1,2,0.0
+W2434885283,K-Means and ISODATA Clustering Algorithms for Landcover Classification Using Remote Sensing,referensi,2016,,3,6,1,2,0.0
+W1994508789,Detection of forest harvest type using multiple dates of Landsat TM imagery,referensi,2002,10.1016/s0034-4257(01)00318-2,3,1,1,2,0.0
+W2800518941,Evaluating the potential of the red edge channel for C3 (Festuca spp.) grass discrimination using Sentinel-2 and Rapid Eye satellite image data,referensi,2018,10.1080/10106049.2018.1474274,3,1,1,2,0.0
+W4322746190,"Random Forest Analysis of Land Use and Land Cover Change Using Sentinel-2 Data in Van Yen, Yen Bai Province, Vietnam",referensi,2023,10.1007/978-3-031-20463-0_27,3,2,1,2,0.0
+W3138516171,Swin Transformer: Hierarchical Vision Transformer using Shifted Windows,referensi,2021,10.1109/iccv48922.2021.00986,3,7,1,2,0.0
+W561088580,Crop classification of upland fields using Random forest of time-series Landsat 7 ETM+ data,referensi,2015,10.1016/j.compag.2015.05.001,3,5,1,2,0.0
+W3141132941,"Modeling fragmentation probability of land-use and land-cover using the bagging, random forest and random subspace in the Teesta River Basin, Bangladesh",referensi,2021,10.1016/j.ecolind.2021.107612,3,4,1,2,0.0
+W2986816104,Satellite Image Time Series Classification With Pixel-Set Encoders and Temporal Self-Attention,referensi,2020,10.1109/cvpr42600.2020.01234,3,3,1,2,0.0

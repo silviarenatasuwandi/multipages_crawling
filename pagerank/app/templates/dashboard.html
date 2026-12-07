@@ -1,0 +1,241 @@
+{% extends "base.html" %}
+
+{% block title %}Dashboard Utama{% endblock %}
+{% block page_title %}Dashboard Utama{% endblock %}
+
+{% block content %}
+<!-- Welcome Banner Header (NexusRank Modern Futuristic Style) -->
+<div class="mb-6 bg-gradient-to-r from-slate-950 via-slate-900 to-indigo-950 rounded-2xl p-6 md:p-8 border border-slate-800 shadow-xl relative overflow-hidden">
+    <!-- Ambient Glow / Pattern -->
+    <div class="absolute -right-16 -top-16 w-64 h-64 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute right-1/3 -bottom-16 w-48 h-48 bg-cyan-500/10 rounded-full blur-2xl pointer-events-none"></div>
+
+    <div class="flex flex-col lg:flex-row justify-between lg:items-center gap-6 relative z-10">
+        <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 text-xs font-bold mb-3 shadow-xs">
+                <i class="bi bi-cpu-fill text-indigo-400"></i>
+                <span>NexusRank Analytics Engine</span>
+            </div>
+            <h2 class="text-xl md:text-3xl font-black text-white tracking-tight mb-2">
+                Sistem Web Crawling &amp; Perankingan PageRank
+            </h2>
+            <p class="text-slate-300 text-xs md:text-sm max-w-2xl mb-0 leading-relaxed font-normal">
+                Penelusuran hyperlink menggunakan algoritma Breadth-First Search (BFS) mulai dari target <code class="text-indigo-300 bg-indigo-900/60 border border-indigo-700/50 px-2 py-0.5 rounded text-xs font-mono">https://trunojoyo.ac.id/</code> dan komputasi skor otoritas halaman dengan algoritma PageRank.
+            </p>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+            <a href="{{ url_for('crawling.index') }}" class="btn-primary-custom px-4 py-2.5 rounded-xl shadow-md flex items-center gap-2 text-xs md:text-sm">
+                <i class="bi bi-play-circle-fill"></i>
+                <span>Mulai Crawling</span>
+            </a>
+            <a href="{{ url_for('pages.index') }}" class="px-4 py-2.5 rounded-xl bg-slate-800/80 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold text-xs md:text-sm transition flex items-center gap-2 shadow-xs">
+                <i class="bi bi-window-stack"></i>
+                <span>Lihat Data</span>
+            </a>
+        </div>
+    </div>
+</div>
+
+<!-- 6 Kartu Statistik Utama (NexusRank Modern Grid) -->
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-6">
+    <!-- 1. Total Sesi Crawling -->
+    <div class="stat-card stat-navy">
+        <div class="stat-label">Total Sesi</div>
+        <div class="stat-value">{{ stats.total_sessions }}</div>
+        <p class="stat-desc">Sesi eksekusi</p>
+        <i class="bi bi-clock-history stat-icon text-slate-900"></i>
+    </div>
+
+    <!-- 2. Total Halaman Ditemukan -->
+    <div class="stat-card stat-accent">
+        <div class="stat-label">Ditemukan</div>
+        <div class="stat-value text-cyan-600">{{ stats.total_discovered }}</div>
+        <p class="stat-desc">URL antrean BFS</p>
+        <i class="bi bi-compass stat-icon text-cyan-600"></i>
+    </div>
+
+    <!-- 3. Total Halaman Berhasil -->
+    <div class="stat-card stat-success">
+        <div class="stat-label">Berhasil Di-crawl</div>
+        <div class="stat-value text-emerald-600">{{ stats.total_crawled }}</div>
+        <p class="stat-desc">Halaman HTML</p>
+        <i class="bi bi-check2-circle stat-icon text-emerald-600"></i>
+    </div>
+
+    <!-- 4. Total Halaman Gagal -->
+    <div class="stat-card stat-danger">
+        <div class="stat-label">Halaman Gagal</div>
+        <div class="stat-value text-rose-600">{{ stats.total_failed }}</div>
+        <p class="stat-desc">Error / Non-HTML</p>
+        <i class="bi bi-x-octagon stat-icon text-rose-600"></i>
+    </div>
+
+    <!-- 5. Total Hyperlink -->
+    <div class="stat-card stat-primary">
+        <div class="stat-label">Hyperlinks</div>
+        <div class="stat-value text-indigo-600">{{ stats.total_links }}</div>
+        <p class="stat-desc">Edge relasi graf</p>
+        <i class="bi bi-diagram-3-fill stat-icon text-indigo-600"></i>
+    </div>
+
+    <!-- 6. Total Terhitung PageRank -->
+    <div class="stat-card stat-warning">
+        <div class="stat-label">Terhitung PR</div>
+        <div class="stat-value text-amber-600">{{ stats.total_pagerank }}</div>
+        <p class="stat-desc">Halaman diranking</p>
+        <i class="bi bi-trophy-fill stat-icon text-amber-600"></i>
+    </div>
+</div>
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+    <!-- Kolom Kiri: Informasi Sesi Crawling Terakhir -->
+    <div class="card-custom mb-0 flex flex-col">
+        <div class="card-custom-header">
+            <h3 class="card-custom-title">
+                <i class="bi bi-clock-history text-indigo-600"></i>
+                <span>Informasi Sesi Terakhir</span>
+            </h3>
+            {% if latest_session %}
+                <span class="badge badge-status badge-status-{{ latest_session.status }}">
+                    {{ latest_session.status | upper }}
+                </span>
+            {% endif %}
+        </div>
+        <div class="card-custom-body flex-1">
+            {% if latest_session %}
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs text-left border-collapse">
+                        <tbody class="divide-y divide-slate-100">
+                            <tr>
+                                <td class="py-2.5 text-slate-500 font-semibold w-1/3">ID Sesi</td>
+                                <td class="py-2.5"><code class="px-2 py-0.5 rounded bg-slate-100 text-slate-800 font-mono text-xs font-bold">#{{ latest_session.id }}</code></td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 text-slate-500 font-semibold">URL Awal Target</td>
+                                <td class="py-2.5">
+                                    <a href="{{ latest_session.start_url }}" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:text-indigo-800 hover:underline truncate inline-block max-w-[280px]" title="{{ latest_session.start_url }}">
+                                        {{ latest_session.start_url }}
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 text-slate-500 font-semibold">Maksimal Halaman</td>
+                                <td class="py-2.5"><span class="badge bg-slate-100 text-slate-700 border border-slate-200">{{ latest_session.max_pages }} halaman</span></td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 text-slate-500 font-semibold">Halaman Berhasil</td>
+                                <td class="py-2.5"><span class="badge bg-emerald-50 text-emerald-700 border border-emerald-200">{{ latest_session.total_crawled }} halaman</span></td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 text-slate-500 font-semibold">Halaman Gagal</td>
+                                <td class="py-2.5"><span class="badge bg-rose-50 text-rose-700 border border-rose-200">{{ latest_session.total_failed }} halaman</span></td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 text-slate-500 font-semibold">Waktu Mulai</td>
+                                <td class="py-2.5 text-slate-600 font-mono text-xs">{{ latest_session.started_at or '-' }}</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 text-slate-500 font-semibold">Waktu Selesai</td>
+                                <td class="py-2.5 text-slate-600 font-mono text-xs">{{ latest_session.finished_at or '-' }}</td>
+                            </tr>
+                            <tr>
+                                <td class="py-2.5 text-slate-500 font-semibold">Durasi Eksekusi</td>
+                                <td class="py-2.5 text-indigo-600 font-mono text-xs font-bold">
+                                    <i class="bi bi-stopwatch text-indigo-500"></i> {{ latest_session.duration_display }}
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            {% else %}
+                <!-- Empty State Sesi -->
+                <div class="empty-state">
+                    <i class="bi bi-inbox empty-state-icon"></i>
+                    <h4 class="empty-state-title">Belum Ada Sesi Crawling</h4>
+                    <p class="empty-state-desc">
+                        Database belum mencatat riwayat crawling. Anda dapat memulai konfigurasi sesi penelusuran melalui menu Web Crawling.
+                    </p>
+                    <a href="{{ url_for('crawling.index') }}" class="btn-primary-custom inline-flex items-center gap-2">
+                        <i class="bi bi-plus-circle"></i>Buat Sesi Pertama
+                    </a>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- Kolom Kanan: Ringkasan Top 5 PageRank -->
+    <div class="card-custom mb-0 flex flex-col">
+        <div class="card-custom-header">
+            <h3 class="card-custom-title">
+                <i class="bi bi-trophy-fill text-amber-500"></i>
+                <span>Ringkasan Top 5 PageRank</span>
+            </h3>
+            <a href="{{ url_for('pagerank.top10') }}" class="text-xs font-semibold text-indigo-600 hover:text-indigo-800 flex items-center gap-1">
+                <span>Lihat Top 10</span>
+                <i class="bi bi-arrow-right"></i>
+            </a>
+        </div>
+        <div class="card-custom-body p-0 flex-1">
+            {% if top5_results %}
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs text-left border-collapse">
+                        <thead class="bg-slate-50 text-slate-600 font-bold border-b border-slate-200">
+                            <tr>
+                                <th class="py-2.5 px-4 w-16 text-center">Rank</th>
+                                <th class="py-2.5 px-4">URL Halaman</th>
+                                <th class="py-2.5 px-4 text-right w-32">PageRank Score</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100">
+                            {% for item in top5_results %}
+                                <tr class="hover:bg-slate-50/80 transition">
+                                    <td class="py-3 px-4 text-center">
+                                        {% if loop.index == 1 %}
+                                            <span class="inline-flex items-center justify-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-black bg-amber-100 text-amber-800 border border-amber-300 shadow-xs">
+                                                <i class="bi bi-trophy-fill text-[10px]"></i>#1
+                                            </span>
+                                        {% elif loop.index == 2 %}
+                                            <span class="inline-flex items-center justify-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-slate-200 text-slate-700 border border-slate-300">
+                                                <i class="bi bi-award-fill text-[10px]"></i>#2
+                                            </span>
+                                        {% elif loop.index == 3 %}
+                                            <span class="inline-flex items-center justify-center gap-1 px-2 py-0.5 rounded-full text-[11px] font-bold bg-orange-100 text-orange-800 border border-orange-200">
+                                                <i class="bi bi-award text-[10px]"></i>#3
+                                            </span>
+                                        {% else %}
+                                            <span class="text-slate-500 font-mono font-semibold">#{{ loop.index }}</span>
+                                        {% endif %}
+                                    </td>
+                                    <td class="py-3 px-4 max-w-xs">
+                                        <div class="font-bold text-slate-800 truncate" title="{{ item.page.title if item.page and item.page.title else 'Tanpa Judul' }}">
+                                            {{ item.page.title if item.page and item.page.title else 'Tanpa Judul' }}
+                                        </div>
+                                        <a href="{{ item.page.url if item.page else '#' }}" target="_blank" rel="noopener noreferrer" class="text-indigo-600 hover:underline truncate block text-[11px]" title="{{ item.page.url if item.page else '' }}">
+                                            {{ item.page.url if item.page else '-' }}
+                                        </a>
+                                    </td>
+                                    <td class="py-3 px-4 text-right font-mono font-black text-indigo-600">
+                                        {{ "%.6f"|format(item.pagerank_score) }}
+                                    </td>
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            {% else %}
+                <!-- Empty State Top 5 -->
+                <div class="empty-state">
+                    <i class="bi bi-trophy empty-state-icon"></i>
+                    <h4 class="empty-state-title">Data PageRank Belum Dihitung</h4>
+                    <p class="empty-state-desc">
+                        Lakukan proses crawling terlebih dahulu, kemudian jalankan komputasi PageRank untuk melihat urutan otoritas halaman.
+                    </p>
+                    <a href="{{ url_for('crawling.index') }}" class="btn-primary-custom inline-flex items-center gap-2">
+                        <i class="bi bi-play-circle"></i>Mulai Crawling
+                    </a>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

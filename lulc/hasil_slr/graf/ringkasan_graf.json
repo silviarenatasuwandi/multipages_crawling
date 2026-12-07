@@ -1,0 +1,36 @@
+{
+  "total_pasangan_sitasi": 20933,
+  "total_paper": 413,
+  "total_referensi_unik": 13986,
+  "ambang_default": {
+    "min_sitasi_ref_k": 3,
+    "min_kositasi_w": 2,
+    "min_kopling_w": 2
+  },
+  "graf": {
+    "sitasi": {
+      "nama": "Sitasi Langsung",
+      "nodes": 1446,
+      "edges": 6656,
+      "density": 0.003185,
+      "num_clusters": 15,
+      "modularity": 0.3446
+    },
+    "kositasi": {
+      "nama": "Ko-sitasi",
+      "nodes": 1006,
+      "edges": 11720,
+      "density": 0.023184,
+      "num_clusters": 9,
+      "modularity": 0.2679
+    },
+    "kopling": {
+      "nama": "Kopling Bibliografis",
+      "nodes": 392,
+      "edges": 13587,
+      "density": 0.177293,
+      "num_clusters": 6,
+      "modularity": 0.1638
+    }
+  }
+}

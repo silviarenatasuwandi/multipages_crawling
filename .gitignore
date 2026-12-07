@@ -1,0 +1,93 @@
+# ============================================================
+# Secrets / environment
+# ============================================================
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# ============================================================
+# Python
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+sdist/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# ============================================================
+# Flask / database lokal
+# ============================================================
+instance/
+*.sqlite
+*.sqlite3
+
+# ============================================================
+# Logs
+# ============================================================
+*.log
+logs/*
+!logs/.gitkeep
+!pagerank/logs/.gitkeep
+
+# ============================================================
+# LULC: artefak besar / cache (data graf tetap disertakan)
+# ============================================================
+lulc/pdf_artikel/
+lulc/hasil_slr/cache/
+lulc/1_skrip_python_pencarian/hasil_slr/cache/
+lulc/1_skrip_python_pencarian/__pycache__/
+lulc/__pycache__/
+
+# ============================================================
+# Node (jika ada tooling front-end)
+# ============================================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ============================================================
+# IDE / OS
+# ============================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ============================================================
+# Docker
+# ============================================================
+*.pid

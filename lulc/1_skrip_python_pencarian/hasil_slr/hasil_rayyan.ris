@@ -1,0 +1,420 @@
+TY  - CONF
+TI  - Land use land cover (LULC) classification using fusion of multi-sensor optical and microwave data from sentinel mission
+AU  - Kumar V.
+PY  - 2017
+T2  - 38th Asian Conference on Remote Sensing Space Applications Touching Human Lives Acrs 2017
+DB  - Scopus
+AN  - 2-s2.0-85047434999
+ER  - 
+
+TY  - CONF
+TI  - Post-hurricane damage assessment on greenhouse fields with use of SAR data
+AU  - Demir N.
+PY  - 2018
+T2  - International Archives of the Photogrammetry Remote Sensing and Spatial Information Sciences ISPRS Archives
+AB  - Hurricanes occur without any control of human-being, and it causes large scale loss of life and properties. They happen in the very short timeline and cannot be stopped by the people after it starts to occur. Therefore, the damage has to be assessed just after the disaster for an effective management. Radar images have advantages since the radar sensor can operate in all weather conditions, not be affected by the clouds, therefore use of SAR imagery is useful to identify the damage and loss of properties. In our study, Antalya-Kumluca region has been selected, because a hurricane has occurred on 13th November 2017 and caused large damages especially in agricultural fields where there are lots of greenhouses. Two Sentinel 1A (S1A) images have been used, one from the pre-disaster period and the other is from the post-disaster period. Backscatter values are analyzed in both images. It is expected that the difference between dB values are expected to be larger than the dB value of the pre-disaster period, in case a large-scale damage happened. The fields which were affected by the disaster were found and compared with the Sentinel 2A (S2A) multispectral images to validate the occurred loss. The results show a high match between the detected damages in SAR image and the identical effected fields on multispectral image from the post-disaster period.
+DO  - 10.5194/isprs-archives-xlii-3-w4-191-2018
+SN  - 16821750
+DB  - Scopus
+AN  - 2-s2.0-85044521970
+ER  - 
+
+TY  - JOUR
+TI  - Intra-annual reflectance composites from Sentinel-2 and Landsat for national-scale crop and land cover mapping
+AU  - Griffiths, P
+AU  - Nendel, C
+AU  - Hostert, P
+PY  - 2019
+T2  - Remote Sensing of Environment
+AB  - Many applications that target dynamic land surface processes require a temporal observation frequency that is not easily satisfied using data from a single optical sensor. Sentinel-2 and Landsat provide observations of similar nature and offer the opportunity to combine both data sources to increase time-series temporal frequency at high spatial resolution. Multi-sensor image compositing is one way for performing pixel-level data integration and has many advantages for processing frameworks, especially if analyses over larger areas are targeted. Our compositing approach is optimized for narrow temporal-intervals and allows the derivation of time-series of consistent reflectance composites that capture field level phenologies. We processed more than a year's worth of imagery acquired by Sentinel-2A MSI and Landsat-8 OLI as available from the NASA Harmonized Landsat-Sentinel dataset. We used all data acquired over Germany and integrated observations into composites for three defined temporal intervals (10-day, monthly and seasonal). Our processing approach includes generation of proxy values for OLI in the MSI red edge bands and temporal gap filling on the 10-day time-series. We then derive a national scale crop type and land cover map and compare our results to spatially explicit agricultural reference data available for three federal states and to the results of a recent agricultural census for the entire country. The resulting map successfully captures the crop type distribution across Germany at 30 m resolution and achieves 81% overall accuracy for 12 classes in three states for which reference data was available. The mapping performance for most classes was highest for the 10-day composites and many classes are discriminated with class specific accuracies >80%. For several crops, such as cereals, maize and rapeseed our mapped acreages compare very well with the official census data with average differences between mapped and census area of 11%, 2% and 3%, respectively. Other classes (grapevine and forest classes) perform slightly less well, likely, because the available reference data does not fully capture the variability of these classes across Germany. The inclusion of the red edge bands slightly improved overall accuracies in all cases and improved class specific accuracies for most crop classes. Similarly, our gap filling procedure led to improved mapping accuracies when compared to nongap-filled 10-day features. Overall, our results demonstrate the valuable potential of approaches that utilize data from Sentinel-2 and Landsat which allows for detailed assessments of agricultural and other land-uses over large areas.
+KW  - Crop mapping
+KW  - Compositing
+KW  - Time series
+KW  - Red edge
+KW  - Land-use
+KW  - Land cover
+KW  - Agriculture
+KW  - Phenology, large-area mapping
+DO  - 10.1016/j.rse.2018.10.031
+SN  - 00344257
+DB  - Scopus; WoS
+AN  - 2-s2.0-85056189333
+ER  - 
+
+TY  - CONF
+TI  - An adaptable approach for pixel-based compositing and crop type/tree species mapping
+AU  - Preidl S.
+PY  - 2019
+T2  - International Geoscience and Remote Sensing Symposium IGARSS
+AB  - We present a novel approach for detailed crop type and tree species classification exploiting high spatio-temporal resolution Sentinel-2A data. Here, we address the challenge of frequent cloud coverage in satellite observations by defining, purely data driven, adaptable time periods to create image composites from training pixels. A set of composites from all established time periods within the classification year serve as multi-temporal input data for an adaptable classification approach that uses multiple random forest models for a Germany-wide pixel-based land-use classification. For crop types, we achieved an overall classification accuracy of 88.5 %. The same method will be applied for nationwide tree species mapping. A pre-study on tree species identification showed an an overall accuracy of 74.7 %. The map was used to define tree species composition to better determing conservation status of forests.
+DO  - 10.1109/igarss.2019.8900205
+SN  - 21536996
+DB  - Scopus
+AN  - 2-s2.0-85113841001
+ER  - 
+
+TY  - JOUR
+TI  - Introducing APiC for regionalised land cover mapping on the national scale using Sentinel-2A imagery
+AU  - Preidl, S
+AU  - Lange, M
+AU  - Doktor, D
+PY  - 2020
+T2  - Remote Sensing of Environment
+AB  - Abstract Overcoming the obstacle of frequent cloud coverage in optical remote sensing data is essential for monitoring dynamic land surface processes from space. APiC, a novel adaptable pixel-based compositing and classification approach, is especially designed to use high resolution spatio-temporal space-borne data. Here, pixel-based compositing is used separately for training data and prediction data. First, cloud-free pixels covered by reference data are used within adapted composite periods to compile a training dataset. The compiled training dataset contains samples of spectral reflectances for respective land cover classes at each composite period. For land cover prediction, pixel-based compositing is then applied region-wide. Multiple prediction models are used based on temporal subsets of the compiled training dataset to dynamically account for cloud coverage at pixel level. Thus we present a data-driven classification approach which is applicable in regions with different weather conditions, species composition and phenology. The capability of our method is demonstrated by mapping 19 land cover classes across Germany for the year 2016 based on Sentinel-2A data. Since climatic conditions and thus plant phenology change on a large scale, the classification was carried out separately in six landscape regions of different biogeographical characteristics. The study drew on extensive ground validation data provided by the federal states of Germany. For each landscape region, composite periods of different lengths have been established, which differ regionally in their temporal arrangement as well as in their total number, emphasising the advantage of a flexible regionalised classification procedure. Using a random forest classifier and evaluating outcomes with independent reference data, an overall accuracy of 88% was achieved, with particularly high classification accuracy of around 90% for the major land cover types. We found that class imbalances have significant influence on classification accuracy. Based on multiple temporal subsets of the compiled training dataset, over 10,000 random forest models were calculated and their performance varied considerably across and within landscape regions. The calculated importance of composite periods show that a high temporal resolution of the compiled training dataset is necessary to better capture the different phenology of land cover types. In this study we demonstrate that APiC, due to its data-driven nature, is a very flexible compositing and classification approach making efficient use of dense satellite time series in areas with frequent cloud coverage. Hence, regionalisation can be given greater focus in future broad-scale classifications in order to facilitate better integration of small-scale biophysical conditions and achieve even better results in detailed land cover mapping.
+KW  - Land cover classification
+KW  - Compositing
+KW  - Crop mapping
+KW  - Phenology
+KW  - Sentinel-2
+KW  - Random forest
+DO  - 10.1016/j.rse.2020.111673
+SN  - 00344257
+DB  - Scopus; WoS
+AN  - 2-s2.0-85080983581
+ER  - 
+
+TY  - JOUR
+TI  - Mapping rice crop using sentinels (1 SAR and 2 MSI) images in tropical area: A case study in Fogera wereda, Ethiopia
+AU  - Talema, T
+AU  - Hailu, BT
+PY  - 2020
+T2  - Remote Sensing Applications Society and Environment
+AB  - Abstract Though optical remote sensing has various importance for land-cover mapping and monitoring, it is very difficult to assess and monitor rice agriculture over large areas due to its cloud cover and the nature of rice agriculture. Therefore, we integrate Sentinel-1A Synthetic Aperture Radar (SAR) with Sentinel-2 multispectral sensor (MSI) images to map rice field extent in a tropical area between 1774 and 2494 m above sea level (Fogera wereda, Ethiopia). First, we extract the temporal backscatter (TB) value of rice fields and background land-cover types at the Vertical transmitted and Vertically received (VV) and Vertically transmitted and Horizontal received (VH) polarizations. Second, Classification And Regression Trees (CART) model was applied to identify the optimal node and map the rice field and other Land Use Land Covers. Third, the map from Sentinel-1A image was integrated with Sentinel-2A image products (Normalized Difference Vegetation Index (NDVI) and the Modified Normalized Difference Water Index (MNDWI)) to improve the classification accuracy. The result shows that the TB value of rice increased sharply at the early planting stage and decreased during the high flooding stages. The increase in rice backscatter is more sustained at the Sentinel-1A VH polarization, and two-class separability measure further shows that VH is better than VV in discriminating rice fields. The CART model result shows August 01, 2017 is the best imaging date to map rice fields that account 19,892.5 ha of the study area with F1-macro accuracy 0.71. The integration of NDVI and MNDWI from Sentinel-2A image with TB increased the accuracy by 0.08. The refined land use land-cover map shows 19,157.8 ha of rice field.
+KW  - Sentinel-1A
+KW  - Sentinel-2A
+KW  - Fogera wereda
+KW  - CART
+KW  - Rice mapping
+KW  - Ethiopia
+DO  - 10.1016/j.rsase.2020.100290
+SN  - 2352-9385
+DB  - Scopus; WoS
+AN  - 2-s2.0-85078846965
+ER  - 
+
+TY  - JOUR
+TI  - Supervised classification for greenhouse detection by using sharpened SWIR bands of Sentinel-2A satellite imagery
+AU  - Lim H.
+PY  - 2020
+T2  - Journal of the Korean Society of Surveying Geodesy Photogrammetry and Cartography
+AB  - Sentinel-2A satellite imagery provides VNIR (Visible Near InfraRed) and SWIR (ShortWave InfraRed) wavelength bands, and it is known to be effective for land cover classification, cloud detection, and environmental monitoring. Greenhouse is one of the middle classification classes for land cover map provided by the Ministry of Environment of the Republic of Korea. Since greenhouse is a class that has a lot of changes due to natural disasters such as storm and flood damage, there is a limit to updating the greenhouse at a rapid cycle in the land cover map. In the present study, we utilized Sentinel-2A satellite images that provide both VNIR and SWIR bands for the detection of greenhouse. To utilize Sentinel-2A satellite images for the detection of greenhouse, we produced high-resolution SWIR bands applying to the fusion technique performed in two stages and carried out the detection of greenhouse using SVM (Support Vector Machine) supervised classification technique. In order to analyze the applicability of SWIR bands to greenhouse detection, comparative evaluation was performed using the detection results applying only VNIR bands. As a results of quantitative and qualitative evaluation, the result of detection by additionally applying SWIR bands was found to be superior to the result of applying only VNIR bands.
+DO  - 10.7848/ksgpc.2020.38.5.435
+SN  - 15984850
+DB  - Scopus
+AN  - 2-s2.0-85096932560
+ER  - 
+
+TY  - JOUR
+TI  - Augmenting Landsat time series with Harmonized Landsat Sentinel-2 data products: Assessment of spectral correspondence
+AU  - Wulder, MA
+AU  - Hermosilla, T
+AU  - White, JC
+AU  - Hobart, G
+AU  - Masek, JG
+PY  - 2021
+T2  - Science of Remote Sensing
+AB  - An increase in the temporal revisit of satellite data is often sought to increase the likelihood of obtaining cloud- and shadow-free observations as well as to improve mapping of rapidly- or seasonally-changing features. Currently, as a tandem, Landsat-7 Enhanced Thematic Mapper Plus (ETM+) and −8 Operational Land Imager (OLI) provide an acquisition opportunity on an 8-day revisit interval. Sentinel-2A and -2B MultiSpectral Instrument (MSI), with a wider swath, have a 5-day revisit interval at the equator. Due to robust pre- and post-launch cross-calibration, it has been possible for NASA to produce the Harmonized Landsat Sentinel-2 (HLS) data product from Landsat-8 OLI and Sentinel-2 MSI: L30 and S30, respectively. Knowledge of the agreement of HLS outputs (especially S30) with historic Landsat surface reflectance products will inform the ability to integrate historic time-series information with new and more frequent measures as delivered by HLS. In this research, we control for acquisition date and data source to cross-compare the HLS data (L30, S30) with established Landsat-8 OLI surface-reflectance measures as delivered by the USGS (hereafter BAP, Best Available Pixel). S30 and L30 were found to have high agreement (R = 0.87–0.96) for spectral channels and an r = 0.99 for Normalized Burn Ratio (NBR) with low relative root-mean-square difference values (1.7%–3.3%). Agreement between L30 and BAP was lower, with R values ranging from 0.85 to 0.92 for spectral channels and R = 0.94 for NBR. S30 and BAP had the lowest agreement, with R values ranging from 0.71 to 0.85 for spectral channels and r = 0.90 for NBR. Comparisons indicated a stronger agreement at latitudes above 55° N. Some dependency between spectral agreement and land cover was found, with stronger correspondence for non-vegetated cover types. The level of agreement between S30 and BAP reported herein would enable integration of HLS outputs with historic Landsat data. The resulting increased temporal frequency of data allows for improvements to current cloud screening practices and increases data density and the likelihood of temporal proximity to target date for pixel compositing approaches. Furthermore, additional within-year observations will enable change products with a higher temporal fidelity and allow for the incorporation of phenological trends into land cover classification algorithms.
+KW  - Virtual constellation
+KW  - Analysis ready data
+KW  - Land cover
+KW  - Monitoring
+KW  - ARD
+KW  - HLS
+DO  - 10.1016/j.srs.2021.100031
+SN  - 2666-0172
+DB  - Scopus; WoS
+AN  - 2-s2.0-85123180741
+ER  - 
+
+TY  - JOUR
+TI  - Pre- and within-season crop type classification trained with archival land cover information
+AU  - Johnson, DM
+AU  - Mueller, R
+PY  - 2021
+T2  - Remote Sensing of Environment
+KW  - Crop
+KW  - Land cover
+KW  - Classification
+KW  - Predictive
+KW  - Real-time
+KW  - Landsat
+KW  - Sentinel-2
+KW  - Random forest
+KW  - Without training data
+KW  - Cloud-based
+DO  - 10.1016/j.rse.2021.112576
+SN  - 00344257
+DB  - Scopus; WoS
+AN  - 2-s2.0-85109029725
+ER  - 
+
+TY  - JOUR
+TI  - A joint learning Im-BiLSTM model for incomplete time-series Sentinel-2A data imputation and crop classification
+AU  - Chen, BL
+AU  - Zheng, HW
+AU  - Wang, LL
+AU  - Hellwich, O
+AU  - Chen, CB
+AU  - Yang, L
+AU  - Liu, T
+AU  - Luo, GP
+AU  - Bao, AM
+AU  - Chen, X
+PY  - 2022
+T2  - International Journal of Applied Earth Observation and Geoinformation
+AB  - Multi-temporal deep learning approaches can make full use of crop growth patterns and phenological characteristics, resulting in excellent crop classification performance in large areas. However, obtaining complete time-series remote sensing images during the growing season is challenging due to cloud contamination. Hence, given time-series multispectral data, it is important to impute missing data and accurately classify crops. A novel Imputation-BiLSTM model (Im-BiLSTM) was developed based on Bidirectional Long Short-term Memory network (BiLSTM) to jointly perform missing data imputation and crop classification. The Im-BiLSTM model regards missing data as network variables, which are efficiently updated during backpropagation. Im-BiLSTM treats the interaction between imputation and classification tasks, reducing the error and uncertainty caused by the separation operation of imputation to classification. Furthermore, we improved the interpretability of the Im-BiLSTM model by evaluating the importance of input features and visualizing hidden state units. In Shawan County, Xinjiang, China, we acquired a total of 10 Sentinel-2A images from April to October 2016, of which 3 images lost partial data due to cloud cover. The Im-BiLSTM model was applied to incomplete time-series data containing 10 time-steps for pixel-level crop classification, and the BiLSTM model was constructed based on cloud-free images for comparison. The performance of the proposed model was tested in four different cases of images missing and missing rates. The results showed that the classification of the Im-BiLSTM model outperformed the BiLSTM model, the overall accuracy was improved by a maximum of 4.2%, and the F1-scores of spring corn and tomato was improved by a maximum of 16.1% and 21.4%, respectively. Therefore, the Im-BiLSTM model can effectively improve classification performance by jointly imputing missing data. The imputation results (the coefficient of determination values range 0.4 ∼ 0.9) indicated that the bands with the larger contribution to the classification had higher imputation accuracy. Feature importance evaluation showed that the Im-BiLSTM model captured the key phenological periods and features from time-series input. The visualization of hidden units demonstrated that the Im-BiLSTM model accumulated useful information over time, and the learned high-level features made the crops more separable than the original inputs.
+KW  - Crop classification
+KW  - Multi-temporal
+KW  - Data imputation
+KW  - Joint learning
+KW  - Bidirectional LSTM
+KW  - Interpretation
+DO  - 10.1016/j.jag.2022.102762
+SN  - 15698432
+DB  - Scopus; WoS
+AN  - 2-s2.0-85127335044
+ER  - 
+
+TY  - CONF
+TI  - Integration of Machine Learning in the Spatio-Temporal Analysis of Mangrove Forest
+AU  - Bonala P.
+PY  - 2022
+T2  - Communications in Computer and Information Science
+DO  - 10.1007/978-3-031-23724-9_35
+SN  - 18650929
+DB  - Scopus
+AN  - 2-s2.0-85149636162
+ER  - 
+
+TY  - JOUR
+TI  - Google’s Cloud Computing Platform-Based Performance Assessment of Machine Learning Algorithms for Precisely Maize Crop Mapping Using Integrated Satellite Data of Sentinel-2A/B and Planetscope
+AU  - Kumar, H
+AU  - Kumar, R
+AU  - Dutta, S
+AU  - Singh, M
+PY  - 2023
+T2  - Journal of the Indian Society of Remote Sensing
+KW  - Google Earth Engine
+KW  - Machine learning
+KW  - Maize crop mapping
+KW  - Indo-Gangetic Plain
+KW  - Sentinel-2
+KW  - PlanetScope
+DO  - 10.1007/s12524-023-01764-3
+SN  - 0255660X
+DB  - Scopus; WoS
+AN  - 2-s2.0-85179747734
+ER  - 
+
+TY  - JOUR
+TI  - Integration of machine learning and remote sensing for assessing the change detection of mangrove forests along the Mumbai coast
+AU  - Sawant, S
+AU  - Bonala, P
+AU  - Joshi, A
+AU  - Shindikar, M
+AU  - Patil, A
+AU  - Vyas, S
+AU  - Deobagkar, D
+PY  - 2024
+T2  - Journal of Earth System Science
+KW  - Mangrove forest
+KW  - Machine Learning Algorithms
+KW  - land use land cover
+KW  - assessment
+KW  - change detection
+KW  - Google Earth Engine
+DO  - 10.1007/s12040-024-02378-0
+SN  - 23474327
+DB  - Scopus; WoS
+AN  - 2-s2.0-85204308171
+ER  - 
+
+TY  - JOUR
+TI  - An Ensemble-Based Framework for Sophisticated Crop Classification Exploiting Google Earth Engine
+AU  - Lv, Y
+AU  - Feng, W
+AU  - Wang, S
+AU  - Wang, SY
+AU  - Guo, L
+AU  - Dauphin, G
+PY  - 2024
+T2  - Remote Sensing
+AB  - Corn and soybeans play pivotal roles in the agricultural landscape of the United States, and accurately delineating their cultivation areas is indispensable for ensuring food security and addressing hunger-related challenges. Traditional methods for crop mapping are both labor-intensive and time-consuming. Fortunately, the advent of high-resolution imagery, exemplified by Sentinel-2A (S2A), has opened avenues for precise identification of these crops at a field scale, with the added advantage of cloud computing. This paper presents an innovative algorithm designed for large-scale mapping of corn and soybean planting areas on the Google Cloud Engine, drawing inspiration from symmetrical theory. The proposed methodology encompasses several sequential steps. First, S2A data undergo processing incorporating phenological information and spectral characteristics. Subsequently, texture features derived from the grayscale matrix are synergistically integrated with spectral features in the first step. To enhance algorithmic efficiency, the third step involves a feature importance analysis, facilitating the retention of influential bands while eliminating redundant features. The ensuing phase employs three base classifiers for feature training, and the final result maps are generated through a collective voting mechanism based on the classification results from the three classifiers. Validation of the proposed algorithm was conducted in two distinct research areas: Ford in Illinois and White in Indiana, showcasing its commendable classification capabilities for these crops. The experiments underscore the potential of this method for large-scale mapping of crop areas through the integration of cloud computing and high-resolution imagery.
+KW  - remote sensing
+KW  - ensemble learning
+KW  - crop classification
+KW  - agriculture
+DO  - 10.3390/rs16050917
+SN  - 20724292
+DB  - Scopus; WoS
+AN  - 2-s2.0-85187466910
+ER  - 
+
+TY  - JOUR
+TI  - Comparative Analysis of Supervised and Phenology-Based Approaches for Crop Mapping: A Case Study in South Korea
+AU  - Rahimi, E
+AU  - Jung, CL
+PY  - 2024
+T2  - Korean Journal of Remote Sensing
+KW  - Crop classification
+KW  - Remote sensing
+KW  - Food security
+KW  - Normalized difference vegetation index
+KW  - MaxLike
+KW  - Kappa coefficient
+DO  - 10.7780/kjrs.2024.40.2.5
+SN  - 12256161
+DB  - Scopus; WoS
+AN  - 2-s2.0-85192996752
+ER  - 
+
+TY  - JOUR
+TI  - Assessing the impact of flood on crop production in the Nabogo River basin, Ghana
+AU  - Mulbah S.N.
+PY  - 2025
+T2  - Journal of Water and Land Development
+AB  - The study examines the impact of floods on crop production in the Nabogo River basin, identifying flood risk and area affected. The flood extent in the research region was determined using Sentinel 1 images, global surface water, and a digital elevation model between July and October 2023. Flood analysis was carried out using Sentinel-2A and MODIS images, with cloud processing avoided and cloud and shadow masking techniques utilised. High-resolution data were used to map land use land cover (LULC) for affected and non-affected crops in the Nabogo River basin. The analyses were processed using Google Earth Engine. Heavy rainfall in the region, particularly upstream of the Nabogo River in northern of Ghana and Burkina Faso, causes severe flood damage every year, affecting farmers’ crop production and social economics through surface runoff and riverine damage. The flood extent inundates a minimum of 50 ha in July, extending to 34,090 ha in August. The flood extent reached its peak of 60,900 ha in September during discharge of water at the Burkina Faso’s Bagri Dam spillway through the White Volta in Ghana. Between July and October 2023, 24,223 ha of farm land were flooded, affecting 5,928 ha of crops. The impacted cropland experienced a 28-day flood with an average height of 1–3 m. Nevertheless, many farmers are forced to produce along the riverbank anyway due to land ownership and soil fertility benefits. To prevent ongoing losses, early-maturing crops are recommended.
+DO  - 10.24425/jwld.2025.155306
+SN  - 14297426
+DB  - Scopus
+AN  - 2-s2.0-105013142074
+ER  - 
+
+TY  - JOUR
+TI  - Systematic vegetation index discovery for phenology-based crop mapping
+AU  - Rahimi, E
+AU  - Jung, C
+PY  - 2026
+T2  - Frontiers in Remote Sensing
+AB  - Introduction The Systematic Vegetation Index Discovery (SVID) framework generates and evaluates large numbers of vegetation indices (VIs) by combining spectral bands with basic arithmetic operations. We evaluated whether systematically discovered indices could improve agricultural land-cover classification compared with conventional indices such as NDVI while reducing the dimensionality of multitemporal spectral data. Methods We applied SVID to a 323.9 ha agricultural landscape in Andong, South Korea, containing rice paddies, pepper fields, and plastic-covered greenhouses, using 32 cloud‐free Sentinel‐2A images acquired during 2022. Of 1,328 candidate expressions, 1,144 produced numerically valid rasters. A separate Random Forest model was trained for each index using its 32‐date temporal profile and evaluated against 500 independent reference points withheld from training. Before ranking, 388 expressions were identified as algebraically identical to another expression, and a further 355 were strictly monotone transformations and therefore indistinguishable to a rank‐based classifier. Results The 1,144 indices consequently represented 401 distinct features. Several near‐infrared‐to‐visible ratio families outperformed NDVI. The best‐performing index, (NIR – Red)/(Green × Blue), achieved 97.0% overall accuracy and a Kappa coefficient of 0.873, compared with 94.4% and 0.734 for NDVI; this difference was significant by McNemar's test (p = 0.002). The improvement was concentrated in the greenhouse class, whose producer's accuracy increased from 58.6% to 84.5%. A model using all four raw bands across all dates (128 features) achieved 96.0% accuracy and was statistically indistinguishable from the best single index, demonstrating a four‐fold reduction in dimensionality without a detectable loss in accuracy. Rank positions were nevertheless unstable: ten of the 401 features were statistically tied with the best, and mathematically identical formulations differed by up to 3.4 percentage points because of finite‐precision effects. Discussion SVID can identify compact spectral representations that perform as well as or better than conventional indices and full multiband temporal models. However, the instability among top‐ranked indices suggests that results should be reported as index families with confidence intervals rather than as a single winner. Limitations include the use of one site, one year, and four spectral bands; broader testing across sites, years, and spectral configurations is needed.
+KW  - accuracy assessment
+KW  - feature redundancy
+KW  - greenhouse mapping
+KW  - random forest
+KW  - rice paddy
+KW  - sentinel-2
+KW  - vegetation index discovery
+DO  - 10.3389/frsen.2026.1911652
+SN  - 26736187
+DB  - Scopus; WoS
+AN  - 2-s2.0-105056077798
+ER  - 
+
+TY  - CONF
+TI  - A Temporal and Spatial Analysis of Seasonal Normalized Difference Vegetation Index of Varanasi District (India) Using Google Earth Engine
+AU  - Kumari A.
+PY  - 2026
+T2  - Lecture Notes in Networks and Systems
+DO  - 10.1007/978-981-96-5126-9_15
+SN  - 23673370
+DB  - Scopus
+AN  - 2-s2.0-105020786264
+ER  - 
+
+TY  - JOUR
+TI  - Mapping Winter Crops Using a Phenology Algorithm, Time-Series Sentinel-2 and Landsat-7/8 Images, and Google Earth Engine
+AU  - Pan, L
+AU  - Xia, HM
+AU  - Zhao, XY
+AU  - Guo, Y
+AU  - Qin, YC
+PY  - 2021
+T2  - REMOTE SENSING
+AB  - With the increasing population and continuation of climate change, an adequate food supply is vital to economic development and social stability. Winter crops are important crop types in China. Changes in winter crops planting areas not only have a direct impact on China’s production and economy, but also potentially affects China’s food security. Therefore, it is necessary to obtain information on the planting of winter crops. In this study, we use the time series data of individual pixels, calculate the temporal statistics of spectral bands and the vegetation indices of optical data based on the phenological characteristics of specific vegetation or crops and record them in the time series data, and apply decision trees and rule-based algorithms to generate annual maps of winter crops. First, we constructed a dataset combining all the available images from Landsat 7/8 and Sentinel-2A/B. Second, we generated an annual map of land cover types to obtain the cropland mask in 2019. Third, we generated a time series of a single cropland pixel, and calculated the phenological indicators for classification by extracting the differences in phenological characteristics of different crops: these phenological indicators include SOS (start of season), SDP (start date of peak), EOS (end of season), GUS (green-up speed) and GSL (growing-season length). Finally, we identified winter crops in 2019 based on their phenological characteristics. The main advantages of the phenology-based algorithm proposed in this study include: (1) Combining multiple sensor data to construct a high spatiotemporal resolution image collection. (2) By analyzing the whole growth season of winter crops, the planting area of winter crops can be extracted more accurately, and (3) the phenological indicators of different periods are extracted, which is conducive to monitoring winter crop planting information and seasonal dynamics. The results show that the algorithm constructed in this study can accurately extract the planting area of winter crops, with user, producer, overall accuracies and Kappa coefficients of 96.61%, 94.13%, 94.56% and 0.89, respectively, indicating that the phenology-based algorithm is reliable for large area crop classification. This research will provide a point of reference for crop area extraction and monitoring.
+KW  - mapping
+KW  - phenology
+KW  - winter crops
+KW  - vegetation indices
+KW  - remote sensing
+DO  - 10.3390/rs13132510
+SN  - 2072-4292
+DB  - WoS
+AN  - WOS:000671121600001
+ER  - 
+
+TY  - JOUR
+TI  - Mapping temperate forest tree species using dense Sentinel-2 time series
+AU  - Hemmerling, J
+AU  - Pflugmacher, D
+AU  - Hostert, P
+PY  - 2021
+T2  - REMOTE SENSING OF ENVIRONMENT
+AB  - Abstract Precise information on tree species composition is critical for forest management and conservation, but mapping tree species with satellite data over large areas is still a challenge. Since 2017, Sentinel-2A/B provide multi-spectral time series with global coverage at an unprecedented spatial and temporal resolution. This is a new opportunity for mapping tree species over large areas that has not yet been fully explored. Because of the high spatial and temporal resolution, Sentinel-2 time series improve the characterization of vegetation phenology and canopy structure, parameters that are intrinsically linked to tree species. The objective of this study was to test the utility of a Sentinel-2 time-series based approach for mapping tree species in a temperate forest region in Central Europe. Using stand-wise forest inventory data for single species stands we assess how well main and minor tree species can be mapped, and if the addition of environmental variables and spatial texture metrics improves the classification accuracy. Our time series approach utilizes all available Sentinel-2 observations and an ensemble of radial basis convolution filters to build cloud-free 5-day time series for each spectral band. The time series are then used as input features to classify seventeen tree species. Our results show the potential of Sentinel-2 time-series based classification, but they also show the challenges associated with mapping a diverse portfolio of tree species. Accuracy of the nine main species, with an area proportion greater than 0.5%, ranged between 98.9% and 66.8%, which is promising for a large area. Adding detailed environmental data and texture metrics to the spectral model only marginally increased the accuracy of a few minor tree species. Overall, the eight minor tree species with area proportions less than 0.5% were most strongly affected by classification errors. Although the absolute mapped area of minor species correlated well with the estimated reference area, the small class areas of minor species lead to high classification errors in relative terms. Mapping minor tree species is challenging for statistical reasons (i.e., class imbalance, small sample size and class variance). Using all available Sentinel-2 data allows building dense time series at high spatial resolution that are mandatory for improved tree species mapping. We were able to show that the spectral time series is the prime explanatory information, even when complementing our analyses with texture information and various environmental data. The results suggest that with the applied data harmonization approach precise regional tree species mapping is feasible.
+KW  - Sentinel-2
+KW  - Time series
+KW  - Image texture
+KW  - Interpolation
+KW  - Temperate forests
+DO  - 10.1016/j.rse.2021.112743
+SN  - 0034-4257
+DB  - WoS
+AN  - WOS:000708566200001
+ER  - 
+
+TY  - JOUR
+TI  - Pan-tropical Sentinel-2 cloud-free annual composite datasets
+AU  - Simonetti, D
+AU  - Pimple, U
+AU  - Langner, A
+AU  - Marelli, A
+PY  - 2021
+T2  - DATA IN BRIEF
+AB  - Sentinel-2 MSI is one of the core missions of the Copernicus Earth Observation programme of the European Union. This mission shows great potential to map the regional high-resolution spatio-temporal dynamics of land use and land cover. In tropical regions, despite the high revisiting time of 5 days including both Sentinel-2A and 2B satellites, the frequent presence of clouds, cloud-shadows, haze and other atmospheric contaminants are precluding the visibility of the Earth surface up to several months. In this paper we present four annual pan-tropical cloud-free composites computed and exported from Google Earth Engine (GEE) by making use of available Sentinel-2 L1C collection for the period spanning from 2015 to 2020. We furthermore propose empirical approaches to reduce the BRDF effect over tropical forest areas by showing pros and cons of image-based versus swath-based methodologies. Additionally, we provide a dedicated web-platform offering a fast and intuitive way to browse and explore the proposed annual composites as well as layers of potential annual changes as a ready-to-use means to visually identify and verify degradation and deforestation activities as well as other land cover changes.
+KW  - Copernicus Sentinel-2
+KW  - cloud free composite
+KW  - cloud mask
+KW  - pixel-based classification
+KW  - BRDF correction
+KW  - annual change
+DO  - 10.1016/j.dib.2021.107488
+SN  - 2352-3409
+DB  - WoS
+AN  - WOS:000712525400010
+ER  - 
+
+TY  - JOUR
+TI  - Joint Supervised Classification and Reconstruction of Irregularly Sampled Satellite Image Times Series
+AU  - Constantin, A
+AU  - Fauvel, M
+AU  - Girard, S
+PY  - 2022
+T2  - IEEE TRANSACTIONS ON GEOSCIENCE AND REMOTE SENSING
+AB  - Recent satellite missions have led to a huge amount of Earth observation data, most of them being freely available. In such a context, satellite image time series have been used to study land use and land cover information. However, optical time series, such as Sentinel-2 or Landsat ones, are provided with an irregular time sampling for different spatial locations, and images may contain clouds and shadows. Thus, preprocessing techniques are usually required to properly classify such data. The proposed approach is able to deal with irregular temporal sampling and missing data directly in the classification process. It is based on Gaussian processes and allows to perform jointly the classification of the pixel labels as well as the reconstruction of the pixel time series. The method complexity scales linearly with the number of pixels, making it amenable in large-scale scenarios. Experimental classification and reconstruction results show that the method does not compete yet with state-of-the-art classifiers but yields reconstructions that are robust with respect to the presence of undetected clouds or shadows and does not require any temporal preprocessing.
+KW  - Image reconstruction
+KW  - Time series analysis
+KW  - Satellites
+KW  - Remote sensing
+KW  - Earth
+KW  - Spatial resolution
+KW  - Recurrent neural networks
+KW  - Classification
+KW  - Earth observation
+KW  - Gaussian processes (GPs)
+KW  - irregular sampling
+KW  - reconstruction
+KW  - remote sensing
+KW  - satellite image time series (SITS)
+KW  - Sentinel-2
+DO  - 10.1109/tgrs.2021.3076667
+SN  - 0196-2892
+DB  - WoS
+AN  - WOS:000732780500001
+ER  - 
+
+TY  - JOUR
+TI  - Investigation of the accuracy of ground reference datasets using multi-temporal Sentinel-2 satellite images: A case study with barley and wheat crops
+AU  - Yasar, O
+AU  - Yagci, AL
+PY  - 2023
+T2  - GEOMATIK
+AB  - Ülkemizde uzaktan algılama görüntüleri ve yöntemleri ile tarım ürün deseni belirlemek amaçlı birçok çalışmalar yapılmaktadır. Bu çalışmalarda sınıflandırma algoritmasının eğitilmesi ve sonuçlarının doğrulanması için çeşitli kaynaklardan oluşturulan yersel referans veriler kullanılmaktadır. Ancak, bazı çalışmalarda bu referans veri setlerinde hatalar bulunduğu ortaya konmuştur. Bu çalışmada, Yozgat ili Merkez ilçesi için bir firmadan alınan yersel referans verilerinin güvenirliği Sentinel-2A ve Sentinel-2B uydu görüntüleri kullanılarak araştırılmıştır. Geliştirilen yöntemde, uydu görüntülerinden oluşturan parsel zaman serileri her ürünün ortalama karakteristik Normalize Edilmiş Bitki İndeksi (NDVI) eğrisi ile iteratif olarak karşılaştırılmaktadır. Daha sonra, korelasyon ve ortalama en kısa mesafe değerleri kullanılarak hatalı etiketlenen tarım ürünleri bulunmaktadır. Yöntem, arpa ve buğday tarım ürünleri ile test edilmiştir ve tüm hatalı etiketlenen parseller başarılı bir şekilde bulunmuştur. Yöntem, kullanıcıya herhangi bir eğitim verisi seçimi yaptırmadan otomatik olarak karar vermektedir. Bundan dolayı, veri indirme ve parsel sınırlarını düzeltilmesi dışındaki tüm işlemlerin otomasyonu Python programlama dili ve çeşitli açık kaynaklı kütüphaneler ile sağlanmıştır.
+KW  - Remote Sensing
+KW  - Sentinel-2
+KW  - Python
+KW  - Cloud masking
+KW  - NDVI
+DO  - 10.29128/geomatik.1210252
+SN  - 2564-6761
+DB  - WoS
+AN  - WOS:001024967300006
+ER  - 

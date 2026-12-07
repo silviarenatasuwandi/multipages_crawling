@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PPW Multi-Pages Crawling &amp; Bibliometrik</title>
+  <style>
+    :root {
+      --bg: #0b1329;
+      --surface: #111c38;
+      --surface-2: #16233f;
+      --border: #24344f;
+      --text: #e7edf7;
+      --muted: #9fb0c7;
+      --indigo: #6366f1;
+      --teal: #2a9d8f;
+      --amber: #e9c46a;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(1100px 620px at 12% -8%, rgba(99, 102, 241, 0.22), transparent 60%),
+        radial-gradient(900px 560px at 92% 4%, rgba(42, 157, 143, 0.16), transparent 58%),
+        var(--bg);
+      display: flex;
+      flex-direction: column;
+    }
+    header.top {
+      padding: 34px 32px 8px;
+      max-width: 1160px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-weight: 700;
+      color: #a5b4fc;
+      border: 1px solid rgba(99, 102, 241, 0.35);
+      background: rgba(99, 102, 241, 0.1);
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+    h1 {
+      margin: 18px 0 10px;
+      font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      font-weight: 800;
+    }
+    h1 span {
+      background: linear-gradient(90deg, #818cf8, #2dd4bf);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .lede {
+      margin: 0;
+      max-width: 720px;
+      color: var(--muted);
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 28px 32px 56px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      background: linear-gradient(180deg, var(--surface-2), var(--surface));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px;
+      text-decoration: none;
+      color: inherit;
+      overflow: hidden;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: var(--accent, var(--indigo));
+      opacity: 0.9;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent, var(--indigo));
+      box-shadow: 0 20px 45px -22px rgba(0, 0, 0, 0.75);
+    }
+    .card.lulc { --accent: var(--teal); }
+    .card.pagerank { --accent: var(--indigo); }
+    .icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: #fff;
+      background: var(--accent, var(--indigo));
+      box-shadow: 0 10px 24px -12px var(--accent, var(--indigo));
+      margin-bottom: 18px;
+    }
+    .card h2 {
+      margin: 0 0 8px;
+      font-size: 1.28rem;
+      letter-spacing: -0.01em;
+    }
+    .card p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.93rem;
+      line-height: 1.6;
+      flex: 1;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 20px;
+    }
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: #c7d2fe;
+      background: rgba(99, 102, 241, 0.12);
+      border: 1px solid rgba(99, 102, 241, 0.25);
+      padding: 4px 9px;
+      border-radius: 7px;
+    }
+    .card.lulc .tag {
+      color: #99f6e4;
+      background: rgba(42, 157, 143, 0.12);
+      border-color: rgba(42, 157, 143, 0.3);
+    }
+    .open {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--accent, var(--indigo));
+    }
+    .open .arrow { transition: transform 0.18s ease; }
+    .card:hover .open .arrow { transform: translateX(4px); }
+    footer {
+      max-width: 1160px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 32px 30px;
+      color: #6b7d99;
+      font-size: 0.78rem;
+    }
+    code {
+      font-family: "JetBrains Mono", Consolas, monospace;
+      background: rgba(148, 163, 184, 0.14);
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: #cbd5e1;
+    }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <span class="eyebrow">Penambangan Web A &middot; Multi-Pages Portal</span>
+    <h1>Dua Aplikasi, <span>Satu Pintu Akses</span></h1>
+    <p class="lede">
+      Portal terpadu untuk analisis bibliometrik SLR dan mesin Web Crawling + PageRank.
+      Pilih salah satu modul di bawah untuk mulai.
+    </p>
+  </header>
+
+  <main>
+    <div class="grid">
+      <a class="card lulc" href="/lulc/">
+        <div class="icon">L</div>
+        <h2>Dashboard Analisis Bibliometrik LULC</h2>
+        <p>
+          Visualisasi graf ko-sitasi, jaringan sitasi, dan kopling bibliografis
+          untuk topik Land Use / Land Cover dengan Sentinel-2 dan Machine Learning.
+        </p>
+        <div class="tags">
+          <span class="tag">Ko-sitasi</span>
+          <span class="tag">Jaringan Sitasi</span>
+          <span class="tag">Louvain</span>
+          <span class="tag">Plotly</span>
+        </div>
+        <span class="open">Buka Dashboard <span class="arrow">&rarr;</span></span>
+      </a>
+
+      <a class="card pagerank" href="/pagerank/">
+        <div class="icon">N</div>
+        <h2>NexusRank Crawler &amp; PageRank</h2>
+        <p>
+          Crawling website secara BFS, pemetaan hyperlink, visualisasi graf,
+          matriks ketetanggaan, serta perankingan halaman dengan algoritma PageRank.
+        </p>
+        <div class="tags">
+          <span class="tag">Web Crawling</span>
+          <span class="tag">PageRank</span>
+          <span class="tag">Graph Analysis</span>
+          <span class="tag">MySQL</span>
+        </div>
+        <span class="open">Buka Aplikasi <span class="arrow">&rarr;</span></span>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    Akses langsung: <code>/lulc/</code> &middot; <code>/pagerank/</code> &middot; <code>/health</code>
+  </footer>
+</body>
+</html>

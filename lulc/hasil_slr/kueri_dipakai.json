@@ -1,0 +1,24 @@
+{
+  "tahun_mulai": 2016,
+  "tahun_akhir": 2026,
+  "scopus": "TITLE-ABS-KEY((\"Sentinel-2A\") AND (\"cloud detection\" OR \"cloud masking\" OR \"cloud removal\" OR \"cloud reconstruction\" OR \"gap-filling\" OR \"gap filling\" OR \"cloud cover\" OR \"cloud-free images\") AND (\"land use land cover\" OR \"land use and land cover\" OR \"LULC\" OR \"land cover classification\" OR \"land use classification\" OR \"land cover mapping\" OR \"agricultural land cover classification\" OR \"crop type mapping\" OR \"crop classification\") AND (\"Logistic Regression\" OR \"Logistic Regression Classifier\" OR \"Multinomial Logistic Regression\" OR \"Binary Logistic Regression\") AND (\"classification accuracy\" OR \"Overall Accuracy\" OR \"OA\" OR \"F1-Score\" OR \"Kappa coefficient\" OR \"classification performance\")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+  "wos": "TS=(\"Sentinel-2A\") AND TS=(\"cloud detection\" OR \"cloud masking\" OR \"cloud removal\" OR \"cloud reconstruction\" OR \"gap-filling\" OR \"gap filling\" OR \"cloud cover\" OR \"cloud-free images\") AND TS=(\"land use land cover\" OR \"land use and land cover\" OR \"LULC\" OR \"land cover classification\" OR \"land use classification\" OR \"land cover mapping\" OR \"agricultural land cover classification\" OR \"crop type mapping\" OR \"crop classification\") AND TS=(\"Logistic Regression\" OR \"Logistic Regression Classifier\" OR \"Multinomial Logistic Regression\" OR \"Binary Logistic Regression\") AND TS=(\"classification accuracy\" OR \"Overall Accuracy\" OR OA OR \"F1-Score\" OR \"Kappa coefficient\" OR \"classification performance\")",
+  "sciencedirect": [
+    {
+      "title": "\"Sentinel-2A\" OR \"land use land cover\" OR \"LULC\" OR \"land cover classification\" OR \"crop classification\"",
+      "qs": "(\"cloud detection\" OR \"cloud masking\" OR \"cloud cover\") AND \"Logistic Regression\""
+    },
+    {
+      "title": "\"Sentinel-2A\" OR \"land use land cover\" OR \"LULC\" OR \"land cover classification\" OR \"crop classification\"",
+      "qs": "(\"cloud removal\" OR \"cloud reconstruction\" OR \"gap-filling\" OR \"gap filling\") AND \"Logistic Regression\""
+    },
+    {
+      "title": "\"Sentinel-2A\" OR \"land use land cover\" OR \"LULC\" OR \"land cover classification\" OR \"crop classification\"",
+      "qs": "(\"classification accuracy\" OR \"Overall Accuracy\" OR \"F1-Score\" OR \"Kappa coefficient\") AND \"Logistic Regression\""
+    },
+    {
+      "title": "\"Sentinel-2A\" OR \"land use land cover\" OR \"LULC\" OR \"land cover classification\" OR \"crop classification\"",
+      "qs": "(\"cloud-free images\" OR \"cloud removal\" OR \"cloud masking\") AND (\"classification performance\" OR \"classification accuracy\") AND \"Logistic Regression\""
+    }
+  ]
+}

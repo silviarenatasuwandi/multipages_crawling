@@ -1,0 +1,464 @@
+{% extends "base.html" %}
+
+{% block title %}Graph Analysis{% endblock %}
+{% block page_title %}Analisis Properti Graf &amp; Metrik Jaringan{% endblock %}
+
+{% block extra_css %}
+<style>
+    .chart-container {
+        position: relative;
+        height: 250px;
+        width: 100%;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="space-y-6">
+    <div class="card-custom">
+        <!-- Header & Session Selector -->
+        <div class="card-custom-header flex-col md:flex-row gap-3 items-start md:items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-indigo-50 flex items-center justify-center text-indigo-600 shadow-sm border border-indigo-100">
+                    <i class="bi bi-graph-up-arrow text-lg"></i>
+                </div>
+                <div>
+                    <h3 class="card-custom-title text-slate-900 font-bold">Analisis Properti Graf Berarah (Directed Graph)</h3>
+                    <p class="text-xs text-slate-500 font-medium">Topologi Jaringan Web, Distribusi Derajat, dan Metrik Keterhubungan</p>
+                </div>
+            </div>
+
+            <!-- Session Selector -->
+            <form method="GET" action="{{ url_for('analysis.graph') }}" class="flex items-center gap-2">
+                <label for="session_id" class="text-xs text-slate-500 font-semibold whitespace-nowrap">Pilih Sesi:</label>
+                <select name="session_id" id="session_id" class="border border-slate-300 rounded-lg px-3 py-1.5 text-xs bg-white text-slate-700 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition" onchange="this.form.submit()">
+                    {% if not sessions %}
+                        <option value="">Belum Ada Sesi</option>
+                    {% else %}
+                        {% for s in sessions %}
+                            <option value="{{ s.id }}" {% if current_session and current_session.id == s.id %}selected{% endif %}>
+                                Sesi #{{ s.id }} ({{ s.total_crawled }} hal - {{ s.status|upper }})
+                            </option>
+                        {% endfor %}
+                    {% endif %}
+                </select>
+            </form>
+        </div>
+
+        <div class="p-6">
+            {% if has_analysis and analysis %}
+                <!-- B. 6 KARTU STATISTIK UTAMA GRAF (Grid 6 Kolom) -->
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 mb-4">
+                    <!-- 1. Total Nodes -->
+                    <div class="p-4 border border-slate-200 rounded-xl bg-white shadow-xs text-center hover:border-slate-300 transition">
+                        <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Total Nodes (N)</div>
+                        <div class="text-2xl font-black text-slate-900 mt-1">{{ analysis.basic.total_nodes }}</div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">Halaman Sukses</div>
+                    </div>
+
+                    <!-- 2. Total Edges -->
+                    <div class="p-4 border border-slate-200 rounded-xl bg-white shadow-xs text-center hover:border-blue-200 transition">
+                        <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Directed Edges (E)</div>
+                        <div class="text-2xl font-black text-blue-600 mt-1">{{ analysis.basic.total_edges }}</div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">Hyperlink Berarah</div>
+                    </div>
+
+                    <!-- 3. Average Degree -->
+                    <div class="p-4 border border-slate-200 rounded-xl bg-white shadow-xs text-center hover:border-emerald-200 transition">
+                        <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Average Degree</div>
+                        <div class="text-2xl font-black text-emerald-600 mt-1">{{ analysis.average_degrees.avg_total_degree }}</div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">2E / N (Total Degree)</div>
+                    </div>
+
+                    <!-- 4. Network Density -->
+                    <div class="p-4 border border-slate-200 rounded-xl bg-white shadow-xs text-center hover:border-amber-200 transition">
+                        <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Kerapatan Jaringan</div>
+                        <div class="text-2xl font-black text-amber-600 mt-1">{{ analysis.density.density_percent }}%</div>
+                        <div class="text-[11px] text-slate-400 mt-0.5 truncate" title="Density: {{ analysis.density.density_decimal }}">&rho;: {{ analysis.density.density_decimal }}</div>
+                    </div>
+
+                    <!-- 5. Average Clustering Coefficient -->
+                    <div class="p-4 border border-slate-200 rounded-xl bg-white shadow-xs text-center hover:border-sky-200 transition">
+                        <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Avg Clustering</div>
+                        <div class="text-2xl font-black text-sky-600 mt-1">{{ analysis.clustering.avg_clustering }}</div>
+                        <div class="text-[11px] text-slate-400 mt-0.5">Kecenderungan Klaster</div>
+                    </div>
+
+                    <!-- 6. Average Shortest Path Length -->
+                    <div class="p-4 border border-slate-200 rounded-xl bg-white shadow-xs text-center hover:border-rose-200 transition">
+                        <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Avg Shortest Path</div>
+                        <div class="text-2xl font-black text-rose-600 mt-1">
+                            {% if analysis.shortest_path_scc.is_calculated %}
+                                {{ analysis.shortest_path_scc.avg_shortest_path }}
+                            {% else %}
+                                N/A
+                            {% endif %}
+                        </div>
+                        <div class="text-[11px] text-slate-400 mt-0.5 truncate" title="{{ analysis.shortest_path_scc.shortest_path_scope }}">
+                            {{ analysis.shortest_path_scc.shortest_path_scope }}
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Statistik Pendukung (In/Out Degree, Isolated Nodes) -->
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-6">
+                    <div class="p-3 border border-slate-200 rounded-xl bg-slate-50/70 text-center text-xs">
+                        <span class="text-slate-500 font-semibold">Rata-Rata In-Degree:</span>
+                        <strong class="text-blue-600 ml-1 font-mono">{{ analysis.average_degrees.avg_in_degree }}</strong>
+                        <span class="text-slate-400 text-[11px]">(E/N)</span>
+                    </div>
+                    <div class="p-3 border border-slate-200 rounded-xl bg-slate-50/70 text-center text-xs">
+                        <span class="text-slate-500 font-semibold">Rata-Rata Out-Degree:</span>
+                        <strong class="text-emerald-600 ml-1 font-mono">{{ analysis.average_degrees.avg_out_degree }}</strong>
+                        <span class="text-slate-400 text-[11px]">(E/N)</span>
+                    </div>
+                    <div class="p-3 border border-slate-200 rounded-xl bg-slate-50/70 text-center text-xs">
+                        <span class="text-slate-500 font-semibold">Node Terisolasi:</span>
+                        <strong class="text-rose-600 ml-1 font-mono">{{ analysis.basic.isolated_nodes }}</strong>
+                        <span class="text-slate-400 text-[11px]">(In=0, Out=0)</span>
+                    </div>
+                    <div class="p-3 border border-slate-200 rounded-xl bg-slate-50/70 text-center text-xs">
+                        <span class="text-slate-500 font-semibold">In/Out Nol:</span>
+                        <strong class="text-slate-800 ml-1 font-mono">{{ analysis.basic.in_degree_zero_nodes }} / {{ analysis.basic.out_degree_zero_nodes }}</strong>
+                    </div>
+                </div>
+
+                <!-- C. VISUALISASI DISTRIBUSI DERAJAT DENGAN CHART.JS -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden shadow-xs mb-6 bg-white">
+                    <div class="bg-slate-50 border-b border-slate-200 px-4 py-2.5 flex justify-between items-center text-xs">
+                        <h4 class="font-bold text-slate-800 flex items-center gap-1.5">
+                            <i class="bi bi-bar-chart-fill text-blue-600"></i>
+                            <span>Visualisasi Distribusi Derajat (Degree Distribution)</span>
+                        </h4>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-blue-100 text-blue-700 border border-blue-200">
+                            Chart.js Histogram
+                        </span>
+                    </div>
+                    <div class="p-4">
+                        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <!-- 1. In-Degree Distribution Chart -->
+                            <div class="p-4 border border-slate-200 rounded-xl bg-white shadow-xs flex flex-col">
+                                <div class="flex justify-between items-center mb-3">
+                                    <h5 class="text-xs font-bold text-blue-700">Distribusi In-Degree</h5>
+                                    <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-blue-100 text-blue-700">Tautan Masuk</span>
+                                </div>
+                                <div class="chart-container flex-1">
+                                    <canvas id="inDegreeChart"></canvas>
+                                </div>
+                                <div class="text-[11px] text-slate-400 text-center mt-3 pt-2 border-t border-slate-100">
+                                    Sumbu X: Nilai In-Degree &bull; Sumbu Y: Frekuensi Node
+                                </div>
+                            </div>
+
+                            <!-- 2. Out-Degree Distribution Chart -->
+                            <div class="p-4 border border-slate-200 rounded-xl bg-white shadow-xs flex flex-col">
+                                <div class="flex justify-between items-center mb-3">
+                                    <h5 class="text-xs font-bold text-emerald-700">Distribusi Out-Degree</h5>
+                                    <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-emerald-700">Tautan Keluar</span>
+                                </div>
+                                <div class="chart-container flex-1">
+                                    <canvas id="outDegreeChart"></canvas>
+                                </div>
+                                <div class="text-[11px] text-slate-400 text-center mt-3 pt-2 border-t border-slate-100">
+                                    Sumbu X: Nilai Out-Degree &bull; Sumbu Y: Frekuensi Node
+                                </div>
+                            </div>
+
+                            <!-- 3. Total Degree Distribution Chart -->
+                            <div class="p-4 border border-slate-200 rounded-xl bg-white shadow-xs flex flex-col">
+                                <div class="flex justify-between items-center mb-3">
+                                    <h5 class="text-xs font-bold text-sky-700">Distribusi Total Degree</h5>
+                                    <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-sky-100 text-sky-700">In + Out</span>
+                                </div>
+                                <div class="chart-container flex-1">
+                                    <canvas id="totalDegreeChart"></canvas>
+                                </div>
+                                <div class="text-[11px] text-slate-400 text-center mt-3 pt-2 border-t border-slate-100">
+                                    Sumbu X: Nilai Total Degree &bull; Sumbu Y: Frekuensi Node
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- D & E. CLUSTERING COEFFICIENT & STRONGLY CONNECTED COMPONENTS -->
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
+                    <!-- D. Clustering Coefficient Analysis -->
+                    <div class="border border-slate-200 rounded-xl overflow-hidden shadow-xs bg-white flex flex-col">
+                        <div class="bg-slate-50 border-b border-slate-200 px-4 py-2.5 flex justify-between items-center text-xs">
+                            <h4 class="font-bold text-slate-800 flex items-center gap-1.5">
+                                <i class="bi bi-diagram-2 text-sky-600"></i>
+                                <span>Analisis Clustering Coefficient</span>
+                            </h4>
+                            <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-sky-100 text-sky-700 border border-sky-200">
+                                Rata-rata: {{ analysis.clustering.avg_clustering }}
+                            </span>
+                        </div>
+                        <div class="p-4 flex flex-col flex-1">
+                            <div class="p-3 mb-4 rounded-xl bg-slate-50 border border-slate-200 text-slate-600 text-xs flex items-start gap-2">
+                                <i class="bi bi-info-circle text-sky-600 text-sm flex-shrink-0 mt-0.5"></i>
+                                <div>
+                                    <strong>Interpretasi:</strong> Nilai berkisar 0 hingga 1. Menunjukkan kecenderungan node-node tetangga untuk saling terhubung membentuk klaster segitiga (<em>triangles</em>).
+                                </div>
+                            </div>
+
+                            <h5 class="text-xs font-semibold text-slate-600 mb-2">Node dengan Clustering Tertinggi:</h5>
+                            {% if analysis.clustering.top_clustering_nodes %}
+                                <div class="overflow-x-auto max-h-[220px] border border-slate-200 rounded-lg">
+                                    <table class="w-full text-left text-xs">
+                                        <thead class="bg-slate-50 text-slate-600 font-semibold border-b border-slate-200 sticky top-0">
+                                            <tr>
+                                                <th class="py-2 px-3 w-16">Node</th>
+                                                <th class="py-2 px-3">Judul Halaman</th>
+                                                <th class="py-2 px-3 text-right w-28">Clustering</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody class="divide-y divide-slate-100">
+                                            {% for tn in analysis.clustering.top_clustering_nodes %}
+                                                <tr class="hover:bg-slate-50 transition">
+                                                    <td class="py-1.5 px-3">
+                                                        <span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-700">#{{ tn.node_id }}</span>
+                                                    </td>
+                                                    <td class="py-1.5 px-3 max-w-[200px] truncate" title="{{ tn.title }}">
+                                                        <a href="{{ tn.url }}" target="_blank" class="text-blue-600 hover:underline">
+                                                            {{ tn.title }}
+                                                        </a>
+                                                    </td>
+                                                    <td class="py-1.5 px-3 text-right font-mono font-bold text-sky-600">
+                                                        {{ tn.clustering }}
+                                                    </td>
+                                                </tr>
+                                            {% endfor %}
+                                        </tbody>
+                                    </table>
+                                </div>
+                            {% else %}
+                                <p class="text-slate-400 text-xs text-center my-6">Graf belum memiliki cukup node atau edge untuk membentuk klaster.</p>
+                            {% endif %}
+                        </div>
+                    </div>
+
+                    <!-- E. Analisis Strongly Connected Components & Shortest Path -->
+                    <div class="border border-slate-200 rounded-xl overflow-hidden shadow-xs bg-white flex flex-col">
+                        <div class="bg-slate-50 border-b border-slate-200 px-4 py-2.5 flex justify-between items-center text-xs">
+                            <h4 class="font-bold text-slate-800 flex items-center gap-1.5">
+                                <i class="bi bi-signpost-2 text-rose-600"></i>
+                                <span>Keterhubungan &amp; Shortest Path</span>
+                            </h4>
+                            {% if analysis.shortest_path_scc.is_strongly_connected %}
+                                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-emerald-700">Strongly Connected</span>
+                            {% else %}
+                                <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-amber-100 text-amber-800">Tidak Strongly Connected</span>
+                            {% endif %}
+                        </div>
+                        <div class="p-4 flex flex-col flex-1">
+                            <div class="space-y-3 mb-4 text-xs">
+                                <div class="flex justify-between items-center py-2 border-b border-slate-100">
+                                    <span class="text-slate-500 font-medium">Jumlah Komponen SCC:</span>
+                                    <span class="font-bold text-slate-800 font-mono">{{ analysis.shortest_path_scc.scc_count }} komponen</span>
+                                </div>
+                                <div class="flex justify-between items-center py-2 border-b border-slate-100">
+                                    <span class="text-slate-500 font-medium">Ukuran SCC Terbesar (Largest SCC):</span>
+                                    <span class="font-bold text-slate-800 font-mono">{{ analysis.shortest_path_scc.largest_scc_size }} node</span>
+                                </div>
+                                <div class="flex justify-between items-center py-2 border-b border-slate-100">
+                                    <span class="text-slate-500 font-medium">Persentase Node dalam Largest SCC:</span>
+                                    <span class="font-bold text-slate-800 font-mono">{{ analysis.shortest_path_scc.largest_scc_percentage }}% dari jaringan</span>
+                                </div>
+                                <div class="flex justify-between items-center py-2 border-b border-slate-100">
+                                    <span class="text-slate-500 font-medium">Avg Shortest Path Length (Largest SCC):</span>
+                                    <span class="text-base font-black text-rose-600 font-mono">
+                                        {{ analysis.shortest_path_scc.avg_shortest_path or 'N/A' }}
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="p-3 mt-auto rounded-xl bg-slate-50 border border-slate-200 text-slate-500 text-xs flex items-start gap-2">
+                                <i class="bi bi-shield-exclamation text-amber-500 text-sm flex-shrink-0 mt-0.5"></i>
+                                <div>
+                                    <strong>Catatan Metrik:</strong> {{ analysis.shortest_path_scc.notes }}
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- F. TABEL ANALISIS METRIK PER-NODE -->
+                <div class="border border-slate-200 rounded-xl overflow-hidden shadow-xs bg-white">
+                    <div class="bg-slate-50 border-b border-slate-200 px-4 py-3 flex flex-col md:flex-row justify-between items-start md:items-center gap-3 text-xs">
+                        <div>
+                            <h4 class="font-bold text-slate-800 flex items-center gap-1.5 text-sm">
+                                <i class="bi bi-table text-blue-600"></i>
+                                <span>Tabel Analisis Struktur Node Halaman</span>
+                            </h4>
+                            <p class="text-slate-500 text-[11px] mt-0.5">Total: {{ analysis.nodes_table|length }} halaman (Analisis Topologi, bukan ranking PageRank)</p>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-2">
+                            <!-- Filter Pencarian Client-Side -->
+                            <div class="relative w-52">
+                                <input type="text" id="nodeTableSearch" class="w-full border border-slate-300 rounded-lg pl-8 pr-3 py-1.5 text-xs bg-white text-slate-700 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" placeholder="Cari URL/Judul...">
+                                <i class="bi bi-search absolute left-2.5 top-2 text-slate-400 text-xs"></i>
+                            </div>
+
+                            <!-- Pengurutan Server-Side -->
+                            <form method="GET" action="{{ url_for('analysis.graph') }}" class="flex items-center gap-1.5">
+                                <input type="hidden" name="session_id" value="{{ current_session.id }}">
+                                <label class="text-xs text-slate-500 font-semibold whitespace-nowrap">Urutkan:</label>
+                                <select name="sort_by" class="border border-slate-300 rounded-lg px-2.5 py-1.5 text-xs bg-white text-slate-700 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none" onchange="this.form.submit()">
+                                    <option value="in_degree" {% if current_sort == 'in_degree' %}selected{% endif %}>In-Degree Tertinggi</option>
+                                    <option value="out_degree" {% if current_sort == 'out_degree' %}selected{% endif %}>Out-Degree Tertinggi</option>
+                                    <option value="total_degree" {% if current_sort == 'total_degree' %}selected{% endif %}>Total Degree Tertinggi</option>
+                                    <option value="clustering" {% if current_sort == 'clustering' %}selected{% endif %}>Clustering Tertinggi</option>
+                                </select>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="overflow-x-auto max-h-[480px]">
+                        <table class="w-full text-left text-xs border-collapse" id="nodesAnalysisTable">
+                            <thead class="bg-slate-50 text-slate-600 font-semibold border-b border-slate-200 sticky top-0 z-10">
+                                <tr>
+                                    <th class="py-2.5 px-3 w-12 text-center">No</th>
+                                    <th class="py-2.5 px-3 w-20">Page ID</th>
+                                    <th class="py-2.5 px-3">Judul &amp; URL Halaman</th>
+                                    <th class="py-2.5 px-3 w-36">Domain</th>
+                                    <th class="py-2.5 px-3 text-center w-24 text-blue-600">In-Degree</th>
+                                    <th class="py-2.5 px-3 text-center w-24 text-emerald-600">Out-Degree</th>
+                                    <th class="py-2.5 px-3 text-center w-24 text-sky-600">Total Degree</th>
+                                    <th class="py-2.5 px-3 text-right w-28">Clustering Coeff</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                {% for node in analysis.nodes_table %}
+                                    <tr class="hover:bg-slate-50/80 transition">
+                                        <td class="py-2 px-3 text-center text-slate-400 font-mono">{{ node.no }}</td>
+                                        <td class="py-2 px-3">
+                                            <span class="px-2 py-0.5 rounded text-[11px] font-bold bg-slate-100 text-slate-700">#{{ node.node_id }}</span>
+                                        </td>
+                                        <td class="py-2 px-3 max-w-xs">
+                                            <div class="font-semibold text-slate-800 truncate" title="{{ node.title }}">
+                                                {{ node.title }}
+                                            </div>
+                                            <a href="{{ node.url }}" target="_blank" class="text-[11px] text-blue-600 hover:underline truncate block" title="{{ node.url }}">
+                                                {{ node.url }}
+                                            </a>
+                                        </td>
+                                        <td class="py-2 px-3">
+                                            <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-slate-100 text-slate-700 border border-slate-200 truncate inline-block max-w-[130px]">
+                                                {{ node.domain }}
+                                            </span>
+                                        </td>
+                                        <td class="py-2 px-3 text-center font-mono font-bold text-blue-600">{{ node.in_degree }}</td>
+                                        <td class="py-2 px-3 text-center font-mono font-bold text-emerald-600">{{ node.out_degree }}</td>
+                                        <td class="py-2 px-3 text-center font-mono font-bold text-sky-600">{{ node.total_degree }}</td>
+                                        <td class="py-2 px-3 text-right font-mono font-semibold text-slate-700">{{ "%.6f"|format(node.clustering) }}</td>
+                                    </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            {% else %}
+                <!-- Empty State -->
+                <div class="empty-state">
+                    <i class="bi bi-diagram-3 empty-state-icon"></i>
+                    <h4 class="empty-state-title">Data Analisis Graf Belum Tersedia</h4>
+                    <p class="empty-state-desc">
+                        {% if current_session %}
+                            Sesi crawling #{{ current_session.id }} belum memiliki halaman yang berhasil di-crawl untuk dianalisis metrik topologinya.
+                        {% else %}
+                            Belum ada data sesi crawling di database MySQL. Jalankan proses crawling terlebih dahulu.
+                        {% endif %}
+                    </p>
+                    <a href="{{ url_for('crawling.index') }}" class="btn-primary-custom inline-flex items-center gap-2">
+                        <i class="bi bi-play-circle"></i>Ke Menu Web Crawling
+                    </a>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<!-- Pustaka Chart.js untuk Grafik Distribusi Derajat -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+
+{% if has_analysis and analysis %}
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const inChartData = {{ analysis.distributions.in_chart | tojson }};
+        const outChartData = {{ analysis.distributions.out_chart | tojson }};
+        const totalChartData = {{ analysis.distributions.total_chart | tojson }};
+
+        // Fungsi Helper untuk Membuat Bar Chart Distribusi
+        function createBarChart(canvasId, label, chartData, bgColor, borderColor) {
+            const ctx = document.getElementById(canvasId);
+            if (!ctx) return;
+
+            new Chart(ctx, {
+                type: 'bar',
+                data: {
+                    labels: chartData.labels,
+                    datasets: [{
+                        label: label,
+                        data: chartData.data,
+                        backgroundColor: bgColor,
+                        borderColor: borderColor,
+                        borderWidth: 1,
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false },
+                        tooltip: {
+                            callbacks: {
+                                label: function(context) {
+                                    const count = context.parsed.y;
+                                    const pct = chartData.percentages[context.dataIndex] || 0;
+                                    return `${count} node (${pct}%)`;
+                                }
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            title: { display: true, text: 'Nilai Degree' },
+                            grid: { display: false }
+                        },
+                        y: {
+                            title: { display: true, text: 'Frekuensi Node' },
+                            beginAtZero: true,
+                            ticks: { precision: 0 }
+                        }
+                    }
+                }
+            });
+        }
+
+        // Render ketiga grafik distribusi
+        createBarChart('inDegreeChart', 'In-Degree', inChartData, 'rgba(37, 99, 235, 0.7)', '#1d4ed8');
+        createBarChart('outDegreeChart', 'Out-Degree', outChartData, 'rgba(16, 185, 129, 0.7)', '#047857');
+        createBarChart('totalDegreeChart', 'Total Degree', totalChartData, 'rgba(14, 165, 233, 0.7)', '#0284c7');
+
+        // Filter Pencarian Client-Side pada Tabel Node
+        const searchInput = document.getElementById('nodeTableSearch');
+        const table = document.getElementById('nodesAnalysisTable');
+        if (searchInput && table) {
+            searchInput.addEventListener('input', function() {
+                const query = this.value.toLowerCase().trim();
+                const rows = table.querySelectorAll('tbody tr');
+                rows.forEach(function(row) {
+                    const text = row.textContent.toLowerCase();
+                    row.style.display = text.includes(query) ? '' : 'none';
+                });
+            });
+        }
+    });
+</script>
+{% endif %}
+{% endblock %}

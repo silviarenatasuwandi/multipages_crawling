@@ -1,0 +1,9 @@
+﻿min_dikutip_k,min_kositasi_w,nodes,edges,density,num_clusters,modularity,top_referensi
+2,1,2371,129557,0.046112,13,0.2741,Random Forests
+2,2,1985,15397,0.007819,41,0.3397,Random Forests
+3,2,1006,11720,0.023184,9,0.2679,Random Forests
+3,3,646,3633,0.017438,13,0.2735,Random Forests
+5,2,413,7595,0.089271,6,0.202,Random Forests
+5,3,393,3091,0.040128,6,0.223,Random Forests
+8,3,188,2234,0.127091,5,0.1751,Random Forests
+10,4,140,1120,0.115108,5,0.1745,Random Forests

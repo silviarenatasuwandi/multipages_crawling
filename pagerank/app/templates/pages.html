@@ -1,0 +1,178 @@
+{% extends "base.html" %}
+
+{% block title %}Data Website{% endblock %}
+{% block page_title %}Data Halaman Website{% endblock %}
+
+{% block content %}
+<div class="card-custom mb-6">
+    <!-- Filter & Search Toolbar (Tailwind Flex) -->
+    <div class="card-custom-header flex flex-col md:flex-row justify-between items-start md:items-center gap-4">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-indigo-50 border border-indigo-200 text-indigo-600 flex items-center justify-center shrink-0 shadow-xs">
+                <i class="bi bi-window-stack text-lg"></i>
+            </div>
+            <div>
+                <h3 class="card-custom-title text-base mb-0">Daftar Halaman Website Ter-crawl</h3>
+                <p class="text-xs text-slate-400 mb-0">Total: {{ total_count }} halaman terindeks</p>
+            </div>
+        </div>
+
+        <!-- Search and Filters Form -->
+        <form method="GET" action="{{ url_for('pages.index') }}" class="flex flex-wrap items-center gap-2.5 w-full md:w-auto">
+            <!-- Sesi Selector -->
+            <select name="session_id" class="form-select text-xs py-1.5" style="width: auto;" onchange="this.form.submit()">
+                <option value="">Semua Sesi</option>
+                {% for s in sessions %}
+                    <option value="{{ s.id }}" {% if current_session_id == s.id %}selected{% endif %}>
+                        Sesi #{{ s.id }} ({{ s.start_url[:22] }}...)
+                    </option>
+                {% endfor %}
+            </select>
+
+            <!-- Status Filter -->
+            <select name="status" class="form-select text-xs py-1.5" style="width: auto;" onchange="this.form.submit()">
+                <option value="">Semua Status</option>
+                <option value="success" {% if current_status == 'success' %}selected{% endif %}>Sukses (200)</option>
+                <option value="failed" {% if current_status == 'failed' %}selected{% endif %}>Gagal</option>
+                <option value="pending" {% if current_status == 'pending' %}selected{% endif %}>Pending</option>
+                <option value="skipped" {% if current_status == 'skipped' %}selected{% endif %}>Dilewati</option>
+            </select>
+
+            <!-- Search Input -->
+            <div class="relative flex-1 md:w-56">
+                <input type="text" 
+                       name="q" 
+                       class="form-control pl-8 text-xs py-1.5" 
+                       placeholder="Cari URL / Judul..." 
+                       value="{{ search_query }}">
+                <i class="bi bi-search absolute left-2.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+            </div>
+
+            <button class="btn btn-sm btn-outline-secondary py-1.5" type="submit">
+                <span>Filter</span>
+            </button>
+
+            {% if search_query or current_status or current_session_id %}
+                <a href="{{ url_for('pages.index') }}" class="btn btn-sm btn-outline-secondary text-rose-600 hover:text-rose-700 hover:bg-rose-50 border-rose-200 py-1.5" title="Reset Filter">
+                    <i class="bi bi-x-circle mr-1"></i>Reset
+                </a>
+            {% endif %}
+        </form>
+    </div>
+
+    <!-- Tabel Halaman -->
+    <div class="card-custom-body p-0">
+        {% if pages %}
+            <div class="overflow-x-auto">
+                <table class="table-custom mb-0">
+                    <thead>
+                        <tr>
+                            <th style="width: 70px;">ID</th>
+                            <th>URL &amp; Judul Halaman</th>
+                            <th>Domain</th>
+                            <th>HTTP Status</th>
+                            <th>Depth</th>
+                            <th>Status Crawl</th>
+                            <th class="text-center">Tautan</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100">
+                        {% for page in pages %}
+                            <tr class="hover:bg-slate-50/80 transition-colors">
+                                <td><code class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-800 font-mono text-xs font-bold">#{{ page.id }}</code></td>
+                                <td>
+                                    <div class="font-medium text-slate-800 truncate max-w-[340px]" title="{{ page.title or 'Tanpa Judul' }}">
+                                        {{ page.title or 'Tanpa Judul' }}
+                                    </div>
+                                    <a href="{{ page.url }}" target="_blank" rel="noopener noreferrer" class="text-xs text-slate-400 hover:text-blue-600 truncate inline-flex items-center gap-1 max-w-[340px]" title="{{ page.url }}">
+                                        <span>{{ page.url }}</span>
+                                        <i class="bi bi-box-arrow-up-right text-[10px]"></i>
+                                    </a>
+                                </td>
+                                <td>
+                                    <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-slate-100 text-slate-700 border border-slate-200">
+                                        {{ page.domain }}
+                                    </span>
+                                </td>
+                                <td>
+                                    {% if page.status_code == 200 %}
+                                        <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                            {{ page.status_code }} OK
+                                        </span>
+                                    {% elif page.status_code %}
+                                        <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-700 border border-amber-200">
+                                            {{ page.status_code }}
+                                        </span>
+                                    {% else %}
+                                        <span class="text-slate-400 text-xs">-</span>
+                                    {% endif %}
+                                </td>
+                                <td>
+                                    <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-mono bg-slate-100 text-slate-600 border border-slate-200">
+                                        d={{ page.depth }}
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="badge badge-status badge-status-{{ page.crawl_status }}">
+                                        {{ page.crawl_status | upper }}
+                                    </span>
+                                </td>
+                                <td class="text-center">
+                                    <div class="inline-flex items-center gap-1.5">
+                                        <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-mono bg-blue-50 text-blue-700 border border-blue-200" title="Incoming Links">
+                                            <i class="bi bi-arrow-down-left mr-1"></i>{{ page.incoming_links.count() }}
+                                        </span>
+                                        <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-mono bg-emerald-50 text-emerald-700 border border-emerald-200" title="Outgoing Links">
+                                            <i class="bi bi-arrow-up-right mr-1"></i>{{ page.outgoing_links.count() }}
+                                        </span>
+                                    </div>
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Pagination Bar -->
+            {% if pagination and pagination.pages > 1 %}
+                <div class="px-6 py-4 border-t border-slate-200/80 bg-slate-50 flex flex-col sm:flex-row justify-between items-center gap-3">
+                    <div class="text-xs text-slate-500">
+                        Menampilkan halaman <strong class="text-slate-700 font-semibold">{{ pagination.page }}</strong> dari <strong class="text-slate-700 font-semibold">{{ pagination.pages }}</strong> (Total: {{ total_count }} baris)
+                    </div>
+
+                    <div class="inline-flex items-center gap-1">
+                        {% if pagination.has_prev %}
+                            <a href="{{ url_for('pages.index', page=pagination.prev_num, q=search_query, status=current_status, session_id=current_session_id) }}" class="btn btn-sm btn-outline-secondary">
+                                &laquo; Sebelumnya
+                            </a>
+                        {% endif %}
+
+                        <span class="px-3 py-1 text-xs font-semibold text-slate-700">
+                            {{ pagination.page }} / {{ pagination.pages }}
+                        </span>
+
+                        {% if pagination.has_next %}
+                            <a href="{{ url_for('pages.index', page=pagination.next_num, q=search_query, status=current_status, session_id=current_session_id) }}" class="btn btn-sm btn-outline-secondary">
+                                Selanjutnya &raquo;
+                            </a>
+                        {% endif %}
+                    </div>
+                </div>
+            {% endif %}
+
+        {% else %}
+            <!-- Empty State -->
+            <div class="empty-state py-10">
+                <i class="bi bi-search empty-state-icon"></i>
+                <h4 class="empty-state-title">Tidak Ada Halaman yang Sesuai</h4>
+                <p class="empty-state-desc">
+                    Tidak ditemukan data halaman website dengan filter atau pencarian saat ini. Coba sesuaikan kata kunci atau bersihkan filter.
+                </p>
+                <a href="{{ url_for('pages.index') }}" class="btn btn-sm btn-primary">
+                    <i class="bi bi-arrow-repeat mr-1.5"></i>Tampilkan Semua Halaman
+                </a>
+            </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}

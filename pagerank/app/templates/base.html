@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id" class="h-full">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Dashboard{% endblock %} - NexusRank Engine</title>
+
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Tailwind CSS (Play CDN with Custom Brand Theme) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            50: '#f0f4f8',
+                            100: '#d9e2ec',
+                            200: '#bcccdc',
+                            300: '#9fb3c8',
+                            400: '#829ab1',
+                            500: '#627d98',
+                            600: '#486581',
+                            700: '#334e68',
+                            800: '#1e3a5f',
+                            900: '#0b1329',
+                            950: '#070b18',
+                        },
+                        brand: {
+                            50: '#eef2ff',
+                            100: '#e0e7ff',
+                            200: '#c7d2fe',
+                            300: '#a5b4fc',
+                            400: '#818cf8',
+                            500: '#6366f1',
+                            600: '#4f46e5',
+                            700: '#4338ca',
+                            800: '#3730a3',
+                            900: '#312e81',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS (Tailwind Bridge & Component Enhancements) -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    {% block extra_css %}{% endblock %}
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+    <div id="wrapper" class="flex flex-1 min-h-screen w-full relative">
+        <!-- Sidebar Overlay (Mobile) -->
+        <div id="sidebarOverlay" class="fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-40 hidden transition-opacity lg:hidden"></div>
+
+        <!-- Sidebar (Tailwind Deep Midnight) -->
+        <aside id="sidebar" class="w-64 bg-slate-950 border-r border-slate-800 text-slate-300 flex flex-col z-50 fixed inset-y-0 left-0 lg:static -translate-x-full lg:translate-x-0 transition-all duration-300 ease-in-out shadow-2xl lg:shadow-none">
+            <!-- Sidebar Header -->
+            <div class="sidebar-header h-16 flex items-center justify-between px-5 bg-slate-950/90 border-b border-slate-800/80 shrink-0">
+                <a href="{{ url_for('dashboard.index') }}" class="brand-title flex items-center gap-2.5 text-white font-bold tracking-tight text-base group">
+                    <div class="w-8 h-8 rounded-xl bg-gradient-to-tr from-indigo-600 via-indigo-500 to-violet-600 flex items-center justify-center text-white shadow-md shadow-indigo-500/25 group-hover:scale-105 transition-transform">
+                        <i class="bi bi-cpu-fill text-sm"></i>
+                    </div>
+                    <span class="brand-text text-white font-black tracking-tight text-base">Nexus<span class="text-indigo-400 font-extrabold">Rank</span></span>
+                </a>
+                <span class="brand-badge text-[10px] font-bold px-2 py-0.5 rounded-md bg-indigo-600/30 text-indigo-300 border border-indigo-500/30 tracking-wider shadow-xs">AI CORE</span>
+            </div>
+
+            <!-- Sidebar Navigation Menu -->
+            <nav class="sidebar-menu flex-1 overflow-y-auto py-4 px-3 space-y-1">
+                <div class="menu-category-header px-3 pt-2 pb-1 text-[10px] font-bold tracking-wider text-slate-500 uppercase">Menu Utama</div>
+
+                <!-- 1. Dashboard -->
+                <a href="{{ url_for('dashboard.index') }}" 
+                   class="sidebar-nav-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all {% if request.endpoint == 'dashboard.index' %}active bg-gradient-to-r from-indigo-600/25 via-indigo-600/10 to-transparent text-white font-semibold border-l-2 border-indigo-400 pl-3 shadow-xs{% else %}text-slate-400 hover:text-white hover:bg-slate-900/80{% endif %}">
+                    <i class="bi bi-grid-1x2-fill text-base w-5 text-center shrink-0 {% if request.endpoint == 'dashboard.index' %}text-indigo-400{% endif %}"></i>
+                    <span class="nav-text">Dashboard</span>
+                </a>
+
+                <!-- 2. Web Crawling -->
+                <a href="{{ url_for('crawling.index') }}" 
+                   class="sidebar-nav-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all {% if request.endpoint and request.endpoint.startswith('crawling.') %}active bg-gradient-to-r from-indigo-600/25 via-indigo-600/10 to-transparent text-white font-semibold border-l-2 border-indigo-400 pl-3 shadow-xs{% else %}text-slate-400 hover:text-white hover:bg-slate-900/80{% endif %}">
+                    <i class="bi bi-radar text-base w-5 text-center shrink-0 {% if request.endpoint and request.endpoint.startswith('crawling.') %}text-indigo-400{% endif %}"></i>
+                    <span class="nav-text">Web Crawling</span>
+                </a>
+
+                <!-- 3. Data Website -->
+                <a href="{{ url_for('pages.index') }}" 
+                   class="sidebar-nav-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all {% if request.endpoint and request.endpoint.startswith('pages.') %}active bg-gradient-to-r from-indigo-600/25 via-indigo-600/10 to-transparent text-white font-semibold border-l-2 border-indigo-400 pl-3 shadow-xs{% else %}text-slate-400 hover:text-white hover:bg-slate-900/80{% endif %}">
+                    <i class="bi bi-window-stack text-base w-5 text-center shrink-0 {% if request.endpoint and request.endpoint.startswith('pages.') %}text-indigo-400{% endif %}"></i>
+                    <span class="nav-text">Data Website</span>
+                </a>
+
+                <div class="menu-category-header px-3 pt-4 pb-1 text-[10px] font-bold tracking-wider text-slate-500 uppercase">Analisis Graf</div>
+
+                <!-- 4. Graph Visualization -->
+                <a href="{{ url_for('graph.index') }}" 
+                   class="sidebar-nav-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all {% if request.endpoint == 'graph.index' %}active bg-gradient-to-r from-indigo-600/25 via-indigo-600/10 to-transparent text-white font-semibold border-l-2 border-indigo-400 pl-3 shadow-xs{% else %}text-slate-400 hover:text-white hover:bg-slate-900/80{% endif %}">
+                    <i class="bi bi-diagram-3-fill text-base w-5 text-center shrink-0 {% if request.endpoint == 'graph.index' %}text-indigo-400{% endif %}"></i>
+                    <span class="nav-text">Graph Visualization</span>
+                </a>
+
+                <!-- 5. Adjacency Matrix -->
+                <a href="{{ url_for('graph.matrix') }}" 
+                   class="sidebar-nav-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all {% if request.endpoint == 'graph.matrix' %}active bg-gradient-to-r from-indigo-600/25 via-indigo-600/10 to-transparent text-white font-semibold border-l-2 border-indigo-400 pl-3 shadow-xs{% else %}text-slate-400 hover:text-white hover:bg-slate-900/80{% endif %}">
+                    <i class="bi bi-grid-3x3-gap-fill text-base w-5 text-center shrink-0 {% if request.endpoint == 'graph.matrix' %}text-indigo-400{% endif %}"></i>
+                    <span class="nav-text">Adjacency Matrix</span>
+                </a>
+
+                <!-- 6. Graph Analysis -->
+                <a href="{{ url_for('analysis.graph') }}" 
+                   class="sidebar-nav-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all {% if request.endpoint == 'analysis.graph' %}active bg-gradient-to-r from-indigo-600/25 via-indigo-600/10 to-transparent text-white font-semibold border-l-2 border-indigo-400 pl-3 shadow-xs{% else %}text-slate-400 hover:text-white hover:bg-slate-900/80{% endif %}">
+                    <i class="bi bi-graph-up-arrow text-base w-5 text-center shrink-0 {% if request.endpoint == 'analysis.graph' %}text-indigo-400{% endif %}"></i>
+                    <span class="nav-text">Graph Analysis</span>
+                </a>
+
+                <div class="menu-category-header px-3 pt-4 pb-1 text-[10px] font-bold tracking-wider text-slate-500 uppercase">Algoritma &amp; Hasil</div>
+
+                <!-- 7. PageRank Analysis -->
+                <a href="{{ url_for('pagerank.index') }}" 
+                   class="sidebar-nav-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all {% if request.endpoint == 'pagerank.index' %}active bg-gradient-to-r from-indigo-600/25 via-indigo-600/10 to-transparent text-white font-semibold border-l-2 border-indigo-400 pl-3 shadow-xs{% else %}text-slate-400 hover:text-white hover:bg-slate-900/80{% endif %}">
+                    <i class="bi bi-award-fill text-base w-5 text-center shrink-0 {% if request.endpoint == 'pagerank.index' %}text-indigo-400{% endif %}"></i>
+                    <span class="nav-text">PageRank Analysis</span>
+                </a>
+
+                <!-- 8. Top 10 Ranking -->
+                <a href="{{ url_for('pagerank.top10') }}" 
+                   class="sidebar-nav-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all {% if request.endpoint == 'pagerank.top10' %}active bg-gradient-to-r from-indigo-600/25 via-indigo-600/10 to-transparent text-white font-semibold border-l-2 border-indigo-400 pl-3 shadow-xs{% else %}text-slate-400 hover:text-white hover:bg-slate-900/80{% endif %}">
+                    <i class="bi bi-trophy-fill text-base w-5 text-center shrink-0 {% if request.endpoint == 'pagerank.top10' %}text-indigo-400{% endif %}"></i>
+                    <span class="nav-text">Top 10 Ranking</span>
+                </a>
+
+                <!-- 9. Download Results -->
+                <a href="{{ url_for('analysis.download') }}" 
+                   class="sidebar-nav-item flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm font-medium transition-all {% if request.endpoint == 'analysis.download' %}active bg-gradient-to-r from-indigo-600/25 via-indigo-600/10 to-transparent text-white font-semibold border-l-2 border-indigo-400 pl-3 shadow-xs{% else %}text-slate-400 hover:text-white hover:bg-slate-900/80{% endif %}">
+                    <i class="bi bi-cloud-arrow-down-fill text-base w-5 text-center shrink-0 {% if request.endpoint == 'analysis.download' %}text-indigo-400{% endif %}"></i>
+                    <span class="nav-text">Download Results</span>
+                </a>
+            </nav>
+
+            <!-- Sidebar Footer Status -->
+            <div class="p-3 border-t border-slate-800/80 bg-slate-950/60 text-center shrink-0">
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-medium">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    <span>MySQL Aktif (3306)</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <div id="content" class="flex-1 flex flex-col min-w-0 bg-slate-50/70">
+            <!-- Top Navbar (Tailwind Glassmorphic) -->
+            <header class="top-navbar h-16 bg-white/90 backdrop-blur-md border-b border-slate-200/80 px-4 md:px-6 flex items-center justify-between sticky top-0 z-30 shadow-xs">
+                <div class="flex items-center gap-3">
+                    <button id="sidebarToggle" class="navbar-toggle-btn p-2 text-slate-600 hover:text-slate-900 hover:bg-slate-100 rounded-xl transition-colors" aria-label="Toggle Sidebar">
+                        <i class="bi bi-list text-xl"></i>
+                    </button>
+                    <div>
+                        <h1 class="navbar-page-title text-lg md:text-xl font-extrabold text-slate-900 tracking-tight mb-0">
+                            {% block page_title %}Dashboard{% endblock %}
+                        </h1>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-2 md:gap-3">
+                    <span class="hidden md:inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200/60 shadow-xs">
+                        <i class="bi bi-link-45deg text-indigo-600"></i>
+                        <span>Seed: trunojoyo.ac.id</span>
+                    </span>
+                    <a href="https://github.com/silviarenatasuwandi/UAS_PPW" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl text-xs font-semibold text-slate-700 bg-white border border-slate-200 hover:bg-slate-50 hover:border-slate-300 transition-colors shadow-xs">
+                        <i class="bi bi-github text-sm"></i>
+                        <span class="hidden sm:inline">GitHub</span>
+                    </a>
+                </div>
+            </header>
+
+            <!-- Main Content Container -->
+            <main class="main-content flex-1 p-4 md:p-6 lg:p-8">
+                <!-- Flash Messages with Tailwind Alerts -->
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                    {% if messages %}
+                        <div class="space-y-3 mb-6">
+                            {% for category, message in messages %}
+                                <div class="p-4 rounded-xl border flex items-center gap-3 text-sm font-medium shadow-xs {% if category == 'success' %}bg-emerald-50 border-emerald-200 text-emerald-800{% elif category == 'info' %}bg-indigo-50 border-indigo-200 text-indigo-800{% elif category == 'warning' %}bg-amber-50 border-amber-200 text-amber-800{% else %}bg-rose-50 border-rose-200 text-rose-800{% endif %}" role="alert">
+                                    {% if category == 'success' %}
+                                        <i class="bi bi-check-circle-fill text-emerald-600 text-lg shrink-0"></i>
+                                    {% elif category == 'info' %}
+                                        <i class="bi bi-info-circle-fill text-indigo-600 text-lg shrink-0"></i>
+                                    {% elif category == 'warning' %}
+                                        <i class="bi bi-exclamation-triangle-fill text-amber-600 text-lg shrink-0"></i>
+                                    {% else %}
+                                        <i class="bi bi-x-circle-fill text-rose-600 text-lg shrink-0"></i>
+                                    {% endif %}
+                                    <div class="flex-1">{{ message }}</div>
+                                    <button type="button" class="text-slate-400 hover:text-slate-700 p-1 rounded-md" onclick="this.parentElement.remove()" aria-label="Close">
+                                        <i class="bi bi-x text-lg"></i>
+                                    </button>
+                                </div>
+                            {% endfor %}
+                        </div>
+                    {% endif %}
+                {% endwith %}
+
+                <!-- Page Content Block -->
+                {% block content %}{% endblock %}
+            </main>
+
+            <!-- Footer (Tailwind Clean) -->
+            <footer class="py-4 px-6 bg-white border-t border-slate-200/80 text-xs text-slate-500 flex flex-col md:flex-row justify-between items-center gap-2 mt-auto">
+                <div>
+                    <strong class="text-slate-800 font-bold">NexusRank Engine</strong> &copy; 2026 &mdash; Pengolahan dan Penelusuran Web (Universitas Trunojoyo Madura)
+                </div>
+                <div class="flex items-center gap-2 text-slate-400">
+                    <span class="inline-block w-1.5 h-1.5 rounded-full bg-indigo-500"></span>
+                    <span>Metode: BFS Crawler &amp; NetworkX PageRank</span>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle (for modal/dropdown support if referenced) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+    {% block extra_js %}{% endblock %}
+</body>
+</html>

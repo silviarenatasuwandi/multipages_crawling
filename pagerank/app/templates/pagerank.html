@@ -1,0 +1,459 @@
+{% extends "base.html" %}
+
+{% block title %}PageRank Analysis{% endblock %}
+{% block page_title %}Analisis Perankingan PageRank{% endblock %}
+
+{% block extra_css %}
+<style>
+    .chart-container-pr {
+        position: relative;
+        height: 260px;
+        width: 100%;
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8">
+    <!-- Kolom Kiri: Form Konfigurasi Parameter PageRank (Span 4) -->
+    <div class="lg:col-span-4 space-y-6">
+        <div class="card-custom">
+            <div class="card-custom-header">
+                <h3 class="card-custom-title">
+                    <i class="bi bi-sliders2 text-indigo-600"></i>
+                    <span>Parameter Algoritma PageRank</span>
+                </h3>
+            </div>
+            <div class="card-custom-body">
+                <form id="pagerankConfigForm" method="POST" action="{{ url_for('pagerank.calculate') }}" class="space-y-4">
+                    <!-- Pilih Sesi -->
+                    <div>
+                        <label for="session_id" class="form-label">Pilih Sesi Crawling</label>
+                        <select name="session_id" id="session_id" class="form-select" onchange="window.location.href='{{ url_for('pagerank.index') }}?session_id=' + this.value">
+                            {% if not sessions %}
+                                <option value="">Belum Ada Sesi Tersedia</option>
+                            {% else %}
+                                {% for s in sessions %}
+                                    <option value="{{ s.id }}" {% if current_session and current_session.id == s.id %}selected{% endif %}>
+                                        Sesi #{{ s.id }} ({{ s.total_crawled }} halaman - {{ s.status|upper }})
+                                    </option>
+                                {% endfor %}
+                            {% endif %}
+                        </select>
+                    </div>
+
+                    <!-- 1. Damping Factor -->
+                    <div>
+                        <label for="damping_factor" class="form-label">
+                            Damping Factor (&alpha; / $d$) <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="number" 
+                               class="form-control" 
+                               id="damping_factor" 
+                               name="damping_factor" 
+                               step="0.01" 
+                               min="0.01" 
+                               max="0.99" 
+                               value="{{ stats.damping_factor if stats and stats.has_results else '0.85' }}" 
+                               required>
+                        <p class="form-text">Probabilitas pengguna acak terus mengeklik link (standar: 0.85).</p>
+                    </div>
+
+                    <!-- 2. Maksimal Iterasi -->
+                    <div>
+                        <label for="max_iterations" class="form-label">
+                            Maksimal Iterasi <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="number" 
+                               class="form-control" 
+                               id="max_iterations" 
+                               name="max_iterations" 
+                               min="1" 
+                               max="1000" 
+                               value="100" 
+                               required>
+                        <p class="form-text">Batas maksimum iterasi power iteration (standar: 100).</p>
+                    </div>
+
+                    <!-- 3. Tolerance -->
+                    <div>
+                        <label for="tolerance" class="form-label">
+                            Toleransi Konvergensi (&epsilon;) <span class="text-rose-500">*</span>
+                        </label>
+                        <input type="text" 
+                               class="form-control font-mono" 
+                               id="tolerance" 
+                               name="tolerance" 
+                               value="0.000001" 
+                               required>
+                        <p class="form-text">Batas ambang selisih skor antar-iterasi ($1 \times 10^{-6}$).</p>
+                    </div>
+
+                    <!-- Tombol Hitung -->
+                    <button type="submit" class="btn btn-primary w-full py-2.5 shadow-xs flex items-center justify-center gap-2">
+                        <i class="bi bi-calculator"></i>
+                        <span>Hitung PageRank</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Info Formula PageRank -->
+        <div class="card-custom">
+            <div class="card-custom-header">
+                <h3 class="card-custom-title">
+                    <i class="bi bi-lightbulb text-amber-500"></i>
+                    <span>Formula PageRank Standar</span>
+                </h3>
+            </div>
+            <div class="card-custom-body text-slate-600 text-xs leading-relaxed space-y-3">
+                <div class="p-3 border border-slate-200 rounded-lg bg-slate-50 font-mono text-center text-slate-800 text-[13px] font-semibold">
+                    PR(u) = (1-d)/N + d &times; &sum; (PR(v) / Out(v))
+                </div>
+                <p>
+                    Nilai PageRank merepresentasikan otoritas halaman individual berdasarkan struktur hyperlink berarah (directed graph) yang masuk dari halaman lain yang juga memiliki bobot otoritas.
+                </p>
+                <p class="text-slate-500">
+                    Dangling nodes (halaman tanpa hyperlink keluar) didistribusikan secara proporsional ke seluruh node jaringan ($\sum PR = 1.0$).
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kolom Kanan: Ringkasan Hasil, Visualisasi Chart, dan Tabel Hasil (Span 8) -->
+    <div class="lg:col-span-8 space-y-6">
+        {% if stats and stats.has_results %}
+            <!-- B. RINGKASAN HASIL PERHITUNGAN PAGERANK (4 KARTU STAT UTAMA) -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <!-- 1. Total Nodes -->
+                <div class="stat-card stat-navy">
+                    <div class="stat-label">Total Halaman (N)</div>
+                    <div class="stat-value text-slate-900">{{ stats.total_nodes }}</div>
+                    <p class="stat-desc">Halaman Sukses Terhitung</p>
+                    <i class="bi bi-file-earmark-text-fill stat-icon"></i>
+                </div>
+
+                <!-- 2. Damping Factor -->
+                <div class="stat-card stat-primary">
+                    <div class="stat-label">Damping Factor</div>
+                    <div class="stat-value text-blue-600">{{ stats.damping_factor }}</div>
+                    <p class="stat-desc">Parameter Redaman (&alpha;)</p>
+                    <i class="bi bi-percent stat-icon"></i>
+                </div>
+
+                <!-- 3. Aktual Iterasi -->
+                <div class="stat-card stat-success">
+                    <div class="stat-label">Iterasi Aktual</div>
+                    <div class="stat-value text-emerald-600">{{ stats.iterations }}</div>
+                    <p class="stat-desc">Langkah Konvergensi</p>
+                    <i class="bi bi-arrow-repeat stat-icon"></i>
+                </div>
+
+                <!-- 4. Total Skor Sum PR -->
+                <div class="stat-card stat-accent">
+                    <div class="stat-label">Total Skor (&sum; PR)</div>
+                    <div class="stat-value text-sky-600 font-mono">{{ "%.4f"|format(stats.sum_scores) }}</div>
+                    <p class="stat-desc">Stokastik (~ 1.0)</p>
+                    <i class="bi bi-pie-chart-fill stat-icon"></i>
+                </div>
+            </div>
+
+            <!-- Detail Statistik Skor (Grid 4) -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                <div class="p-3 border border-slate-200 rounded-xl bg-white text-center shadow-2xs">
+                    <span class="text-xs text-slate-500 font-semibold block mb-0.5">Skor Tertinggi (#1):</span>
+                    <strong class="text-blue-600 font-mono text-sm">{{ "%.6f"|format(stats.max_score) }}</strong>
+                </div>
+                <div class="p-3 border border-slate-200 rounded-xl bg-white text-center shadow-2xs">
+                    <span class="text-xs text-slate-500 font-semibold block mb-0.5">Skor Terendah:</span>
+                    <strong class="text-slate-700 font-mono text-sm">{{ "%.6f"|format(stats.min_score) }}</strong>
+                </div>
+                <div class="p-3 border border-slate-200 rounded-xl bg-white text-center shadow-2xs">
+                    <span class="text-xs text-slate-500 font-semibold block mb-0.5">Rata-Rata Skor (1/N):</span>
+                    <strong class="text-emerald-600 font-mono text-sm">{{ "%.6f"|format(stats.avg_score) }}</strong>
+                </div>
+                <div class="p-3 border border-slate-200 rounded-xl bg-white text-center shadow-2xs flex flex-col justify-center items-center">
+                    <span class="text-xs text-slate-500 font-semibold block mb-0.5">Status Konvergensi:</span>
+                    <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                        <i class="bi bi-check-circle-fill text-[10px]"></i> Konvergen
+                    </span>
+                </div>
+            </div>
+
+            <!-- D. VISUALISASI CHART.JS (Grid 2 Kolom) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- 1. Distribusi Skor PageRank -->
+                <div class="card-custom mb-0 flex flex-col">
+                    <div class="card-custom-header">
+                        <h4 class="card-custom-title text-sm">
+                            <i class="bi bi-bar-chart-fill text-blue-600"></i>
+                            <span>Distribusi Skor PageRank</span>
+                        </h4>
+                        <span class="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-semibold bg-blue-50 text-blue-700 border border-blue-200">
+                            Histogram
+                        </span>
+                    </div>
+                    <div class="card-custom-body flex-1 flex flex-col">
+                        <div class="chart-container-pr flex-1">
+                            <canvas id="scoreDistributionChart"></canvas>
+                        </div>
+                        <p class="text-xs text-slate-400 text-center mt-3 mb-0">
+                            Rentang Interval Skor PageRank vs Frekuensi Halaman
+                        </p>
+                    </div>
+                </div>
+
+                <!-- 2. Perbandingan Skor Top 10 Halaman -->
+                <div class="card-custom mb-0 flex flex-col">
+                    <div class="card-custom-header">
+                        <h4 class="card-custom-title text-sm">
+                            <i class="bi bi-trophy-fill text-amber-500"></i>
+                            <span>Perbandingan Top 10 Halaman</span>
+                        </h4>
+                        <a href="{{ url_for('pagerank.top10', session_id=current_session.id) }}" class="text-xs font-semibold text-blue-600 hover:text-blue-800 flex items-center gap-1">
+                            <span>Leaderboard</span>
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="card-custom-body flex-1 flex flex-col">
+                        <div class="chart-container-pr flex-1">
+                            <canvas id="top10ComparisonChart"></canvas>
+                        </div>
+                        <p class="text-xs text-slate-400 text-center mt-3 mb-0">
+                            10 Halaman dengan Otoritas Hyperlink Tertinggi
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- C. TABEL HASIL PAGERANK -->
+            <div class="card-custom mb-0">
+                <div class="card-custom-header flex flex-col md:flex-row justify-between items-start md:items-center gap-3">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-8 h-8 rounded-lg bg-amber-50 border border-amber-200 text-amber-600 flex items-center justify-center shrink-0">
+                            <i class="bi bi-trophy-fill text-base"></i>
+                        </div>
+                        <div>
+                            <h3 class="card-custom-title text-base mb-0">Tabel Hasil Perankingan Halaman Website</h3>
+                            <p class="text-xs text-slate-400 mb-0">
+                                Menampilkan {{ pagerank_results|length }} halaman terurut berdasarkan skor PageRank
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-2.5 w-full md:w-auto">
+                        <!-- Pencarian Client-Side -->
+                        <div class="relative flex-1 md:w-48">
+                            <input type="text" id="prTableSearch" class="form-control pl-8 text-xs py-1.5" placeholder="Cari URL/Judul...">
+                            <i class="bi bi-search absolute left-2.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                        </div>
+
+                        <!-- Pengurutan Server-Side -->
+                        <form method="GET" action="{{ url_for('pagerank.index') }}" class="flex items-center gap-1.5">
+                            <input type="hidden" name="session_id" value="{{ current_session.id }}">
+                            <select name="sort_by" class="form-select text-xs py-1.5" onchange="this.form.submit()" style="width: auto;">
+                                <option value="ranking" {% if current_sort == 'ranking' %}selected{% endif %}>Ranking Tertinggi</option>
+                                <option value="score_asc" {% if current_sort == 'score_asc' %}selected{% endif %}>Skor Terendah</option>
+                                <option value="url" {% if current_sort == 'url' %}selected{% endif %}>URL (A-Z)</option>
+                                <option value="title" {% if current_sort == 'title' %}selected{% endif %}>Judul (A-Z)</option>
+                            </select>
+                        </form>
+
+                        <!-- Tombol Ekspor CSV -->
+                        <a href="{{ url_for('analysis.download_file', file_type='pagerank', session_id=current_session.id) }}" class="btn btn-sm btn-outline-secondary flex items-center gap-1.5 shadow-2xs">
+                            <i class="bi bi-download"></i>
+                            <span>Ekspor CSV</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="card-custom-body p-0">
+                    <div class="overflow-x-auto max-h-[540px]">
+                        <table class="table-custom mb-0" id="pagerankResultsTable">
+                            <thead class="sticky top-0 shadow-2xs z-10">
+                                <tr>
+                                    <th style="width: 80px;" class="text-center">Ranking</th>
+                                    <th style="width: 80px;">Page ID</th>
+                                    <th>URL &amp; Judul Halaman</th>
+                                    <th>Domain</th>
+                                    <th class="text-right" style="width: 150px;">Skor PageRank</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                {% for r in pagerank_results %}
+                                    <tr class="hover:bg-slate-50/80 transition-colors">
+                                        <td class="text-center">
+                                            {% if r.ranking_position == 1 %}
+                                                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-300">
+                                                    <i class="bi bi-trophy-fill mr-1 text-[10px]"></i>#1
+                                                </span>
+                                            {% elif r.ranking_position == 2 %}
+                                                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-slate-200 text-slate-800 border border-slate-300">
+                                                    <i class="bi bi-award-fill mr-1 text-[10px]"></i>#2
+                                                </span>
+                                            {% elif r.ranking_position == 3 %}
+                                                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-sky-100 text-sky-800 border border-sky-300">
+                                                    <i class="bi bi-award mr-1 text-[10px]"></i>#3
+                                                </span>
+                                            {% else %}
+                                                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-medium bg-slate-100 text-slate-600 border border-slate-200">
+                                                    #{{ r.ranking_position or loop.index }}
+                                                </span>
+                                            {% endif %}
+                                        </td>
+                                        <td>
+                                            <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-mono bg-slate-100 text-slate-700">
+                                                #{{ r.page_id }}
+                                            </span>
+                                        </td>
+                                        <td>
+                                            <div class="font-medium text-slate-800 truncate max-w-[340px]" title="{{ r.page.title if r.page else '-' }}">
+                                                {{ r.page.title if r.page and r.page.title else 'Tanpa Judul' }}
+                                            </div>
+                                            <a href="{{ r.page.url if r.page else '#' }}" target="_blank" rel="noopener noreferrer" class="text-xs text-slate-400 hover:text-blue-600 truncate block max-w-[340px]" title="{{ r.page.url if r.page else '' }}">
+                                                {{ r.page.url if r.page else '-' }}
+                                            </a>
+                                        </td>
+                                        <td>
+                                            <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-slate-100 text-slate-700 border border-slate-200">
+                                                {{ r.page.domain if r.page else '-' }}
+                                            </span>
+                                        </td>
+                                        <td class="text-right font-mono font-bold text-blue-600 text-sm">
+                                            {{ "%.8f"|format(r.pagerank_score) }}
+                                        </td>
+                                    </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        {% else %}
+            <!-- Empty State jika sesi belum dihitung PageRank-nya -->
+            <div class="card-custom mb-0">
+                <div class="card-custom-body">
+                    <div class="empty-state">
+                        <i class="bi bi-award empty-state-icon text-amber-500"></i>
+                        <h4 class="empty-state-title">Belum Ada Hasil PageRank untuk Sesi Ini</h4>
+                        <p class="empty-state-desc">
+                            {% if current_session %}
+                                Sesi crawling #{{ current_session.id }} memiliki {{ current_session.total_crawled }} halaman ter-crawl, namun skor PageRank belum dihitung. Silakan klik tombol <strong>"Hitung PageRank"</strong> pada formulir di sebelah kiri.
+                            {% else %}
+                                Belum ada data sesi crawling di database MySQL. Jalankan proses crawling terlebih dahulu.
+                            {% endif %}
+                        </p>
+                    </div>
+                </div>
+            </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<!-- Pustaka Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+
+{% if stats and stats.has_results %}
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const distData = {{ stats.distribution_chart | tojson }};
+        const top10Data = {{ stats.top10_chart | tojson }};
+
+        // 1. Chart Distribusi Skor PageRank (Histogram Bar Chart)
+        const ctxDist = document.getElementById('scoreDistributionChart');
+        if (ctxDist && distData.labels.length > 0) {
+            new Chart(ctxDist, {
+                type: 'bar',
+                data: {
+                    labels: distData.labels,
+                    datasets: [{
+                        label: 'Jumlah Halaman',
+                        data: distData.data,
+                        backgroundColor: 'rgba(37, 99, 235, 0.75)',
+                        borderColor: '#1d4ed8',
+                        borderWidth: 1,
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false }
+                    },
+                    scales: {
+                        x: {
+                            title: { display: true, text: 'Interval Skor PageRank', color: '#64748b' },
+                            grid: { display: false },
+                            ticks: { color: '#64748b', font: { size: 10 } }
+                        },
+                        y: {
+                            title: { display: true, text: 'Frekuensi Halaman', color: '#64748b' },
+                            beginAtZero: true,
+                            ticks: { precision: 0, color: '#64748b' },
+                            grid: { color: '#f1f5f9' }
+                        }
+                    }
+                }
+            });
+        }
+
+        // 2. Chart Perbandingan Top 10 Halaman (Horizontal Bar Chart)
+        const ctxTop10 = document.getElementById('top10ComparisonChart');
+        if (ctxTop10 && top10Data.labels.length > 0) {
+            new Chart(ctxTop10, {
+                type: 'bar',
+                data: {
+                    labels: top10Data.labels,
+                    datasets: [{
+                        label: 'Skor PageRank',
+                        data: top10Data.data,
+                        backgroundColor: 'rgba(245, 158, 11, 0.8)',
+                        borderColor: '#d97706',
+                        borderWidth: 1,
+                        borderRadius: 4
+                    }]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: {
+                        legend: { display: false }
+                    },
+                    scales: {
+                        x: {
+                            title: { display: true, text: 'Skor PageRank', color: '#64748b' },
+                            beginAtZero: true,
+                            ticks: { color: '#64748b' },
+                            grid: { color: '#f1f5f9' }
+                        },
+                        y: {
+                            grid: { display: false },
+                            ticks: { color: '#475569', font: { size: 10 } }
+                        }
+                    }
+                }
+            });
+        }
+
+        // Filter Pencarian Client-Side pada Tabel Hasil PageRank
+        const searchInput = document.getElementById('prTableSearch');
+        const table = document.getElementById('pagerankResultsTable');
+        if (searchInput && table) {
+            searchInput.addEventListener('input', function() {
+                const query = this.value.toLowerCase().trim();
+                const rows = table.querySelectorAll('tbody tr');
+                rows.forEach(function(row) {
+                    const text = row.textContent.toLowerCase();
+                    row.style.display = text.includes(query) ? '' : 'none';
+                });
+            });
+        }
+    });
+</script>
+{% endif %}
+{% endblock %}

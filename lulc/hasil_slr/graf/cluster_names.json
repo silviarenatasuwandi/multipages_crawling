@@ -1,0 +1,37 @@
+{
+  "kositasi": {
+    "1": "Algoritma ML Klasik (RF, KNN, SVM)",
+    "2": "Klasifikasi LULC Berbasis Machine Learning",
+    "3": "Validasi Akurasi, Deep Learning & Vegetasi",
+    "4": "Indeks Spektral (NDBI, NDWI) & Misi Sentinel-2",
+    "5": "Fondasi Random Forest & SVM Remote Sensing",
+    "6": "Google Earth Engine (GEE) & Geo-Big Data",
+    "7": "Pemetaan Tutupan Lahan & Ekosistem",
+    "8": "Review LULC Sentinel-2 & Koreksi Atmosfer",
+    "9": "Analisis Perubahan Lahan & Lingkungan"
+  },
+  "kopling": {
+    "1": "LULC Multi-Temporal & Google Earth Engine",
+    "2": "Pemetaan Hutan & Fusi Data Optik-Radar",
+    "3": "Pemetaan Lahan Perkotaan & Skala Luas",
+    "4": "Explainable & Optimized ML untuk LULC",
+    "5": "Evaluasi Akurasi & Integrasi Multi-Sensor",
+    "6": "Aplikasi Lahan Pertanian & Lingkungan"
+  },
+  "sitasi": {
+    "1": "Explainable ML & Indeks Lahan Terbangun",
+    "2": "Random Forest & Google Earth Engine",
+    "3": "Pemetaan Jenis Tanaman Skala Luas",
+    "4": "Implementasi ML & Data Pendukung",
+    "5": "Deep Learning & CNN pada Citra Sentinel",
+    "6": "Perbandingan Classifier ML untuk LULC",
+    "7": "Komparasi Algoritma ML di GEE",
+    "8": "Klasifikasi Lahan Pertanian & LCLU",
+    "9": "Multi-Temporal & Pemetaan Spesies Hutan",
+    "10": "Resampling & Fusi Data Sentinel-2",
+    "11": "Teori Dasar Random Forests",
+    "12": "Perbandingan Sentinel-2 & Landsat 9",
+    "13": "Indeks Air (NDWI) & Koreksi Atmosfer",
+    "14": "Pemetaan LULC Multi-Sensor Sentinel & Landsat"
+  }
+}

@@ -1,0 +1,274 @@
+{% extends "base.html" %}
+
+{% block title %}Graph Visualization{% endblock %}
+{% block page_title %}Visualisasi Graf Hyperlink Berarah{% endblock %}
+
+{% block content %}
+<div class="space-y-6">
+    <div class="card-custom">
+        <!-- Card Header & Session Filter -->
+        <div class="card-custom-header flex-col md:flex-row gap-3 items-start md:items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-indigo-50 flex items-center justify-center text-indigo-600 shadow-sm border border-indigo-100">
+                    <i class="bi bi-diagram-3-fill text-lg"></i>
+                </div>
+                <div>
+                    <h3 class="card-custom-title text-slate-900 font-bold">Visualisasi Graf Berarah (Directed Graph)</h3>
+                    <p class="text-xs text-slate-500 font-medium">Node: Halaman Web Individual &bull; Edge: Hyperlink Antarhalaman</p>
+                </div>
+            </div>
+
+            <!-- Session Selector -->
+            <form method="GET" action="{{ url_for('graph.index') }}" class="flex items-center gap-2">
+                <label for="session_id" class="text-xs text-slate-500 font-semibold whitespace-nowrap">Pilih Sesi:</label>
+                <select name="session_id" id="session_id" class="border border-slate-300 rounded-lg px-3 py-1.5 text-xs bg-white text-slate-700 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition" onchange="this.form.submit()">
+                    {% if not sessions %}
+                        <option value="">Belum Ada Sesi</option>
+                    {% else %}
+                        {% for s in sessions %}
+                            <option value="{{ s.id }}" {% if current_session and current_session.id == s.id %}selected{% endif %}>
+                                Sesi #{{ s.id }} ({{ s.total_crawled }} hal - {{ s.status|upper }})
+                            </option>
+                        {% endfor %}
+                    {% endif %}
+                </select>
+            </form>
+        </div>
+
+        <div class="p-6">
+            {% if has_graph and stats %}
+                <!-- 1. Statistik Ringkas Graf (Grid 6 Kolom) -->
+                <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 mb-6">
+                    <div class="p-3 border border-slate-200 rounded-xl bg-white text-center shadow-xs hover:border-blue-200 transition">
+                        <div class="text-[11px] font-semibold text-slate-500 tracking-wider uppercase">Total Node (N)</div>
+                        <div class="text-2xl font-black text-blue-600 mt-0.5">{{ stats.total_nodes }}</div>
+                    </div>
+                    <div class="p-3 border border-slate-200 rounded-xl bg-white text-center shadow-xs hover:border-emerald-200 transition">
+                        <div class="text-[11px] font-semibold text-slate-500 tracking-wider uppercase">Directed Edges (E)</div>
+                        <div class="text-2xl font-black text-emerald-600 mt-0.5">{{ stats.total_edges }}</div>
+                    </div>
+                    <div class="p-3 border border-slate-200 rounded-xl bg-white text-center shadow-xs hover:border-rose-200 transition">
+                        <div class="text-[11px] font-semibold text-slate-500 tracking-wider uppercase">Node Terisolasi</div>
+                        <div class="text-2xl font-black text-rose-600 mt-0.5">{{ stats.isolated_nodes }}</div>
+                    </div>
+                    <div class="p-3 border border-slate-200 rounded-xl bg-white text-center shadow-xs hover:border-amber-200 transition">
+                        <div class="text-[11px] font-semibold text-slate-500 tracking-wider uppercase">In / Out Nol</div>
+                        <div class="text-2xl font-black text-amber-600 mt-0.5">{{ stats.in_degree_zero_nodes }} / {{ stats.out_degree_zero_nodes }}</div>
+                    </div>
+                    <div class="p-3 border border-slate-200 rounded-xl bg-white text-center shadow-xs hover:border-sky-200 transition">
+                        <div class="text-[11px] font-semibold text-slate-500 tracking-wider uppercase">Average Degree</div>
+                        <div class="text-2xl font-black text-sky-600 mt-0.5">{{ stats.avg_degree }}</div>
+                    </div>
+                    <div class="p-3 border border-slate-200 rounded-xl bg-white text-center shadow-xs hover:border-indigo-200 transition">
+                        <div class="text-[11px] font-semibold text-slate-500 tracking-wider uppercase">Kerapatan (&rho;)</div>
+                        <div class="text-2xl font-black text-slate-800 mt-0.5">{{ stats.density }}</div>
+                    </div>
+                </div>
+
+                <!-- 2. Kanvas Graf & Panel Inspeksi Node (Grid 12 Kolom) -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                    <!-- Kolom Kiri: Graf Interaktif PyVis (8 Kolom) -->
+                    <div class="lg:col-span-8 flex flex-col">
+                        <div class="border border-slate-800 rounded-xl overflow-hidden shadow-md flex flex-col flex-1">
+                            <div class="bg-slate-900 text-white px-4 py-2.5 flex flex-wrap justify-between items-center border-b border-slate-800 text-xs">
+                                <div class="font-mono flex items-center gap-2">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                                    <i class="bi bi-bezier2 text-blue-400"></i>
+                                    <span class="font-semibold text-slate-200">Kanvas PyVis Interaktif</span>
+                                </div>
+                                <div class="text-slate-400 text-[11px] font-medium">
+                                    Scroll: Zoom &bull; Drag: Pan &bull; Hover: Tooltip
+                                </div>
+                            </div>
+                            <div class="relative bg-slate-950 flex-1 min-h-[520px]">
+                                <iframe src="{{ url_for('graph.pyvis_frame', session_id=current_session.id) }}" 
+                                        class="w-full h-full min-h-[520px] border-none"
+                                        title="Interactive PyVis Graph">
+                                </iframe>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Kolom Kanan: Panel Inspeksi Detail Node (4 Kolom) -->
+                    <div class="lg:col-span-4 flex flex-col">
+                        <div class="border border-slate-200 rounded-xl p-4 bg-white shadow-xs flex flex-col flex-1">
+                            <div class="flex justify-between items-center mb-3 pb-3 border-b border-slate-100">
+                                <h4 class="text-sm font-bold text-slate-800 flex items-center gap-2">
+                                    <i class="bi bi-info-circle-fill text-blue-600"></i>
+                                    Inspeksi Node Halaman
+                                </h4>
+                                <span class="px-2 py-0.5 text-[10px] font-semibold bg-slate-100 text-slate-600 rounded-md">Interaktif</span>
+                            </div>
+
+                            <!-- Pilihan Dropdown Node -->
+                            <div class="mb-4">
+                                <label for="nodeSelectDropdown" class="block text-xs font-semibold text-slate-600 mb-1">Cari / Pilih Node:</label>
+                                <select id="nodeSelectDropdown" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-xs bg-white text-slate-700 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none">
+                                    <option value="">-- Pilih Halaman untuk Diinspeksi --</option>
+                                    {% for nid, nd in nodes_detail.items() %}
+                                        <option value="{{ nid }}">[#{{ nid }}] {{ nd.title[:35] }}</option>
+                                    {% endfor %}
+                                </select>
+                            </div>
+
+                            <!-- Wadah Detail Node -->
+                            <div id="nodeDetailContainer" class="flex-1 overflow-y-auto max-h-[480px]">
+                                <div id="nodeDetailEmpty" class="text-center py-10 text-slate-400">
+                                    <i class="bi bi-cursor text-3xl text-slate-300 mb-2 block"></i>
+                                    <p class="text-xs leading-relaxed max-w-[240px] mx-auto">
+                                        Pilih halaman pada menu dropdown di atas atau klik node pada kanvas untuk melihat rincian tautan masuk dan keluar.
+                                    </p>
+                                </div>
+
+                                <div id="nodeDetailActive" class="d-none space-y-4">
+                                    <!-- Profil Halaman -->
+                                    <div class="p-3 border border-slate-200 rounded-lg bg-slate-50">
+                                        <div class="font-bold text-slate-900 text-xs truncate" id="inspectTitle">-</div>
+                                        <a href="#" target="_blank" id="inspectUrl" class="text-[11px] text-blue-600 hover:underline truncate block my-1">-</a>
+                                        <div class="text-[10px] text-slate-500 flex justify-between font-medium">
+                                            <span id="inspectDomain">Domain: -</span>
+                                            <span id="inspectDepth" class="bg-slate-200 px-1.5 py-0.5 rounded text-slate-700">Depth: 0</span>
+                                        </div>
+                                    </div>
+
+                                    <!-- Counter In/Out Degree -->
+                                    <div class="grid grid-cols-2 gap-2 text-center">
+                                        <div class="p-2.5 border border-blue-100 rounded-lg bg-blue-50/70">
+                                            <div class="text-[10px] font-bold text-blue-700 uppercase tracking-wider">Incoming</div>
+                                            <div class="text-xl font-black text-blue-700" id="inspectInDegree">0</div>
+                                        </div>
+                                        <div class="p-2.5 border border-emerald-100 rounded-lg bg-emerald-50/70">
+                                            <div class="text-[10px] font-bold text-emerald-700 uppercase tracking-wider">Outgoing</div>
+                                            <div class="text-xl font-black text-emerald-700" id="inspectOutDegree">0</div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Daftar Incoming Links -->
+                                    <div>
+                                        <div class="text-xs font-bold text-blue-700 flex items-center gap-1 mb-1.5">
+                                            <i class="bi bi-arrow-down-left"></i>
+                                            <span>Halaman Masuk (Incoming):</span>
+                                        </div>
+                                        <ul id="inspectIncomingList" class="border border-slate-200 rounded-lg divide-y divide-slate-100 text-xs max-h-36 overflow-y-auto bg-white shadow-xs">
+                                        </ul>
+                                    </div>
+
+                                    <!-- Daftar Outgoing Links -->
+                                    <div>
+                                        <div class="text-xs font-bold text-emerald-700 flex items-center gap-1 mb-1.5">
+                                            <i class="bi bi-arrow-up-right"></i>
+                                            <span>Halaman Tujuan (Outgoing):</span>
+                                        </div>
+                                        <ul id="inspectOutgoingList" class="border border-slate-200 rounded-lg divide-y divide-slate-100 text-xs max-h-36 overflow-y-auto bg-white shadow-xs">
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            {% else %}
+                <!-- Empty State Graf Kosong -->
+                <div class="empty-state">
+                    <i class="bi bi-bezier2 empty-state-icon"></i>
+                    <h4 class="empty-state-title">Visualisasi Graf Belum Tersedia</h4>
+                    <p class="empty-state-desc">
+                        {% if current_session %}
+                            Sesi crawling #{{ current_session.id }} belum memiliki halaman yang sukses di-crawl untuk membentuk graf berarah.
+                        {% else %}
+                            Belum ada sesi crawling di database MySQL. Jalankan proses crawling terlebih dahulu.
+                        {% endif %}
+                    </p>
+                    <a href="{{ url_for('crawling.index') }}" class="btn-primary-custom inline-flex items-center gap-2">
+                        <i class="bi bi-play-circle"></i>Ke Menu Web Crawling
+                    </a>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+{% if has_graph and nodes_detail %}
+<script>
+    // Data pemetaan seluruh node dari backend Python Flask
+    const nodesDataMap = {{ nodes_detail | tojson }};
+
+    document.addEventListener('DOMContentLoaded', function() {
+        const selectDropdown = document.getElementById('nodeSelectDropdown');
+        const detailEmpty = document.getElementById('nodeDetailEmpty');
+        const detailActive = document.getElementById('nodeDetailActive');
+
+        const inspectTitle = document.getElementById('inspectTitle');
+        const inspectUrl = document.getElementById('inspectUrl');
+        const inspectDomain = document.getElementById('inspectDomain');
+        const inspectDepth = document.getElementById('inspectDepth');
+        const inspectInDegree = document.getElementById('inspectInDegree');
+        const inspectOutDegree = document.getElementById('inspectOutDegree');
+        const inspectIncomingList = document.getElementById('inspectIncomingList');
+        const inspectOutgoingList = document.getElementById('inspectOutgoingList');
+
+        function displayNodeDetails(nodeId) {
+            const data = nodesDataMap[nodeId];
+            if (!data) {
+                detailEmpty.classList.remove('d-none');
+                detailActive.classList.add('d-none');
+                return;
+            }
+
+            detailEmpty.classList.add('d-none');
+            detailActive.classList.remove('d-none');
+
+            inspectTitle.textContent = data.title || 'Tanpa Judul';
+            inspectTitle.title = data.title || '';
+            inspectUrl.textContent = data.url;
+            inspectUrl.href = data.url;
+            inspectDomain.textContent = 'Domain: ' + (data.domain || '-');
+            inspectDepth.textContent = 'Depth: ' + data.depth;
+            inspectInDegree.textContent = data.in_degree;
+            inspectOutDegree.textContent = data.out_degree;
+
+            // Render Incoming Links
+            inspectIncomingList.innerHTML = '';
+            if (data.incoming.length === 0) {
+                inspectIncomingList.innerHTML = '<li class="p-3 text-slate-400 text-center text-xs">Tidak ada tautan masuk</li>';
+            } else {
+                data.incoming.forEach(function(item) {
+                    const li = document.createElement('li');
+                    li.className = 'p-2 flex items-center gap-2 text-xs hover:bg-slate-50 transition truncate';
+                    li.innerHTML = `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-slate-100 text-slate-600">#${item.id}</span> <a href="${item.url}" target="_blank" class="text-blue-600 hover:underline truncate" title="${item.url}">${item.title || item.url}</a>`;
+                    inspectIncomingList.appendChild(li);
+                });
+            }
+
+            // Render Outgoing Links
+            inspectOutgoingList.innerHTML = '';
+            if (data.outgoing.length === 0) {
+                inspectOutgoingList.innerHTML = '<li class="p-3 text-slate-400 text-center text-xs">Tidak ada tautan keluar</li>';
+            } else {
+                data.outgoing.forEach(function(item) {
+                    const li = document.createElement('li');
+                    li.className = 'p-2 flex items-center gap-2 text-xs hover:bg-slate-50 transition truncate';
+                    li.innerHTML = `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-emerald-700">#${item.id}</span> <a href="${item.url}" target="_blank" class="text-emerald-700 hover:underline truncate" title="${item.url}">${item.title || item.url}</a>`;
+                    inspectOutgoingList.appendChild(li);
+                });
+            }
+        }
+
+        if (selectDropdown) {
+            selectDropdown.addEventListener('change', function() {
+                displayNodeDetails(this.value);
+            });
+
+            // Auto-select node pertama jika ada
+            const firstKey = Object.keys(nodesDataMap)[0];
+            if (firstKey) {
+                selectDropdown.value = firstKey;
+                displayNodeDetails(firstKey);
+            }
+        }
+    });
+</script>
+{% endif %}
+{% endblock %}

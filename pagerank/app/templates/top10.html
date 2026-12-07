@@ -1,0 +1,223 @@
+{% extends "base.html" %}
+
+{% block title %}Top 10 PageRank{% endblock %}
+{% block page_title %}Leaderboard Top 10 Halaman Berbobot Tertinggi{% endblock %}
+
+{% block content %}
+<div class="space-y-6">
+    <div class="card-custom">
+        <!-- Header Toolbar -->
+        <div class="card-custom-header flex-col md:flex-row gap-3 items-start md:items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-amber-50 flex items-center justify-center text-amber-600 shadow-sm border border-amber-200">
+                    <i class="bi bi-trophy-fill text-lg"></i>
+                </div>
+                <div>
+                    <h3 class="card-custom-title text-slate-900 font-bold">Leaderboard Top 10 Halaman Berbobot Tertinggi</h3>
+                    <p class="text-xs text-slate-500 font-medium">Halaman web dengan otoritas hyperlink tertinggi menurut algoritma PageRank</p>
+                </div>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-2">
+                <!-- Session Selector -->
+                <form method="GET" action="{{ url_for('pagerank.top10') }}" class="flex items-center gap-2">
+                    <label for="session_id" class="text-xs text-slate-500 font-semibold whitespace-nowrap">Pilih Sesi:</label>
+                    <select name="session_id" id="session_id" class="border border-slate-300 rounded-lg px-3 py-1.5 text-xs bg-white text-slate-700 shadow-sm focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition" onchange="this.form.submit()">
+                        {% if not sessions %}
+                            <option value="">Belum Ada Sesi</option>
+                        {% else %}
+                            {% for s in sessions %}
+                                <option value="{{ s.id }}" {% if current_session and current_session.id == s.id %}selected{% endif %}>
+                                    Sesi #{{ s.id }} ({{ s.total_crawled }} halaman)
+                                </option>
+                            {% endfor %}
+                        {% endif %}
+                    </select>
+                </form>
+
+                {% if top10_results and current_session %}
+                    <a href="{{ url_for('analysis.download_file', file_type='top10', session_id=current_session.id) }}" class="px-3 py-1.5 rounded-lg border border-amber-500 text-amber-700 hover:bg-amber-500 hover:text-white transition font-semibold text-xs flex items-center gap-1.5 shadow-xs">
+                        <i class="bi bi-file-earmark-arrow-down-fill"></i>
+                        <span>Unduh Top 10 CSV</span>
+                    </a>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="p-6">
+            {% if top10_results %}
+                <!-- PODIUM VISUAL TOP 3 CARDS (Jika ada data) -->
+                {% if top10_results|length >= 3 %}
+                    {% set r1 = top10_results[0] %}
+                    {% set r2 = top10_results[1] %}
+                    {% set r3 = top10_results[2] %}
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+                        <!-- Podium 2: Silver (#2) -->
+                        <div class="border border-slate-200 rounded-2xl p-5 bg-gradient-to-b from-slate-50 to-white shadow-xs relative flex flex-col justify-between hover:shadow-md transition md:order-1">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="px-2.5 py-1 rounded-full text-xs font-black bg-slate-200 text-slate-700 border border-slate-300 flex items-center gap-1.5">
+                                    <i class="bi bi-award-fill text-slate-500"></i> Juara #2
+                                </span>
+                                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider">Perak</span>
+                            </div>
+                            <div class="my-2">
+                                <h4 class="text-xs font-bold text-slate-900 truncate" title="{{ r2.page.title if r2.page else 'Tanpa Judul' }}">
+                                    {{ r2.page.title if r2.page and r2.page.title else 'Tanpa Judul' }}
+                                </h4>
+                                <a href="{{ r2.page.url if r2.page else '#' }}" target="_blank" rel="noopener noreferrer" class="text-[11px] text-indigo-600 hover:underline truncate block my-1" title="{{ r2.page.url if r2.page else '' }}">
+                                    {{ r2.page.url if r2.page else '-' }}
+                                </a>
+                                <div class="text-[10px] text-slate-500 font-medium">Domain: {{ r2.page.domain if r2.page else '-' }}</div>
+                            </div>
+                            <div class="pt-3 border-t border-slate-100 flex items-center justify-between mt-2">
+                                <span class="text-[10px] font-semibold text-slate-400 uppercase">Score PR</span>
+                                <span class="text-base font-black text-slate-800 font-mono">{{ "%.6f"|format(r2.pagerank_score) }}</span>
+                            </div>
+                        </div>
+
+                        <!-- Podium 1: Gold (#1) - Center & Elevated -->
+                        <div class="border-2 border-amber-300 rounded-2xl p-5 bg-gradient-to-b from-amber-50/70 via-white to-white shadow-md relative flex flex-col justify-between hover:shadow-lg transition md:order-2 md:-translate-y-2">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="px-3 py-1 rounded-full text-xs font-black bg-amber-400 text-slate-900 shadow-xs flex items-center gap-1.5">
+                                    <i class="bi bi-trophy-fill text-amber-900"></i> Juara Utama #1
+                                </span>
+                                <span class="text-[10px] font-black text-amber-700 uppercase tracking-wider">Emas</span>
+                            </div>
+                            <div class="my-2">
+                                <h4 class="text-sm font-black text-slate-900 truncate" title="{{ r1.page.title if r1.page else 'Tanpa Judul' }}">
+                                    {{ r1.page.title if r1.page and r1.page.title else 'Tanpa Judul' }}
+                                </h4>
+                                <a href="{{ r1.page.url if r1.page else '#' }}" target="_blank" rel="noopener noreferrer" class="text-xs text-indigo-600 hover:underline truncate block my-1 font-medium" title="{{ r1.page.url if r1.page else '' }}">
+                                    {{ r1.page.url if r1.page else '-' }}
+                                </a>
+                                <div class="text-xs text-slate-500 font-medium">Domain: {{ r1.page.domain if r1.page else '-' }}</div>
+                            </div>
+                            <div class="pt-3 border-t border-amber-100 flex items-center justify-between mt-2">
+                                <span class="text-xs font-bold text-amber-800 uppercase">PageRank Score</span>
+                                <span class="text-xl font-black text-amber-700 font-mono">{{ "%.8f"|format(r1.pagerank_score) }}</span>
+                            </div>
+                        </div>
+
+                        <!-- Podium 3: Bronze (#3) -->
+                        <div class="border border-slate-200 rounded-2xl p-5 bg-gradient-to-b from-orange-50/40 to-white shadow-xs relative flex flex-col justify-between hover:shadow-md transition md:order-3">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="px-2.5 py-1 rounded-full text-xs font-black bg-orange-100 text-orange-800 border border-orange-200 flex items-center gap-1.5">
+                                    <i class="bi bi-award text-orange-600"></i> Juara #3
+                                </span>
+                                <span class="text-[10px] font-bold text-orange-400 uppercase tracking-wider">Perunggu</span>
+                            </div>
+                            <div class="my-2">
+                                <h4 class="text-xs font-bold text-slate-900 truncate" title="{{ r3.page.title if r3.page else 'Tanpa Judul' }}">
+                                    {{ r3.page.title if r3.page and r3.page.title else 'Tanpa Judul' }}
+                                </h4>
+                                <a href="{{ r3.page.url if r3.page else '#' }}" target="_blank" rel="noopener noreferrer" class="text-[11px] text-indigo-600 hover:underline truncate block my-1" title="{{ r3.page.url if r3.page else '' }}">
+                                    {{ r3.page.url if r3.page else '-' }}
+                                </a>
+                                <div class="text-[10px] text-slate-500 font-medium">Domain: {{ r3.page.domain if r3.page else '-' }}</div>
+                            </div>
+                            <div class="pt-3 border-t border-slate-100 flex items-center justify-between mt-2">
+                                <span class="text-[10px] font-semibold text-slate-400 uppercase">Score PR</span>
+                                <span class="text-base font-black text-slate-800 font-mono">{{ "%.6f"|format(r3.pagerank_score) }}</span>
+                            </div>
+                        </div>
+                    </div>
+                {% endif %}
+
+                <!-- Tabel Lengkap 10 Besar -->
+                <div class="border border-slate-200 rounded-2xl overflow-hidden shadow-xs bg-white">
+                    <div class="bg-slate-50 border-b border-slate-200 px-4 py-3 flex justify-between items-center text-xs">
+                        <span class="font-bold text-slate-800 flex items-center gap-1.5">
+                            <i class="bi bi-list-ol text-indigo-600"></i>
+                            Tabel Lengkap Peringkat Top 10
+                        </span>
+                        <span class="px-2 py-0.5 rounded text-[10px] font-semibold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                            Algoritma Power Iteration
+                        </span>
+                    </div>
+
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-xs border-collapse">
+                            <thead class="bg-slate-50 text-slate-600 font-semibold border-b border-slate-200">
+                                <tr>
+                                    <th class="py-3 px-4 w-24 text-center">Peringkat</th>
+                                    <th class="py-3 px-4">Judul &amp; URL Halaman Asli</th>
+                                    <th class="py-3 px-4 w-44">Domain</th>
+                                    <th class="py-3 px-4 text-right w-44 text-indigo-700">PageRank Score</th>
+                                    <th class="py-3 px-4 text-center w-28">Aksi</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                {% for item in top10_results %}
+                                    <tr class="hover:bg-slate-50/80 transition {% if loop.index == 1 %}bg-amber-50/30{% endif %}">
+                                        <td class="py-3 px-4 text-center">
+                                            {% if loop.index == 1 %}
+                                                <span class="inline-flex items-center justify-center gap-1 px-3 py-1 rounded-full text-xs font-black bg-amber-400 text-slate-900 shadow-xs">
+                                                    <i class="bi bi-trophy-fill text-xs"></i>#1
+                                                </span>
+                                            {% elif loop.index == 2 %}
+                                                <span class="inline-flex items-center justify-center gap-1 px-3 py-1 rounded-full text-xs font-bold bg-slate-200 text-slate-800 border border-slate-300">
+                                                    <i class="bi bi-award-fill text-xs"></i>#2
+                                                </span>
+                                            {% elif loop.index == 3 %}
+                                                <span class="inline-flex items-center justify-center gap-1 px-3 py-1 rounded-full text-xs font-bold bg-orange-100 text-orange-800 border border-orange-200">
+                                                    <i class="bi bi-award text-xs"></i>#3
+                                                </span>
+                                            {% else %}
+                                                <span class="px-2.5 py-1 rounded-md text-xs font-bold bg-slate-100 text-slate-700 border border-slate-200 font-mono">
+                                                    #{{ item.ranking_position or loop.index }}
+                                                </span>
+                                            {% endif %}
+                                        </td>
+                                        <td class="py-3 px-4 max-w-md">
+                                            <div class="font-bold text-slate-900 truncate text-xs" title="{{ item.page.title if item.page and item.page.title else 'Tanpa Judul' }}">
+                                                {{ item.page.title if item.page and item.page.title else 'Tanpa Judul' }}
+                                            </div>
+                                            <a href="{{ item.page.url if item.page else '#' }}" target="_blank" rel="noopener noreferrer" class="text-[11px] text-indigo-600 hover:underline truncate block my-0.5" title="{{ item.page.url if item.page else '' }}">
+                                                {{ item.page.url if item.page else '-' }}
+                                            </a>
+                                        </td>
+                                        <td class="py-3 px-4">
+                                            <span class="px-2 py-0.5 rounded text-[11px] font-medium bg-slate-100 text-slate-700 border border-slate-200 truncate inline-block max-w-[150px]">
+                                                {{ item.page.domain if item.page else '-' }}
+                                            </span>
+                                        </td>
+                                        <td class="py-3 px-4 text-right font-mono font-black text-indigo-600 text-xs">
+                                            {{ "%.8f"|format(item.pagerank_score) }}
+                                        </td>
+                                        <td class="py-3 px-4 text-center">
+                                            {% if item.page and item.page.url %}
+                                                <a href="{{ item.page.url }}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-lg border border-indigo-200 text-indigo-700 hover:bg-indigo-50 font-semibold text-[11px] inline-flex items-center gap-1 transition" title="Buka Halaman Asli">
+                                                    <i class="bi bi-box-arrow-up-right"></i>
+                                                    <span>Buka</span>
+                                                </a>
+                                            {% else %}
+                                                <span class="text-slate-400">-</span>
+                                            {% endif %}
+                                        </td>
+                                    </tr>
+                                {% endfor %}
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            {% else %}
+                <!-- Empty State Top 10 -->
+                <div class="empty-state">
+                    <i class="bi bi-trophy empty-state-icon"></i>
+                    <h4 class="empty-state-title">Peringkat Top 10 Belum Tersedia</h4>
+                    <p class="empty-state-desc">
+                        {% if current_session %}
+                            Hasil perankingan Top 10 untuk Sesi #{{ current_session.id }} belum dihitung. Silakan jalankan perhitungan pada menu PageRank Analysis.
+                        {% else %}
+                            Belum ada data sesi crawling di database MySQL. Jalankan proses crawling terlebih dahulu.
+                        {% endif %}
+                    </p>
+                    <a href="{{ url_for('pagerank.index') }}" class="btn-primary-custom inline-flex items-center gap-2">
+                        <i class="bi bi-sliders"></i>Buka Halaman Analisis PageRank
+                    </a>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

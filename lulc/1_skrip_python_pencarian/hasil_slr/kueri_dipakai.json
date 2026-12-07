@@ -1,0 +1,20 @@
+{
+  "tahun_mulai": 2016,
+  "tahun_akhir": 2026,
+  "scopus": "TITLE-ABS-KEY((\"Sentinel-2A\" OR \"Sentinel 2A\") AND (\"land use land cover\" OR \"land use and land cover\" OR \"LULC\" OR \"land cover classification\" OR \"land use classification\" OR \"land cover mapping\" OR \"crop classification\" OR \"crop mapping\" OR \"agricultural land cover\" OR \"agricultural fields\") AND (\"cloud\" OR \"cloud cover\" OR \"cloud detection\" OR \"cloud masking\" OR \"cloud removal\" OR \"cloud reconstruction\" OR \"cloud-free\" OR \"gap filling\" OR \"gap-filling\")) AND (DOCTYPE(ar) OR DOCTYPE(cp)) AND LANGUAGE(english)",
+  "wos": "TS=(\"Sentinel-2A\" OR \"Sentinel 2A\") AND TS=(\"land use land cover\" OR \"land use and land cover\" OR \"LULC\" OR \"land cover classification\" OR \"land use classification\" OR \"land cover mapping\" OR \"crop classification\" OR \"crop mapping\" OR \"agricultural land cover\" OR \"agricultural fields\") AND TS=(\"cloud\" OR \"cloud cover\" OR \"cloud detection\" OR \"cloud masking\" OR \"cloud removal\" OR \"cloud reconstruction\" OR \"cloud-free\" OR \"gap filling\" OR \"gap-filling\")",
+  "sciencedirect": [
+    {
+      "title": "\"Sentinel-2A\" OR \"Sentinel 2A\"",
+      "qs": "(\"land cover classification\" OR \"LULC\" OR \"land use classification\" OR \"crop classification\") AND (\"cloud cover\" OR \"cloud masking\" OR \"cloud removal\")"
+    },
+    {
+      "title": "\"Sentinel-2A\" OR \"Sentinel 2A\"",
+      "qs": "(\"land use land cover\" OR \"land cover mapping\" OR \"crop mapping\" OR \"agricultural land cover\") AND (\"cloud\" OR \"cloud detection\" OR \"cloud-free\")"
+    },
+    {
+      "title": "\"Sentinel-2A\" OR \"Sentinel 2A\"",
+      "qs": "(\"land cover classification\" OR \"crop classification\") AND (\"cloud reconstruction\" OR \"gap filling\" OR \"gap-filling\")"
+    }
+  ]
+}

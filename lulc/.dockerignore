@@ -1,0 +1,23 @@
+# Git / Python cache
+.git
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+
+# Artefak besar yang tidak dibutuhkan dashboard saat runtime
+pdf_artikel/
+1_skrip_python_pencarian/
+2_template_PRISMA/
+hasil_slr/cache/
+hasil_slr/cache_referensi.sqlite
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

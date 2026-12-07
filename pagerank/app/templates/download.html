@@ -1,0 +1,172 @@
+{% extends "base.html" %}
+
+{% block title %}Download Results{% endblock %}
+{% block page_title %}Ekspor dan Unduh Data Hasil Analisis{% endblock %}
+
+{% block content %}
+<div class="space-y-6">
+    <div class="card-custom">
+        <!-- Card Header -->
+        <div class="card-custom-header flex-col md:flex-row gap-3 items-start md:items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-xl bg-indigo-50 flex items-center justify-center text-indigo-600 shadow-sm border border-indigo-100">
+                    <i class="bi bi-cloud-arrow-down-fill text-lg"></i>
+                </div>
+                <div>
+                    <h3 class="card-custom-title text-slate-900 font-bold">Pusat Unduhan Dataset CSV</h3>
+                    <p class="text-xs text-slate-500 font-medium">Ekspor hasil web crawling, adjacency matrix, dan skor PageRank dalam format CSV standar</p>
+                </div>
+            </div>
+
+            <!-- Session Selector -->
+            <form method="GET" action="{{ url_for('analysis.download') }}" class="flex items-center gap-2">
+                <label for="session_id" class="text-xs text-slate-500 font-semibold whitespace-nowrap">Pilih Sesi:</label>
+                <select name="session_id" id="session_id" class="border border-slate-300 rounded-lg px-3 py-1.5 text-xs bg-white text-slate-700 shadow-sm focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none transition" onchange="this.form.submit()">
+                    {% if not sessions %}
+                        <option value="">Belum Ada Sesi</option>
+                    {% else %}
+                        {% for s in sessions %}
+                            <option value="{{ s.id }}" {% if current_session and current_session.id == s.id %}selected{% endif %}>
+                                Sesi #{{ s.id }} ({{ s.total_crawled }} halaman)
+                            </option>
+                        {% endfor %}
+                    {% endif %}
+                </select>
+            </form>
+        </div>
+
+        <div class="p-6">
+            <!-- 4 Kartu Unduhan Dataset (Grid 4 Kolom) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+                <!-- 1. Unduh Data Crawling -->
+                <div class="border border-slate-200 rounded-xl p-5 bg-white shadow-xs flex flex-col hover:border-emerald-300 hover:shadow-md transition">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl flex-shrink-0 border border-emerald-100">
+                            <i class="bi bi-filetype-csv"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-sm font-bold text-slate-800">Data Crawling</h5>
+                            <span class="text-[10px] font-semibold text-emerald-600 uppercase tracking-wider">Halaman Web</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-500 leading-relaxed mb-5 flex-1">
+                        Berisi daftar URL halaman, domain, judul, kode status HTTP, kedalaman BFS, dan status crawling.
+                    </p>
+                    {% if current_session and current_session.total_crawled > 0 %}
+                        <a href="{{ url_for('analysis.download_file', file_type='crawling', session_id=current_session.id) }}" class="w-full py-2 px-3 rounded-lg border border-emerald-600 text-emerald-700 font-semibold text-xs hover:bg-emerald-600 hover:text-white transition flex items-center justify-center gap-2">
+                            <i class="bi bi-download"></i>
+                            <span>Unduh pages.csv</span>
+                        </a>
+                    {% else %}
+                        <button class="w-full py-2 px-3 rounded-lg border border-slate-200 text-slate-400 text-xs font-semibold bg-slate-50 cursor-not-allowed flex items-center justify-center gap-2" disabled>
+                            <i class="bi bi-lock-fill"></i>
+                            <span>Data Belum Ada</span>
+                        </button>
+                    {% endif %}
+                </div>
+
+                <!-- 2. Unduh Hyperlink Relations -->
+                <div class="border border-slate-200 rounded-xl p-5 bg-white shadow-xs flex flex-col hover:border-blue-300 hover:shadow-md transition">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center text-xl flex-shrink-0 border border-blue-100">
+                            <i class="bi bi-filetype-csv"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-sm font-bold text-slate-800">Daftar Hyperlink</h5>
+                            <span class="text-[10px] font-semibold text-blue-600 uppercase tracking-wider">Relasi Edge</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-500 leading-relaxed mb-5 flex-1">
+                        Berisi seluruh relasi hyperlink antar halaman, URL sumber, URL target, dan teks jangkar tautan (*anchor text*).
+                    </p>
+                    {% if current_session and current_session.total_crawled > 0 %}
+                        <a href="{{ url_for('analysis.download_file', file_type='links', session_id=current_session.id) }}" class="w-full py-2 px-3 rounded-lg border border-blue-600 text-blue-700 font-semibold text-xs hover:bg-blue-600 hover:text-white transition flex items-center justify-center gap-2">
+                            <i class="bi bi-download"></i>
+                            <span>Unduh links.csv</span>
+                        </a>
+                    {% else %}
+                        <button class="w-full py-2 px-3 rounded-lg border border-slate-200 text-slate-400 text-xs font-semibold bg-slate-50 cursor-not-allowed flex items-center justify-center gap-2" disabled>
+                            <i class="bi bi-lock-fill"></i>
+                            <span>Data Belum Ada</span>
+                        </button>
+                    {% endif %}
+                </div>
+
+                <!-- 3. Unduh Adjacency Matrix -->
+                <div class="border border-slate-200 rounded-xl p-5 bg-white shadow-xs flex flex-col hover:border-sky-300 hover:shadow-md transition">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-lg bg-sky-50 text-sky-600 flex items-center justify-center text-xl flex-shrink-0 border border-sky-100">
+                            <i class="bi bi-filetype-csv"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-sm font-bold text-slate-800">Adjacency Matrix</h5>
+                            <span class="text-[10px] font-semibold text-sky-600 uppercase tracking-wider">Struktur Matriks</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-500 leading-relaxed mb-5 flex-1">
+                        Matriks keterhubungan N &times; N antar halaman yang ter-crawl lengkap dengan label Node ID dan biner (0 / 1).
+                    </p>
+                    {% if current_session and current_session.total_crawled > 0 %}
+                        <a href="{{ url_for('analysis.download_file', file_type='matrix', session_id=current_session.id) }}" class="w-full py-2 px-3 rounded-lg border border-sky-600 text-sky-700 font-semibold text-xs hover:bg-sky-600 hover:text-white transition flex items-center justify-center gap-2">
+                            <i class="bi bi-download"></i>
+                            <span>Unduh matrix.csv</span>
+                        </a>
+                    {% else %}
+                        <button class="w-full py-2 px-3 rounded-lg border border-slate-200 text-slate-400 text-xs font-semibold bg-slate-50 cursor-not-allowed flex items-center justify-center gap-2" disabled>
+                            <i class="bi bi-lock-fill"></i>
+                            <span>Data Belum Ada</span>
+                        </button>
+                    {% endif %}
+                </div>
+
+                <!-- 4. Unduh Hasil PageRank -->
+                <div class="border border-slate-200 rounded-xl p-5 bg-white shadow-xs flex flex-col hover:border-amber-300 hover:shadow-md transition">
+                    <div class="flex items-center gap-3 mb-3">
+                        <div class="w-10 h-10 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center text-xl flex-shrink-0 border border-amber-100">
+                            <i class="bi bi-trophy"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-sm font-bold text-slate-800">Hasil PageRank</h5>
+                            <span class="text-[10px] font-semibold text-amber-600 uppercase tracking-wider">Perankingan</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-slate-500 leading-relaxed mb-5 flex-1">
+                        Urutan peringkat, skor PageRank per halaman URL, damping factor, dan riwayat iterasi konvergensi.
+                    </p>
+                    {% if pagerank_available %}
+                        <div class="space-y-2">
+                            <a href="{{ url_for('analysis.download_file', file_type='pagerank', session_id=current_session.id) }}" class="w-full py-2 px-3 rounded-lg border border-amber-500 text-amber-700 font-semibold text-xs hover:bg-amber-500 hover:text-white transition flex items-center justify-center gap-2">
+                                <i class="bi bi-download"></i>
+                                <span>Unduh pagerank.csv</span>
+                            </a>
+                            <a href="{{ url_for('analysis.download_file', file_type='top10', session_id=current_session.id) }}" class="w-full py-2 px-3 rounded-lg border border-blue-600 text-blue-700 font-semibold text-xs hover:bg-blue-600 hover:text-white transition flex items-center justify-center gap-2">
+                                <i class="bi bi-trophy-fill"></i>
+                                <span>Unduh top10.csv</span>
+                            </a>
+                        </div>
+                    {% else %}
+                        <button class="w-full py-2 px-3 rounded-lg border border-slate-200 text-slate-400 text-xs font-semibold bg-slate-50 cursor-not-allowed flex items-center justify-center gap-2" disabled>
+                            <i class="bi bi-lock-fill"></i>
+                            <span>Data Belum Ada</span>
+                        </button>
+                    {% endif %}
+                </div>
+            </div>
+
+            <!-- Empty State jika database kosong -->
+            {% if not sessions %}
+                <div class="empty-state mt-8 border-t border-slate-200 pt-8">
+                    <i class="bi bi-cloud-arrow-down empty-state-icon"></i>
+                    <h4 class="empty-state-title">Belum Ada Dataset yang Dapat Diunduh</h4>
+                    <p class="empty-state-desc">
+                        Seluruh berkas CSV akan otomatis dapat diunduh setelah sesi penelusuran (web crawling) dan perankingan PageRank selesai dieksekusi.
+                    </p>
+                    <a href="{{ url_for('crawling.index') }}" class="btn-primary-custom inline-flex items-center gap-2">
+                        <i class="bi bi-play-circle"></i>Mulai Web Crawling
+                    </a>
+                </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

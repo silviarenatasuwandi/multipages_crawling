@@ -1,0 +1,318 @@
+{% extends "base.html" %}
+
+{% block title %}Web Crawling{% endblock %}
+{% block page_title %}Mesin Web Crawling (BFS){% endblock %}
+
+{% block content %}
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-8">
+    <!-- Kolom Kiri: Form Konfigurasi Crawling & Status (Span 5) -->
+    <div class="lg:col-span-5 space-y-6">
+        <!-- Form Konfigurasi -->
+        <div class="card-custom">
+            <div class="card-custom-header">
+                <h3 class="card-custom-title">
+                    <i class="bi bi-sliders text-blue-600"></i>
+                    <span>Parameter Web Crawler (BFS)</span>
+                </h3>
+                <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200">
+                    BFS Queue
+                </span>
+            </div>
+            <div class="card-custom-body">
+                <form id="crawlConfigForm" method="POST" action="{{ url_for('crawling.start') }}" class="space-y-4">
+                    <!-- 1. URL Awal -->
+                    <div>
+                        <label for="start_url" class="form-label">
+                            URL Awal Crawling <span class="text-rose-500">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                                <i class="bi bi-link-45deg text-lg"></i>
+                            </span>
+                            <input type="url" 
+                                   class="form-control pl-9 text-sm" 
+                                   id="start_url" 
+                                   name="start_url" 
+                                   value="https://trunojoyo.ac.id/" 
+                                   required 
+                                   placeholder="https://trunojoyo.ac.id/">
+                            <div class="invalid-feedback text-xs text-rose-500 mt-1 hidden">
+                                Masukkan URL yang valid dengan protokol http:// atau https://
+                            </div>
+                        </div>
+                        <p class="form-text">
+                            Crawler akan menelusuri hyperlink dari halaman ini secara rekursif.
+                        </p>
+                    </div>
+
+                    <!-- 2. Maksimal Halaman -->
+                    <div>
+                        <label for="max_pages" class="form-label">
+                            Maksimal Halaman Unik <span class="text-rose-500">*</span>
+                        </label>
+                        <div class="relative">
+                            <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+                                <i class="bi bi-file-earmark-text text-sm"></i>
+                            </span>
+                            <input type="number" 
+                                   class="form-control pl-9 text-sm" 
+                                   id="max_pages" 
+                                   name="max_pages" 
+                                   value="300" 
+                                   min="1" 
+                                   max="300" 
+                                   required>
+                            <div class="invalid-feedback text-xs text-rose-500 mt-1 hidden">
+                                Batas maksimal halaman unik antara 1 sampai 300 halaman.
+                            </div>
+                        </div>
+                        <p class="form-text">
+                            Batas maksimal jumlah halaman HTML unik yang sukses di-crawl.
+                        </p>
+                    </div>
+
+                    <!-- 3 & 4. Tombol Aksi -->
+                    <div class="flex items-center gap-2.5 pt-2">
+                        <button type="submit" id="startCrawlBtn" class="btn btn-primary flex-1 shadow-xs flex items-center justify-center gap-2 py-2.5">
+                            <i class="bi bi-play-fill text-lg"></i>
+                            <span>Mulai Crawling</span>
+                        </button>
+                        <button type="button" id="resetFormBtn" class="btn btn-outline-secondary flex items-center justify-center gap-1.5 py-2.5">
+                            <i class="bi bi-arrow-counterclockwise"></i>
+                            <span>Reset</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- Informasi Ketentuan Teknis & Keamanan -->
+        <div class="card-custom">
+            <div class="card-custom-header">
+                <h3 class="card-custom-title">
+                    <i class="bi bi-shield-check text-emerald-600"></i>
+                    <span>Etika &amp; Keamanan Web Crawling</span>
+                </h3>
+            </div>
+            <div class="card-custom-body">
+                <ul class="space-y-2.5 text-xs text-slate-600">
+                    <li class="flex items-start gap-2">
+                        <i class="bi bi-check-circle-fill text-emerald-500 mt-0.5 shrink-0"></i>
+                        <span><strong>Breadth-First Search (BFS):</strong> Penelusuran tautan lapis demi lapis menggunakan antrean FIFO (<code>collections.deque</code>).</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i class="bi bi-check-circle-fill text-emerald-500 mt-0.5 shrink-0"></i>
+                        <span><strong>Proteksi SSRF:</strong> Resolusi DNS aman memblokir akses ke localhost, IP privat (10.x, 192.168.x, 172.x), dan layanan metadata.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i class="bi bi-check-circle-fill text-emerald-500 mt-0.5 shrink-0"></i>
+                        <span><strong>Normalisasi &amp; Hash SHA-256:</strong> Pembersihan fragment (<code>#section</code>) dan hash konsisten untuk deduplikasi.</span>
+                    </li>
+                    <li class="flex items-start gap-2">
+                        <i class="bi bi-check-circle-fill text-emerald-500 mt-0.5 shrink-0"></i>
+                        <span><strong>Kepatuhan robots.txt:</strong> Memeriksa hak akses bot pada domain target sebelum melakukan request.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Kolom Kanan: Status, Progress, Ringkasan, & Terminal Log (Span 7) -->
+    <div class="lg:col-span-7 space-y-6">
+        <!-- Status Proses Crawling & Progress Bar -->
+        <div class="card-custom">
+            <div class="card-custom-header flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3">
+                <div class="flex items-center gap-2">
+                    <i class="bi bi-activity text-blue-600 text-lg"></i>
+                    <div>
+                        <h3 class="card-custom-title mb-0">Status Proses Crawling</h3>
+                        {% if active_session %}
+                            <p class="text-xs text-slate-400 mb-0">Memantau Sesi Aktif: <code class="font-mono font-bold text-slate-700">#{{ active_session.id }}</code></p>
+                        {% endif %}
+                    </div>
+                </div>
+
+                {% if sessions %}
+                    <!-- Session Selector Dropdown -->
+                    <form method="GET" action="{{ url_for('crawling.index') }}" class="flex items-center gap-2">
+                        <select name="session_id" class="form-select text-xs py-1" onchange="this.form.submit()" style="width: auto;">
+                            {% for s in sessions %}
+                                <option value="{{ s.id }}" {% if active_session and active_session.id == s.id %}selected{% endif %}>
+                                    Sesi #{{ s.id }} ({{ s.status | upper }} - {{ s.total_crawled }} hal)
+                                </option>
+                            {% endfor %}
+                        </select>
+                    </form>
+                {% endif %}
+            </div>
+
+            <div class="card-custom-body">
+                {% if active_session %}
+                    {% set pct = [((active_session.total_crawled / active_session.max_pages) * 100)|int, 100]|min if active_session.max_pages > 0 else 0 %}
+                    <div class="mb-4">
+                        <div class="flex justify-between items-center mb-1.5 text-xs">
+                            <span class="font-semibold text-slate-600 flex items-center gap-1.5">
+                                Progres Halaman Sukses:
+                                <span class="badge badge-status badge-status-{{ active_session.status }}">
+                                    {{ active_session.status | upper }}
+                                </span>
+                            </span>
+                            <span class="font-mono font-bold text-blue-600">
+                                {{ pct }}% ({{ active_session.total_crawled }} / {{ active_session.max_pages }})
+                            </span>
+                        </div>
+                        <div class="w-full bg-slate-100 rounded-full h-2.5 overflow-hidden">
+                            <div class="h-2.5 rounded-full transition-all duration-500 {% if active_session.status == 'running' %}bg-blue-600 animate-pulse{% elif active_session.status == 'completed' %}bg-emerald-500{% else %}bg-slate-400{% endif %}" 
+                                 style="width: {{ pct }}%;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ringkasan Counter Riil (Tailwind Grid 4) -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 text-center pt-2">
+                        <div class="p-2.5 border border-slate-200 rounded-xl bg-white shadow-2xs">
+                            <div class="text-[11px] text-slate-500 font-semibold uppercase tracking-wider">Ditemukan</div>
+                            <div class="text-xl font-extrabold text-slate-800">{{ active_session.total_discovered }}</div>
+                        </div>
+                        <div class="p-2.5 border border-slate-200 rounded-xl bg-white shadow-2xs">
+                            <div class="text-[11px] text-emerald-600 font-semibold uppercase tracking-wider">Berhasil</div>
+                            <div class="text-xl font-extrabold text-emerald-600">{{ active_session.total_crawled }}</div>
+                        </div>
+                        <div class="p-2.5 border border-slate-200 rounded-xl bg-white shadow-2xs">
+                            <div class="text-[11px] text-rose-600 font-semibold uppercase tracking-wider">Gagal</div>
+                            <div class="text-xl font-extrabold text-rose-600">{{ active_session.total_failed }}</div>
+                        </div>
+                        <div class="p-2.5 border border-slate-200 rounded-xl bg-white shadow-2xs">
+                            <div class="text-[11px] text-blue-600 font-semibold uppercase tracking-wider">Hyperlinks</div>
+                            <div class="text-xl font-extrabold text-blue-600">{{ total_links }}</div>
+                        </div>
+                    </div>
+                {% else %}
+                    <!-- Empty State Status -->
+                    <div class="text-center py-4 text-slate-500 text-sm">
+                        <i class="bi bi-clock-history text-2xl mb-1 block text-slate-400"></i>
+                        <span>Belum ada proses crawling yang aktif. Isi form dan klik <strong>Mulai Crawling</strong>.</span>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- Area Log Aktivitas Crawling (Terminal Style) -->
+        <div class="terminal-window mb-0">
+            <div class="terminal-header">
+                <div class="flex items-center gap-1.5">
+                    <span class="w-3 h-3 rounded-full bg-rose-500 inline-block"></span>
+                    <span class="w-3 h-3 rounded-full bg-amber-400 inline-block"></span>
+                    <span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>
+                </div>
+                <div class="text-xs font-mono font-medium text-slate-400">
+                    crawl-session-{% if active_session %}#{{ active_session.id }}{% else %}live{% endif %}.log
+                </div>
+                <span class="text-[10px] text-slate-500 font-mono">BFS Worker</span>
+            </div>
+            <div class="terminal-body" id="crawlerTerminalLog">
+                {% if logs %}
+                    {% for l in logs %}
+                        <div class="mb-1 text-xs">
+                            <span class="text-slate-500">[{{ l.created_at.strftime('%H:%M:%S') if l.created_at else '' }}]</span>
+                            {% if l.log_level == 'INFO' %}
+                                <span class="inline-flex px-1 py-0.2 rounded text-[10px] font-mono font-bold bg-sky-950 text-sky-400 border border-sky-800">INFO</span>
+                                <span class="text-sky-300 ml-1">{{ l.message }}</span>
+                            {% elif l.log_level == 'WARNING' %}
+                                <span class="inline-flex px-1 py-0.2 rounded text-[10px] font-mono font-bold bg-amber-950 text-amber-400 border border-amber-800">WARN</span>
+                                <span class="text-amber-300 ml-1">{{ l.message }}</span>
+                            {% else %}
+                                <span class="inline-flex px-1 py-0.2 rounded text-[10px] font-mono font-bold bg-rose-950 text-rose-400 border border-rose-800">ERR</span>
+                                <span class="text-rose-300 ml-1">{{ l.message }}</span>
+                            {% endif %}
+                        </div>
+                    {% endfor %}
+                {% else %}
+                    <div class="text-center py-6 text-slate-500">
+                        <i class="bi bi-terminal text-2xl mb-2 block text-slate-600"></i>
+                        <span>Log aktivitas crawling akan tercatat di sini secara terstruktur dari database MySQL.</span>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Riwayat Sesi Crawling Sebelumnya -->
+<div class="card-custom mb-0">
+    <div class="card-custom-header flex justify-between items-center">
+        <h3 class="card-custom-title">
+            <i class="bi bi-clock-history text-blue-600"></i>
+            <span>Riwayat Sesi Crawling</span>
+        </h3>
+        <span class="badge bg-slate-100 text-slate-700 border border-slate-200">{{ sessions|length }} Sesi Terdaftar</span>
+    </div>
+    <div class="card-custom-body p-0">
+        {% if sessions %}
+            <div class="overflow-x-auto">
+                <table class="table-custom mb-0">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>URL Awal</th>
+                            <th>Batas</th>
+                            <th>Ditemukan</th>
+                            <th>Berhasil</th>
+                            <th>Gagal</th>
+                            <th>Status</th>
+                            <th>Waktu Eksekusi</th>
+                            <th class="text-center">Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-100">
+                        {% for s in sessions %}
+                            <tr class="hover:bg-slate-50/80 transition-colors {% if active_session and active_session.id == s.id %}bg-blue-50/40{% endif %}">
+                                <td><code class="px-1.5 py-0.5 rounded bg-slate-100 text-slate-800 font-mono text-xs font-bold">#{{ s.id }}</code></td>
+                                <td>
+                                    <a href="{{ s.start_url }}" target="_blank" rel="noopener noreferrer" class="text-blue-600 hover:text-blue-800 hover:underline truncate inline-block max-w-[280px]" title="{{ s.start_url }}">
+                                        {{ s.start_url }}
+                                    </a>
+                                </td>
+                                <td>{{ s.max_pages }}</td>
+                                <td>{{ s.total_discovered }}</td>
+                                <td><span class="badge bg-emerald-50 text-emerald-700 border border-emerald-200">{{ s.total_crawled }}</span></td>
+                                <td><span class="badge bg-rose-50 text-rose-700 border border-rose-200">{{ s.total_failed }}</span></td>
+                                <td>
+                                    <span class="badge badge-status badge-status-{{ s.status }}">
+                                        {{ s.status | upper }}
+                                    </span>
+                                </td>
+                                <td class="text-xs text-slate-500 font-mono">
+                                    <div>Mulai: {{ s.started_at.strftime('%Y-%m-%d %H:%M:%S') if s.started_at else '-' }}</div>
+                                    {% if s.finished_at %}
+                                        <div>Selesai: {{ s.finished_at.strftime('%Y-%m-%d %H:%M:%S') }}</div>
+                                        <div class="text-indigo-600 font-semibold mt-0.5"><i class="bi bi-stopwatch text-indigo-500"></i> Durasi: {{ s.duration_display }}</div>
+                                    {% endif %}
+                                </td>
+                                <td class="text-center">
+                                    <div class="inline-flex items-center gap-1.5">
+                                        <a href="{{ url_for('crawling.index', session_id=s.id) }}" class="btn btn-sm btn-outline-primary" title="Tampilkan Log Sesi">
+                                            <i class="bi bi-eye"></i>
+                                        </a>
+                                        <a href="{{ url_for('pages.index', session_id=s.id) }}" class="btn btn-sm btn-outline-secondary" title="Lihat Halaman Sesi">
+                                            <i class="bi bi-globe"></i>
+                                        </a>
+                                    </div>
+                                </td>
+                            </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        {% else %}
+            <div class="empty-state py-8">
+                <i class="bi bi-folder2-open empty-state-icon"></i>
+                <h5 class="empty-state-title">Belum Ada Riwayat Sesi</h5>
+                <p class="empty-state-desc">
+                    Semua sesi web crawling yang dijalankan akan tersimpan ke database MySQL dan dapat ditinjau kembali di tabel ini.
+                </p>
+            </div>
+        {% endif %}
+    </div>
+</div>
+{% endblock %}
